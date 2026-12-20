@@ -1,0 +1,25 @@
+/* The Rooms That Weren't There: journal styling */
+.journal-entry-page blockquote.rtwt-readaloud, .editor-content blockquote.rtwt-readaloud {
+  background: #ece5f4; border: none; border-left: 5px solid #7a5c9e; color: #2a2230;
+  padding: 0.6em 1em; margin: 0.8em 0; border-radius: 4px; font-style: normal;
+}
+.journal-entry-page aside.rtwt-sidebar { background: #f3eedf; border: 2px solid #8a7a55; padding: 0.5em 1em; margin: 0.8em 0; border-radius: 6px; color: #2b2418; }
+.journal-entry-page aside.rtwt-handout { background: #fbf6e8; border: 2px dashed #268c8a; padding: 0.5em 1em; margin: 0.8em 0; border-radius: 6px; color: #2b2418;
+  font-family: "Courier New", Courier, monospace; }
+.journal-entry-page aside.rtwt-handout h3 { font-family: inherit; color: #c4302c; border-bottom: 1px solid #268c8a; }
+.journal-entry-page aside h3 { margin-top: 0.2em; }
+.journal-entry-page table.rtwt-table { border-collapse: collapse; width: 100%; font-size: 0.92em; margin: 0.6em 0; }
+.journal-entry-page table.rtwt-table th { background: #268c8a; color: #fff; text-align: left; padding: 4px 6px; }
+.journal-entry-page table.rtwt-table td { border-bottom: 1px solid #c9bfa6; padding: 4px 6px; vertical-align: top; }
+.journal-entry-page table.rtwt-table tr:nth-child(even) td { background: rgba(38,140,138,0.08); }
+.journal-entry-page p.rtwt-stat { margin: 0.15em 0 0.15em 1.2em; text-indent: -1.2em; font-size: 0.95em; }
+.journal-entry-page p.rtwt-epigraph { text-align: right; font-style: italic; color: #6b5a48; margin: 0.2em 2em; }
+.journal-entry-page figure.rtwt-figure { text-align: center; margin: 0.8em auto; }
+.journal-entry-page figure.rtwt-figure img { max-width: 100%; max-height: 520px; border: none; box-shadow: 0 2px 8px rgba(0,0,0,0.4); border-radius: 4px; }
+.journal-entry-page figure.rtwt-card img { max-height: 360px; }
+.journal-entry-page figure.rtwt-cover img { box-shadow: none; max-height: 220px; }
+.journal-entry-page figure.rtwt-figure figcaption { font-style: italic; font-size: 0.9em; color: #6b5a48; }
+.journal-entry-page .rtwt-small { font-size: 0.8em; color: #777; }
+.journal-entry-page .rtwt-errata { background: rgba(196,48,44,0.12); border-bottom: 1px dotted #c4302c; }
+.journal-entry-page aside.rtwt-errata-box { border-color: #c4302c; }
+.journal-entry-page aside.rtwt-sidebar h3 { color: #7a1f1c; border-bottom: 1px solid #8a7a55; }

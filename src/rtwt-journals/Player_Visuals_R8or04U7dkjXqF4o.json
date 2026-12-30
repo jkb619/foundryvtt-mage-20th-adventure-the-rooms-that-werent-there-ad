@@ -1,0 +1,479 @@
+{
+  "_id": "R8or04U7dkjXqF4o",
+  "name": "Player Visuals",
+  "pages": [
+    {
+      "_id": "iG05GO16n7riG3NI",
+      "name": "1. The back of every Starlite card",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The back of every Starlite card."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/card-back.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.iG05GO16n7riG3NI"
+    },
+    {
+      "_id": "WDjV8v2iEiidbcrZ",
+      "name": "2. What a Sleeper sees at Mile 31",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "What a Sleeper sees at Mile 31."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/sleeper-ruin.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.WDjV8v2iEiidbcrZ"
+    },
+    {
+      "_id": "sScRtPc41Cv9EfTa",
+      "name": "3. The board at the edge of the lot",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The board at the edge of the lot."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/roadside-board.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.sScRtPc41Cv9EfTa"
+    },
+    {
+      "_id": "BriZYhvCMWH1Idum",
+      "name": "4. Two things don't belong",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Two things don't belong."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/ruined-office.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.BriZYhvCMWH1Idum"
+    },
+    {
+      "_id": "kOGNdsPF0lKmsSyf",
+      "name": "5. The camp nobody struck",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The camp nobody struck."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/camp-nobody-struck.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.kOGNdsPF0lKmsSyf"
+    },
+    {
+      "_id": "ZipIiaKtho1ZUmRb",
+      "name": "6. The Teague house",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The Teague house."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/teague-house.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.ZipIiaKtho1ZUmRb"
+    },
+    {
+      "_id": "doodxwi5Jot9mcCR",
+      "name": "7. Della's unfinished reading",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Della's unfinished reading."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/dellas-reading.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.doodxwi5Jot9mcCR"
+    },
+    {
+      "_id": "p21yvmAp1W55UFnS",
+      "name": "8. Mother's window",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Mother's window."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/mothers-window.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.p21yvmAp1W55UFnS"
+    },
+    {
+      "_id": "VcJ9c7y3sGbUDXbu",
+      "name": "9. The Starlite Motor Court, as the Awakened see it",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The Starlite Motor Court, as the Awakened see it."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/starlite-awakened.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.VcJ9c7y3sGbUDXbu"
+    },
+    {
+      "_id": "iZi4XcV5hTV6GIzh",
+      "name": "10. The Night Clerk, still on shift",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "The Night Clerk, still on shift."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/night-clerk.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.iZi4XcV5hTV6GIzh"
+    },
+    {
+      "_id": "w28Qf9ODQPmgvPDf",
+      "name": "11. Room 8, the Forge. Everything in it is made of the wrong thing",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Room 8, the Forge. Everything in it is made of the wrong thing."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/room-door-forge.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.w28Qf9ODQPmgvPDf"
+    },
+    {
+      "_id": "ig3fL1PE3dfUSGQM",
+      "name": "12. What the county sees: a condemned motel, a survey crew, and a detour",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "What the county sees: a condemned motel, a survey crew, and a detour."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/the-detour.webp",
+      "_key": "!journal.pages!R8or04U7dkjXqF4o.ig3fL1PE3dfUSGQM"
+    }
+  ],
+  "folder": "Uwyi6WENUVw0ezRX",
+  "sort": 50,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": null,
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.hbsbM3AtIy2vWdEj",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!R8or04U7dkjXqF4o"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "I3jNMeYik2nErZps",
+  "name": "Doors Slam (Register reaction)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>The Starlite Motor Court (Night)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A row of old motel room doors slamming one after another down a long concrete breezeway, a lock clacking shut, a neon sign's buzz surging and dying. Dry and close, no voices.",
+    "text": "",
+    "speaker": "",
+    "seconds": 4,
+    "loop": false,
+    "volume": 0.8,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "Ke9gLSSfNBHXF1lX"
+  },
+  "_key": "!items!I3jNMeYik2nErZps"
+}

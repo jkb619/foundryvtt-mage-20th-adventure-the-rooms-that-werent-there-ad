@@ -1,0 +1,121 @@
+{
+  "_id": "4Mat6KU6rrTGItN2",
+  "name": "Mother's Window",
+  "active": false,
+  "navigation": false,
+  "navOrder": 2005,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/art/mothers-window.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 864,
+  "height": 1152,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/art/mothers-window.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!4Mat6KU6rrTGItN2.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "llJI9xNfHK6gjvfN",
+  "sort": 2005,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "ambience": {
+        "on": true,
+        "space": "room",
+        "layers": {
+          "room": 0.4,
+          "wind": 0.2
+        },
+        "note": "A still upstairs bedroom: dry silence, a faint creak of the rocking chair, wind on the glass."
+      },
+      "description": "Theater of the mind: Ida Teague's bedroom window (Ch. 2). An Awakened character looking out sees the Starlite as it truly is without rolling, even before 11:00. The lamp may come on once during the night (11:58, or when the Register first reaches 3) with someone sitting in the chair. Nothing attacks; it is a promise, not a threat."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!4Mat6KU6rrTGItN2"
+}

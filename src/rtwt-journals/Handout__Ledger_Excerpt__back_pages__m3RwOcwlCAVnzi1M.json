@@ -1,0 +1,71 @@
+{
+  "_id": "m3RwOcwlCAVnzi1M",
+  "name": "Handout: Ledger Excerpt (back pages)",
+  "pages": [
+    {
+      "_id": "30wJ0DVJNzOLbaxP",
+      "name": "Ledger Excerpt (back pages)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: Ledger Excerpt (back pages)</h3>\n<p>Rooms by the Questing suit, as the cards tell it:</p>\n<ul>\n<li>2 — the Lightning (Forces). · 3 — the Well (Prime). · 4 — the Clock (Time). · 5 — the Window (Correspondence). · 6 — the Garden (Life). · 7 — the Mirror (Mind). · 8 — the Forge (Matter). · 9 — the Road (Spirit). · 10 — the Hand (Entropy).</li>\n<li>1 — the Ace. The desk. Where every journey checks in.</li>\n<li>0 — the Faerie. My room. The switchboard. Only the Faerie opens it and only the Faerie should. Keep it on you, Harlan.</li>\n<li>Dec. 24. Twelve guests, nine doors, one board. When the Earth comes up over the Moon on the television, every door at once. If it holds, we never close again.</li>\n<li>Dec. 24, later, different pen. — It didn't hold right. The doors took them. Giving the Faerie to the Rourke boy. He's the only one with sense enough to come back with it. Going to my room to hold the board.</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!m3RwOcwlCAVnzi1M.30wJ0DVJNzOLbaxP"
+    }
+  ],
+  "folder": "Uwyi6WENUVw0ezRX",
+  "sort": 300,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": "Ke9gLSSfNBHXF1lX",
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.dc2wTiCrWLPx0esN",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!m3RwOcwlCAVnzi1M"
+}

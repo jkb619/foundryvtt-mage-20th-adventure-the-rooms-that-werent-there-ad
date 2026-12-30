@@ -1,0 +1,168 @@
+{
+  "_id": "CpnAZCBSFk1hWV6T",
+  "name": "06 · Appendix Two: The Game After",
+  "pages": [
+    {
+      "_id": "4k7aSN3s3EMef41M",
+      "name": "The Game After",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p class=\"rtwt-epigraph\"><em>“Somebody's always on the road.”</em></p>\n<p class=\"rtwt-epigraph\">— Printed on every Starlite postcard</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!CpnAZCBSFk1hWV6T.4k7aSN3s3EMef41M"
+    },
+    {
+      "_id": "yK5uIPWz6zXaoSxJ",
+      "name": "What the Starlite Becomes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>If the characters secure the Node, they don't inherit a waystation yet. They inherit a hurt one: an office, a switchboard, nine rooms with their guests gone home, and a deck of keys. This section says exactly what that is in game terms, so you can run the next story without improvising the basics. Rules marked <em>ruling</em> are this book's inventions; everything else is cited.</p>\n<h3>Its Nature: a Motel on the Edge of the Horizon</h3>\n<p>The Starlite is a small piece of the Horizon still pinned to a crossroads. Every Horizon Realm must be “attached to a Node, and connected to the mortal plane by pan-dimensional portals and earthly anchors,” or it folds in upon itself (M20 p. 111). The Mending's four Needs restored those things, <span class=\"rtwt-errata\" title=\"Rules-review correction\">plus the concealment this adventure adds</span>: the Light (fuel), the Curtain (concealment), the Door (portals) and the Slab (the anchor).</p>\n<ul>\n<li><strong>It is not a full Horizon Realm.</strong> Creating one takes a Node of five dots or more, <span class=\"rtwt-errata\" title=\"Rules-review correction\">six Spheres at 5 (Correspondence, Forces, Life, Matter, Prime and Spirit, plus Entropy 3, Mind 3 and Time 4)</span> and 100 or more successes of Great Work ritual (<em>How Do You DO That?</em> p. 41). The cabal can't build one. What they can do is <em>reopen</em> rooms Harlan already folded, which is far easier (see the Expansion Menu).</li>\n<li><strong>In Background terms</strong> the office and Room 0 are the Sanctum, about 450 square feet, inside the Sanctum limit of 500 (M20 p. 324). The nine guest rooms are not Sanctum space; they are pocket worlds attached to it, each echoing one Sphere (<em>ruling</em>, after M20 p. 552).</li>\n<li><strong>Sleepers still see a ruin.</strong> Nothing in this appendix changes that. Unbelief made the motel's invisibility part of what it is (M20 p. 553). Every expansion below is real only to the Awakened. Building permits, a fresh coat of paint, a new sign: the next Sleeper who drives by sees a wreck with weeds through the lot.</li>\n</ul>\n<h3>Ratings When Secured</h3>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Background</strong></th><th><strong>Rating</strong></th><th><strong>What it means at the table</strong></th><th><strong>See</strong></th></tr></thead><tbody><tr><td><strong>Chantry</strong></td><td>Secure Squat</td><td>A legacy pool of 10 points, plus any Chantry dots the characters contribute. <em>Ruling:</em> Harlan's surviving investment counts as 10 pool points, the bottom of the Secure Squat tier (10–20 points).</td><td>M20 pp. 308–309</td></tr><tr><td><strong>Node</strong></td><td>••</td><td>“A small trickle of metaphysical energy.” In this fading-magick chronicle it produces 1 Quintessence per dot per week: 1 point the characters can absorb by sitting at the switchboard, and 1 point of Tass.</td><td>M20 pp. 319–320</td></tr><tr><td><strong>Sanctum</strong></td><td>••</td><td>A small stock of goods; ritual difficulties − 1; Arcane 2 for anyone inside; motel-flavored magick is coincidental; rival paradigms are vulgar.</td><td>M20 pp. 323–324</td></tr><tr><td><strong>Library</strong></td><td>••</td><td>Harlan's ledger, his card notes, and a shoebox of guest letters. It pools with the characters' own Library ratings: the highest rating, plus one dot for each other contributor.</td><td>M20 p. 318</td></tr><tr><td><strong>Mentor</strong> (shared)</td><td>•</td><td>The Night Clerk, if he chose to stay; otherwise the register itself, which answers questions in a stranger's handwriting. “An unreliable or inexperienced mentor” while the Node is weak. It rises to •• at Node 3.</td><td>M20 pp. 318–319</td></tr><tr><td><strong>Arcane</strong></td><td>••</td><td>Granted by the Sanctum. It hides the office and anyone inside it, on top of the motel's own invisibility.</td><td>M20 pp. 305, 324</td></tr></tbody></table>\n<p><strong>Quintessence and Tass.</strong> The Tass appears as quarters in the jukebox coin return, one a week, minted 1968. One quarter is worth 1 Quintessence. <span class=\"rtwt-errata\" title=\"Rules-review correction\">Spent, it crumbles to nothing, because spent Tass ceases to exist</span> (<em>How Do You DO That?</em> p. 44). The Node holds its weekly output until someone takes it. If nobody draws on it for a month, the Register starts writing again.</p>\n<p><strong>Resonance.</strong> The Node's Resonance is **Welcoming •• (Odd)** (M20 p. 333). Hospitable, traveling, crossing, and finding-the-way magick gains Appropriate Resonance (− 1). Locking-out, hoarding, or destroying magick suffers Opposed Resonance (+1) (M20 p. 503). Visitors feel like they've been driving all day and could sleep.</p>\n<p><strong>Gauntlet.</strong> Crossing into the Umbra from the grounds is difficulty 3, the rating for a Node (M20 p. 484). Room 9's floor is already the Penumbra.</p>\n<h3>The Register Continues</h3>\n<p>The Register track doesn't go away. It resets to 0 when the Node is secured, and from then on it is how the motel judges its new management. Vulgar magick, modern gadgets used overtly, and damage still earn marks. Hospitality still clears them. A cabal that runs the Starlite as a lab or a fortress will find the doors working against it. A cabal that runs it as a motel will find the doors on its side. The motel keeps no favorites. A Technocrat who pays for a room is a guest too.</p>\n<h3>The Cards, the Doors and the Road</h3>\n<ul>\n<li><strong>The cards are keys.</strong> Each card opens any guest room on the grounds and, once keyed, Room 0. <em>Ruling:</em> once keyed, a card is a 1-point Periapt. Spending its point no longer destroys it, and it refills by 1 point per day when left on its hook (<em>Book of Secrets</em> p. 146).</li>\n<li><strong>The pegboard pips</strong> each open their own room's pocket world, now empty and calm. A freed room is a quiet place: one scene of rest there heals one level of bashing damage (<em>ruling</em>).</li>\n<li><strong>A lost card</strong> works for whoever finds it, and leads them to Mile 31. Making a new key is an expansion.</li>\n<li><strong>The crossroads is the anchor.</strong> The slab, the sign pole, and the crossroads itself are the motel's earthly aspect (M20 p. 111). If the county really does reroute the farm road, or someone buys the lot and pours a new foundation, the motel starts to drift. Protecting the land is mundane work, done with Allies, Influence and Contacts (M20 pp. 303, 316). Cho has already looked up who owns it.</li>\n</ul>\n<h3>Paradigm and Paradox Inside</h3>\n<ul>\n<li><strong>The motel's reality</strong> is “it's 1968 and you're on the road.” Hospitality, travel, cards, radio, neon, keys and coin-op machines are coincidental here (M20 p. 324).</li>\n<li><strong>The cabal's own practices.</strong> At first only the motel's 1968 paradigm is at home. A character can key their own practice in (see Key a Practice).</li>\n<li><strong>Rival paradigms and modern hypertech</strong> are vulgar, earn Register marks, and Technocratic procedures suffer +1 for Opposed Resonance (M20 pp. 324, 503, 611).</li>\n<li><strong>Paradox.</strong> The motel has no Sleeper witnesses, but it is its own witness: vulgar magick uses Highest Sphere + 5 here (M20 pp. 501–502). Backlashes open doors onto the caster's own Paradox Realm (M20 p. 552).</li>\n</ul>\n<h3>The Echo of Harlan</h3>\n<p>If the Clerk chose to fade at the end of the Mending, what remains is the motel's memory of him: the register, which answers questions. If you would rather keep him, he stays on as the night man, thinner each year. Treat him as a spirit of the place (spirit rules, M20 pp. 485–495).</p>\n<p class=\"rtwt-stat\"><strong>The Night Clerk</strong> (genius loci of the Starlite) <strong>Traits:</strong> Willpower 6, Rage 1, Gnosis 7, Essence 15 (<em>ruling</em>; compare the genius loci on M20 p. 632)</p>\n<p class=\"rtwt-stat\"><strong>Charms:</strong> Airt Sense, Appear (at the desk only), Insight, Mind Speech (as lines in the register), Peek, Re-form (M20 pp. 490–494) <strong>Wants:</strong> guests, the light on, and the doors holding. <strong>Won't:</strong> leave the grounds, lie, or turn away anyone who pays.</p>\n<p class=\"rtwt-stat\"><strong>As a Background:</strong> shared Mentor •, rising to •• at Node 3 (M20 pp. 318–319)</p>\n<h3>How Each Outcome Changes It</h3>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Outcome</strong></th><th><strong>What the cabal has afterward</strong></th><th><strong>See</strong></th></tr></thead><tbody><tr><td><strong>Secured</strong></td><td>Everything in the table above.</td><td>—</td></tr><tr><td><strong>Secured, extraordinary success</strong></td><td>As Secured, plus a one-time reserve of 2 Quintessence in the switchboard.</td><td>Chapter Four</td></tr><tr><td><strong>Light unmended</strong></td><td>Node • (1 Quintessence per week, as Tass only) until the cabal mends the Light <em>ruling</em> as a ceremony: any fitting Sphere at Rank 2, 5 successes ().</td><td>M20 pp. 520, 541–542</td></tr><tr><td><strong>Curtain unmended</strong></td><td>The motel is a little too easy to find: any Awakened person passing within a mile notices it without searching. Arcane 0 until mended (5 successes). The Technocracy keeps a file on one character: an Enemy • for that character (<em>Book of Secrets</em> p. 62).</td><td>Chapter Four</td></tr><tr><td><strong>Door unmended</strong></td><td>Once a month, on the 24th, one guest room opens on its own onto the wrong place for one hour, and something may come out.</td><td>M20 p. 513</td></tr><tr><td><strong>Slab unmended</strong></td><td>The motel drifts. Each month, someone must lead a re-squaring ceremony (any fitting Sphere at Rank 2, 5 successes). Every month it's skipped, the motel loses one Sanctum dot. At Sanctum 0 it is lost to the Horizon <span class=\"rtwt-errata\" title=\"Rules-review correction\">(M20 p. 111)</span>.</td><td>M20 pp. 111–112, 518</td></tr><tr><td><strong>Seized</strong></td><td>The Technocracy sanitizes the Node and builds a Construct over it. The Gauntlet thickens there (M20 pp. 319, 484). Sleepers see a ruin behind a chain-link fence. The characters keep their cards, which become 1-point Periapts that can't open anything, and they gain Calder Voss as an Enemy. Reclaiming the Starlite is a full campaign.</td><td>M20 pp. 319, 484</td></tr><tr><td><strong>Collapsed</strong></td><td>No motel, no Chantry. By morning Mile 31 is an empty corner lot. The Node bleeds out as an unclaimed Node • at the crossroads that anyone can find. The characters keep their cards as focus instruments.</td><td>M20 p. 319</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!CpnAZCBSFk1hWV6T.yK5uIPWz6zXaoSxJ"
+    },
+    {
+      "_id": "kerSGHpXWxQs24LK",
+      "name": "Expanding the Space",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<h3>How Growth Works</h3>\n<p>The motel grows through three currencies. Most expansions need some of each.</p>\n<p>1. <strong>Chantry pool points.</strong> These are the characters' Chantry Background dots, plus legacy points recovered in play (M20 pp. 308–309). The pool sets the tier: <strong>Secure Squat</strong> 10–20, <strong>Small Sanctuary</strong> 21–30, <strong>Mystic Chantry</strong> 30–70, <strong>Stronghold</strong> 71–100, <strong>Power Center</strong> 101+. If a contributor quits or dies, their points leave the pool (M20 p. 309). <em>Ruling:</em> each lost room the cabal reopens restores 5 legacy points.</p>\n<p>2. <strong>Connected Backgrounds.</strong> Node, Library, Sanctum, Mentor, Allies, Familiar, Retainers and Wonder are bought separately from the Chantry (M20 p. 309). They can be pooled among a close-knit group (M20 pp. 301– 302). <strong>Node</strong> and <strong>Wonder</strong> should rise only through events in the story (M20 p. 336).</p>\n<p>3. <strong>Workings.</strong> Every physical change to the motel is a ritual: a <strong>rite</strong> is 1–5 successes; a <strong>ceremony</strong> is 5–10 successes, one roll per hour; a <strong>Great Work</strong> is 10 or more successes, one roll per five hours. Collaborators must know every Sphere used, stay in contact, and share an approach (M20 pp. 541–542). The Sanctum's − 1 ritual modifier applies to all of them (M20 p. 324). Every vulgar Working still marks the Register.</p>\n<aside class=\"rtwt-sidebar\"><h3>Rank 2 Limits</h3>\n<p>Keep the cabal's Spheres in view. At Rank 2 they can reach through folded space, shape simple matter and fuel Patterns, so they can reopen and maintain rooms. They can't:</p>\n<ul>\n<li>open new gates (Correspondence 3, M20 p. 513);</li>\n<li>create a Node (Prime 5; How Do You DO That? p. 44);</li>\n<li>build a Horizon Realm from nothing (How Do You DO That? p. 41);</li>\n<li>set a major ward that bars a whole class of beings, such as “Black Suits” (Life 4/Mind 4; How Do You DO That? pp. 96, 98);</li>\n<li>make the motel visible to Sleepers. Nothing can. That is the Curtain. Those are campaign goals, not shopping-list items.</li>\n</ul>\n</aside>\n<aside class=\"rtwt-sidebar\"><h3>Wards at Rank 2</h3>\n<p>A minor area ward uses Correspondence 2, Mind 2 and Prime 2. Add Entropy 2 to shift luck, Life 2 to deter living things, Matter 2 to deter objects, Spirit 2 to deter spirits, or Time 2 against temporal intrusion (How Do You DO That? p. 99). It doesn't stop anyone entering. Each success subtracts one success from an intruder's rolls inside, and a gentle NO VACANCY impulse discourages them.</p>\n<ul>\n<li>Duration depends on successes: 1 = one turn, 2 = one scene, 3 = one day, 4 = one story, 5 = six months. A permanent ward takes 10 successes plus 1 per objective.</li>\n<li>Quintessence: 1 for the ward plus 1 per objective. A permanent ward costs 1 more per Sphere used.</li>\n<li>Coincidental if set inside the Sanctum (How Do You DO That? pp. 97–98). Hang it on the VACANCY sign.</li>\n</ul>\n</aside>\n<h3>Expansion Menu</h3>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Expansion</strong></th><th><strong>Cost</strong></th><th><strong>Spheres and ritual</strong></th><th><strong>Earn it in play</strong></th></tr></thead><tbody><tr><td><strong>The NO VACANCY Ward</strong></td><td>Quintessence only: 2 for a ward against one objective, or 6 to make it permanent</td><td>Minor area ward set into the neon sign: Correspondence 2, Mind 2, Prime 2, Matter 2. A ceremony; 5 successes lasts six months (<em>How Do You DO That?</em> pp. 96–99).</td><td>The Technocracy knows the mile marker. The detour signs keep coming back.</td></tr><tr><td><strong>Key a Practice</strong></td><td>1 Quintessence per practice</td><td>Mind 2 and Prime 2 rite, 3 successes. That character's practice and instruments become coincidental on the grounds and stop earning Register marks <em>ruling</em> (, M20 pp. 324, 611).</td><td>The player describes how their practice checks in: a laptop on the desk with a 1968 sticker on it, herbs drying in Room 6.</td></tr></tbody></table>\n<table class=\"rtwt-table\"><thead><tr><th><strong>A New Key</strong></th><th>1 Quintessence</th><th>Correspondence 2 and Prime 2 ceremony, 5 successes, on a card from a fresh Starlite deck (<em>ruling</em>).</th><th>Inviting an ally, or replacing a lost card. Mercer Printing is still in business, barely.</th></tr></thead><tbody><tr><td><strong>The Guest Book</strong></td><td>Library +1 (experience at current × 3, or a story award)</td><td>Correspondence 1 and Mind 1 rite, 3 successes. Former guests' letters arrive in <em>Ruling:</em> the office mail slot. research on travel, places and people takes half the time.</td><td>Track down a living descendant of one of the twelve guests (Hook 4).</td></tr></tbody></table>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Harlan's Working Deck</strong></th><th>Wonder •• (a Talisman, 4–6 points)</th><th>No Spheres needed. A reading with it gives − 1 to Time or Correspondence perception once per story (<em>Book of Secrets</em> <span class=\"rtwt-errata\" title=\"Rules-review correction\">p. 148</span>; M20 p. 328).</th><th>It is in Room 0's nightstand, under a Gideon Bible, if the Curtain was mended.</th></tr></thead><tbody><tr><td><strong>The Diner Next Door</strong></td><td><span class=\"rtwt-errata\" title=\"Rules-review correction\">Arcane +1 through the Chantry pool; the diner is a Chantry facility, not Sanctum space (the Sanctum is capped at 500 sq ft, M20 p. 324)</span></td><td>Matter 2 ceremony, 5 successes, to reopen the boarded-up café on the lot. The motel gains a decent stock of goods and Arcane 3 (M20 p. 324).</td><td>Restore the grill (Intelligence + Crafts) and find someone willing to cook at 3 a.m.</td></tr><tr><td><strong>Wake the Wellspring</strong><br><span class=\"rtwt-errata\" title=\"Rules-review correction\"><em>(ruling: an exception to the Rank 2 Limits sidebar)</em></span></td><td>Node +1, to •••, through story only</td><td>A Great Work: Prime 2 Fuel Pattern at the pool drain over a month of nights, 10 successes (<em>ruling</em>, M20 pp. 336, 520). The Node then makes 3 Quintessence a week, and the Clerk becomes Mentor ••.</td><td>It also needs a Resonance event: real guests. Mages on the road, sleeping here, a few a month (Hook 5).</td></tr><tr><td><strong>Reopen Room 11</strong> (first lost room)</td><td>Small Sanctuary tier (21+ pool)</td><td>Correspondence 2 (sense the folded room), Prime 2 (fuel) and Matter 2 (anchor it to a new door). A Great Work, 10 successes. <em>Ruling:</em> the space already exists. Restores 5 legacy points.</td><td>The clipping's salesman stayed there two nights in 1968. Find him (Hook 8).</td></tr></tbody></table>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Room 12, the Penthouse</strong><br><span class=\"rtwt-errata\" title=\"Rules-review correction\"><em>(ruling: an exception to the Rank 2 Limits sidebar)</em></span></th><th>Small Sanctuary tier</th><th>Time 2 and Matter 2 Great Work, 10 successes. A room upstairs, though the motel has no upstairs. Its windows show tomorrow's weather on Route 9: − 1 to Time 2 perception (<em>ruling</em>; M20 pp. 522– 523). Restores 5 legacy points.</th><th>Find the blueprints Harlan filed with the county in 1966.</th></tr></thead><tbody><tr><td><strong>The Pool</strong> (Umbral window)</td><td>Mystic Chantry tier (30+ pool)</td><td>Spirit 2 and Correspondence 2 Great Work, 10 successes. Fill the pool and it reflects the motel's Umbral side, where the road spirit from Room 9 lives (<em>How Do You DO That?</em> pp. 90–106). It needs</td><td>Give the road spirit something it wants (Hook 9).</td></tr></tbody></table>\n<p class=\"rtwt-stat\">the spirit's agreement.</p>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Expansion</strong></th><th><strong>Cost</strong></th><th><strong>Spheres and ritual</strong></th><th><strong>Earn it in play</strong></th></tr></thead><tbody><tr><td><strong>A Second Door</strong></td><td>Small Sanctuary tier, and a character with <span class=\"rtwt-errata\" title=\"Rules-review correction\">Correspondence 4 (a permanent gate takes 10+ successes, M20 p. 513)</span></td><td>Open a Gate (M20 p. 513) from a door at another old motel, anywhere on a twolane road. The second motel becomes a second earthly anchor (<em>ruling</em>, M20 p. 111).</td><td>Find another motel that still has a Starlite postcard in its rack.</td></tr></tbody></table>\n<p><strong>Rivalry and upkeep.</strong> A Sanctum needs maintenance at least once a month (M20 p. 324). Here, maintenance is literal: sweep the walk, change the sheets, keep the ice machine running. Every month nobody does, add a Register mark. A growing Chantry attracts other mages; if a rival becomes a long-term problem, a player can take the Rival House Flaw (<em>Book of Secrets</em> pp. 63–64).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!CpnAZCBSFk1hWV6T.kerSGHpXWxQs24LK"
+    },
+    {
+      "_id": "4C5uTnRFSBGjB7PK",
+      "name": "Plot Hooks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>Each hook gives a setup, a twist and a suggested Sphere focus. Mix them, and let the motel's growth and its enemies pull on each other.</p>\n<aside class=\"rtwt-sidebar\"><h3>Which Hook First?</h3>\n<ul>\n<li>For a quiet second session: start with Hook 5 or 7. No fighting, and they build the motel.</li>\n<li>To keep the Technocracy front and center: run Hook 1, then 2, then 11.</li>\n<li>For a mystery: Hook 4 sets up Hooks 8 and 9. If the house on the hill caught the players' interest, pair Hook 8 with Hook 13.</li>\n<li>If the night went badly (Seized or Collapsed): start with Hook 12, then Hook 3.</li>\n<li>If E. Marsh is a character's mentor: Hook 6, now.</li>\n</ul>\n</aside>\n<h3>1. The Survey</h3>\n<p><strong>Setup.</strong> No vans come back. Instead the county sends a letter: the lot at Mile 31 is to be cleared for a solar farm. Real Sleeper surveyors arrive and plant stakes through the courtyard. They see a ruin, and they are going to bulldoze it. <strong>Twist.</strong> Calder arranged the sale. A bulldozer can't touch the motel the Awakened see, but it can dig up the crossroads, and the crossroads is the anchor. Bulldozing the slab is mundane, and it might work.</p>\n<p><strong>Sphere focus:</strong> Mind (the paperwork), Matter and Entropy (the slab), and a lot of mundane legwork.</p>\n<h3>2. Lena's Report</h3>\n<p><strong>Setup.</strong> An envelope arrives at the office. Inside is Lena's floor plan of the Starlite, with thirty-one rooms on it. The note: “Your motel isn't the only one. Burn this.” <strong>Twist.</strong> Her measurements show a second folded motel on another old highway. Calder has flagged her for “reeducation.” If she defects, she brings data and the Sympathizer Flaw (<em>Book of Secrets</em> p. 64).</p>\n<p><strong>Sphere focus:</strong> Correspondence (find the other motel), Forces (read her data), Mind (trust).</p>\n<h3>3. The Rest of the Deck</h3>\n<p><strong>Setup.</strong> The cashbox holds 63 cards. There should be more. Someone in town is buying old Starlite cards on eBay.</p>\n<p><strong>Twist.</strong> Harlan gave cards to friends for years, and every one is a key. A collector has twenty. Some of the friends' grandchildren are dreaming. <strong>Sphere focus:</strong> Prime (trace the cards), Spirit (read the dreams), Entropy (the auction).</p>\n<h3>4. The Twelve Families</h3>\n<p><strong>Setup.</strong> One of the freed guests' families still lives in the county. Agnes Lyle's niece is ninety and has never stopped looking for her aunt. <strong>Twist.</strong> The niece is a Sleeper. She will never see the motel. The characters must decide how much to tell her, and how, without vulgar magick. <strong>Sphere focus:</strong> Mind (gentle truth), Time (past sight), Spirit (a message from Agnes).</p>\n<h3>5. First Guests</h3>\n<p><strong>Setup.</strong> A tired Euthanatos on the run knocks on the office door at 2 a.m. and asks for a room.</p>\n<p><strong>Twist.</strong> She is being hunted, and the hunters are Awakened, so they can find the motel too. Is the Starlite a waystation for anyone, as Harlan wanted, or only for friends?</p>\n<p><strong>Sphere focus:</strong> Correspondence (wards), Mind (hospitality as magick), Entropy (her pursuers' luck).</p>\n<h3>6. E. Marsh</h3>\n<p><strong>Setup.</strong> The line in the register is in a mentor's handwriting.</p>\n<p><strong>Twist.</strong> The mentor was the twelfth guest, the latecomer, and got out by a door that wasn't the front one. They have known about the Starlite all along and never said. Why? And what did they leave behind in Room 4?</p>\n<p><strong>Sphere focus:</strong> Time (the loop), Mind (the conversation), Correspondence (the other door).</p>\n<h3>7. Neon</h3>\n<p><strong>Setup.</strong> Half the neon star is dark, and the only neon shop in the county is closing.</p>\n<p><strong>Twist.</strong> The sign is part of the Light. Replacing it with LED is overt modern tech and marks the Register. The old glassblower who can fix it wants to see the motel, and can't.</p>\n<p><strong>Sphere focus:</strong> Forces (the gas), Matter (the glass), Mind (the glassblower).</p>\n<h3>8. Room 11</h3>\n<p><strong>Setup.</strong> The salesman from the clipping is alive, ninety-one, in a nursing home. He keeps a key fob with the number 11 on it. <strong>Twist.</strong> There is a Room 11. Harlan built it before the Work and never told anyone. Something checked in. <strong>Sphere focus:</strong> Correspondence (find the door), Spirit (what's inside), Prime (Reopen Room 11).</p>\n<h3>9. The Road Spirit</h3>\n<p><strong>Setup.</strong> The spirit from Room 9 is standing in the parking lot every night at 11:58, thumb out.</p>\n<p><strong>Twist.</strong> It lost its companion when Danny checked out, and it is lonely enough to start picking up travelers on Route 9 who aren't going to any motel. <strong>Sphere focus:</strong> Spirit (bargain), Correspondence (the road), Life (whoever it picked up).</p>\n<h3>10. Midwest Notions &amp; Sundries</h3>\n<p><strong>Setup.</strong> The three salesmen from Room 10 left a sample case behind. It is full of 1968 Talismans, and Cho has heard about it. <strong>Twist.</strong> Cho doesn't want to buy it. He wants to sell it, to the Syndicate, at a markup, and he will split the profit with the cabal. It is a very good offer. <strong>Sphere focus:</strong> Entropy (the deal), Prime (the Talismans), Mind (Cho).</p>\n<h3>11. Sweepers</h3>\n<p><strong>Setup.</strong> The NO VACANCY ward fails at 11:58. A sweeper team arrives with a Device that switches off reality zones. <strong>Twist.</strong> They aren't after the motel. They are after a character's card, because a key can be traced back to its keyholder <span class=\"rtwt-errata\" title=\"Rules-review correction\">(M20 p. 504)</span>. This time the cabal knows the ground, and the doors are on their side, if the Register is low. <strong>Sphere focus:</strong> Correspondence (wards and keys), Forces (the lights), Matter (the Device).</p>\n<h3>12. The Prisoner</h3>\n<p><strong>Setup.</strong> For when a character was captured, or the Node was seized. That character wakes in a white room holding their card, and the card is warm. <strong>Twist.</strong> The facility was built over an old motel on another highway, and the card can feel the Starlite's sister under the floor. Escape, rescue, and a second motel are all the same story.</p>\n<p><strong>Sphere focus:</strong> Correspondence (locate), Prime (the sister Node), Mind (survive debriefing).</p>\n<h3>13. The Waiting Book</h3>\n<p><strong>Setup.</strong> A week after the Node is secured, the lamp in Ida Teague's window lights at 11:00 every night, and a new line appears in Della's waiting book, in her hand: <em>Found it. They're all here, and it is very polite, and it won't let anyone check out.</em> <strong>Twist.</strong> Room 11 has no fixed door. It opens wherever a guest with nowhere else to go takes off their shoes, and its only window is Ida Teague's, the one that faces the court. Whatever checked in (Hook 8) has been keeping house with Della for thirty-nine years, and <span class=\"rtwt-errata\" title=\"Rules-review correction\">the six people on the roadside board who vanished after 1968</span> are its guests.</p>\n<p><strong>Sphere focus:</strong> Spirit (what sits in the chair), Correspondence (a door that isn't anywhere), Time (1987, and 11:58 on the 24th).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!CpnAZCBSFk1hWV6T.4C5uTnRFSBGjB7PK"
+    }
+  ],
+  "folder": "HZtRCY6N6GFar5MW",
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!CpnAZCBSFk1hWV6T"
+}

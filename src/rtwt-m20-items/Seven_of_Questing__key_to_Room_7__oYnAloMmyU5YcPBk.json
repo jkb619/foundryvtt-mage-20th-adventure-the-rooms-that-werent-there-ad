@@ -1,0 +1,29 @@
+{
+  "_id": "oYnAloMmyU5YcPBk",
+  "folder": "W1XED5hXeeolGrli",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Seven of Questing (key to Room 7)",
+  "type": "gear",
+  "img": "modules/rooms-that-werent-there/assets/art/card-back.webp",
+  "system": {
+    "description": "<p>Hangs from hook 7 of the pegboard in a clear diamond-shaped key fob. Opens Room 7, the Mirror (Mind): the pocket world on the postcard <em>Lover's Lookout</em>.</p><p><strong>Use as a focus:</strong> −1 difficulty for Mind Effects in its own room, and in the Mending when plugged into jack 7 (only for Mind). A freed Room 7 banks 1 success on the <strong>Curtain</strong> at the start of the Mending.</p><p><strong>Cards left on the pegboard are a liability:</strong> once Room 0 has been opened, an agent holding one can open it too.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oYnAloMmyU5YcPBk"
+}

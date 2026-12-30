@@ -1,0 +1,26 @@
+{
+  "_id": "lsnOTkyg13zPHPZe",
+  "name": "Register Track (0–10)",
+  "type": "script",
+  "img": "icons/svg/book.svg",
+  "command": "// The Register tracker. Stores its value on this macro.\nconst key = \"register\", max = 10, label = \"The Register\";\nconst cur = this.getFlag(\"world\", key) ?? 0;\nconst show = async (v) => {\n  const pips = Array.from({length: max}, (_, i) => i < v ? \"■\" : \"□\").join(\" \");\n  ChatMessage.create({speaker: {alias: \"The Starlite\"}, whisper: ChatMessage.getWhisperRecipients(\"GM\"),\n    content: `<h3>${label}: ${v} / ${max}</h3><p style=\"font-size:1.4em;letter-spacing:2px\">${pips}</p><p><em>1–2 Notice · 3–4 Objects · 5–6 Shifts · 7–8 Evicts · 9–10 No Vacancy</em></p>`});\n};\nnew foundry.applications.api.DialogV2({\n  window: {title: label},\n  content: `<p>Current ${label}: <strong>${cur}</strong> / ${max}</p>`,\n  buttons: [\n    {action: \"dec\", label: \"−1\", callback: async () => { const v = Math.max(0, cur - 1); await this.setFlag(\"world\", key, v); show(v); }},\n    {action: \"inc\", label: \"+1\", default: true, callback: async () => { const v = Math.min(max, cur + 1); await this.setFlag(\"world\", key, v); show(v); }},\n    {action: \"reset\", label: \"Reset\", callback: async () => { await this.setFlag(\"world\", key, 0); show(0); }}\n  ]\n}).render({force: true});",
+  "scope": "global",
+  "folder": "i3g9WESwL2DFmoFY",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "author": null,
+  "_key": "!macros!lsnOTkyg13zPHPZe"
+}

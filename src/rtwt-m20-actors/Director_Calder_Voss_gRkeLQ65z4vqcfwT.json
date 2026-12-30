@@ -1,0 +1,308 @@
+{
+  "_id": "gRkeLQ65z4vqcfwT",
+  "name": "Director Calder Voss",
+  "img": "modules/rooms-that-werent-there/assets/art/calder-voss.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Director, New World Order (voice on the channel)",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "New World Order",
+      "sect": "",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 1,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 1,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 1,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 1,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 1,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 1,
+        "spec": ""
+      },
+      "perception": {
+        "value": 1,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 1,
+        "spec": ""
+      },
+      "wits": {
+        "value": 1,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 0,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 0,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 0,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 0,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 0,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 0,
+      "max": 0
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Present only as a voice.</strong> Enlightenment 5, but he cannot act directly tonight. The adventure gives no other traits, so this sheet records only what the book states.</p><p><strong>What he can do:</strong> set the amalgam's Rules of Engagement (AFET 2 on arrival; AFET 3 when a character injures an agent or the clock reaches 4; AFET 4 only if an agent is killed or a character uses vulgar attack magick on an agent). At clock 4 he authorizes a sweeper team, which arrives at 6. He can offer a deal: walk away and he forgets their names. Played well, the jukebox drowns him out whenever he talks too long; it plays loudest over the radio speaker.</p><blockquote class=\"rtwt-readaloud\"><p>\"Agent Hale's channel is open. I am Director Calder Voss. You are on an unregistered Node flagged for containment. Identify yourselves and step out to the road.\"</p></blockquote><p>If the Node is secured, his last line is: <em>\"Noted. The variables remain. We will adjust.\"</em> From then on he is a shared Enemy.</p>",
+    "arete": 5,
+    "spheres": {
+      "correspondence": {
+        "value": 0,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 0,
+        "spec": ""
+      },
+      "mind": {
+        "value": 0,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 0,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "",
+      "practice": "",
+      "instruments": ""
+    },
+    "resonance": [],
+    "technocratic": true
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Director Calder Voss",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/calder-voss.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!gRkeLQ65z4vqcfwT"
+}

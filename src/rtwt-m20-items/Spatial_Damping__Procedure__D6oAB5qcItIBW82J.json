@@ -1,0 +1,48 @@
+{
+  "_id": "D6oAB5qcItIBW82J",
+  "folder": "sUheLVebtHZR1GY2",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Spatial Damping (Procedure)",
+  "type": "rote",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p><strong>Data 2, difficulty 5.</strong> Coincidental here: Lena works it through a surveyor's transit and steel tape. She thickens space around Room 0's door; each success subtracts one success from a Correspondence Effect within 20 feet (Thicken Space, M20 p. 513).</p><p><strong>Against the Mending:</strong> one strand unravels (−1 from the track) each turn she succeeds; against a lone mage, +1 difficulty to the Weaver instead.</p><p><strong>Coming back into Room 0 through her damping:</strong> Perception + Awareness or Arete (difficulty 6), needing one success after hers are subtracted. Correspondence 1 gives −2 difficulty.</p>",
+    "source": "",
+    "spheres": {
+      "correspondence": 2,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 0,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "style": "coincidental",
+    "faction": "",
+    "practice": "",
+    "instruments": "",
+    "successes": "",
+    "roll": {
+      "attribute": "",
+      "ability": ""
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!D6oAB5qcItIBW82J"
+}

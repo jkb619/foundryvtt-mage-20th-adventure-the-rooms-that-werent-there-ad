@@ -1,0 +1,122 @@
+{
+  "_id": "2ugeRakk3HZjnZyZ",
+  "name": "Mile 31: What a Sleeper Sees",
+  "active": false,
+  "navigation": false,
+  "navOrder": 2000,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/art/sleeper-ruin.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 1280,
+  "height": 720,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/art/sleeper-ruin.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!2ugeRakk3HZjnZyZ.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "llJI9xNfHK6gjvfN",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "gauntlet": 3,
+      "ambience": {
+        "on": true,
+        "space": "open",
+        "layers": {
+          "wind": 0.4,
+          "night": 0.3
+        },
+        "note": "Wind over corn stubble at an empty crossroads, crickets."
+      },
+      "description": "Theater of the mind: what a Sleeper sees at Mile 31 (Ch. 2). A wreck with a broken sign and a condemned notice, always, however much the characters repair. Use it for Sleeper companions and the dawn drive-by."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!2ugeRakk3HZjnZyZ"
+}

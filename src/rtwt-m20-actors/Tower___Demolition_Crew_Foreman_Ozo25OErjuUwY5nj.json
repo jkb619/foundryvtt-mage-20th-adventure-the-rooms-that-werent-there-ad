@@ -1,0 +1,338 @@
+{
+  "_id": "Ozo25OErjuUwY5nj",
+  "name": "Tower — Demolition-Crew Foreman",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-xvi-tower.webp",
+  "folder": "RnjFcUBsnZmn80yc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Demolition-Crew Foreman",
+      "nature": "Builder",
+      "demeanor": "Director",
+      "essence": "",
+      "affiliation": "Verbenae",
+      "sect": "Verbena-leaning, not yet a member",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 3,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 2,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 3,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 2,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 1,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 2,
+        "spec": ""
+      },
+      "perception": {
+        "value": 2,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 3,
+        "spec": ""
+      },
+      "wits": {
+        "value": 3,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 1,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 2,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 1,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 1,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 2,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 3,
+        "spec": "Construction"
+      },
+      "drive": {
+        "value": 1,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 0,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 2,
+        "spec": ""
+      },
+      "technology": {
+        "value": 1,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 1,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 1,
+        "spec": ""
+      },
+      "occult": {
+        "value": 1,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 2,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 5,
+      "max": 5
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVI The Tower</strong>. Their card points to <strong>The Slab (Matter, Entropy, Life)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Verbenae: Life. See Quick-Start Concepts in Appendix Three.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 0,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 1,
+        "spec": ""
+      },
+      "matter": {
+        "value": 2,
+        "spec": ""
+      },
+      "mind": {
+        "value": 0,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 1,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "Everything is alive and everything settles; you build with the land, not against it.",
+      "practice": "Witchcraft / building lore",
+      "instruments": "Hard hat, plumb bob, seeds in a pocket"
+    },
+    "resonance": [],
+    "technocratic": false
+  },
+  "items": [
+    {
+      "_id": "KIFVbm6VbnhC7k3n",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "XVI The Tower (Starlite card)",
+      "type": "gear",
+      "img": "modules/rooms-that-werent-there/assets/art/tarot-xvi-tower.webp",
+      "system": {
+        "description": "<p><em>A tall structure split by light, figures falling from it, and a hairline crack running out of the picture and across the border.</em></p><p><strong>Points to:</strong> the Slab (Matter, Entropy, Life).</p><p>On the back: the Starlite logo and <em>Mile 31 · Tonight · Check-in 11:00</em>. About 1 point of Tass.</p>",
+        "source": "",
+        "quantity": 1
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Ozo25OErjuUwY5nj.KIFVbm6VbnhC7k3n"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Tower — Demolition-Crew Foreman",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/pregen-tower.webp"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Ozo25OErjuUwY5nj"
+}

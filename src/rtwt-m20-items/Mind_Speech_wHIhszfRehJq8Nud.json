@@ -1,0 +1,33 @@
+{
+  "_id": "wHIhszfRehJq8Nud",
+  "folder": "ypRmK1A69jqIq9p3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Mind Speech",
+  "type": "power",
+  "img": "icons/svg/sun.svg",
+  "system": {
+    "description": "<p>As lines in the register, in a hand nobody recognizes. (Charms, M20 pp. 490–494.)</p>",
+    "source": "",
+    "kind": "charm",
+    "value": 0,
+    "cost": "",
+    "pool": "",
+    "difficulty": 6
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wHIhszfRehJq8Nud"
+}

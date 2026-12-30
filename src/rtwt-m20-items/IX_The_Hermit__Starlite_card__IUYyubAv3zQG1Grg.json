@@ -1,0 +1,29 @@
+{
+  "_id": "IUYyubAv3zQG1Grg",
+  "folder": "W1XED5hXeeolGrli",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "IX The Hermit (Starlite card)",
+  "type": "gear",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-ix-hermit.webp",
+  "system": {
+    "description": "<p><em>A figure resonant with you walks a night highway holding up a lantern. Far down the road, a small sign glows.</em></p><p><strong>Points to:</strong> the Light (Prime, Time). A dreamer working this Need gains −1 difficulty (Appropriate Resonance).</p><p>On the back: the Starlite logo and, in blue ballpoint, <em>Mile 31 · Tonight · Check-in 11:00</em>. Holds about 1 point of Tass; spending it means the card no longer opens doors.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IUYyubAv3zQG1Grg"
+}

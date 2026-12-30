@@ -1,0 +1,22 @@
+{
+  "_id": "yNThrPp8cwXAbTl3",
+  "name": "Agent Gear and Devices",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200,
+  "color": "#3c3c46",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!yNThrPp8cwXAbTl3"
+}

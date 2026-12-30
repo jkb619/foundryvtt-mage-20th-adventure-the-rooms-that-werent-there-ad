@@ -1,0 +1,29 @@
+{
+  "_id": "gu4NB1vGt2760iCb",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Clipboard of county property records",
+  "type": "gear",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p>Derek Cho has already looked up who owns the land at Mile 31. The county assessor has the lot at nine hundred dollars. Cho thinks the assessor is wrong.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gu4NB1vGt2760iCb"
+}

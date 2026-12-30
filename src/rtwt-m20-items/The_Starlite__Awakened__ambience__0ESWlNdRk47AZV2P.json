@@ -1,0 +1,44 @@
+{
+  "_id": "0ESWlNdRk47AZV2P",
+  "name": "The Starlite, Awakened (ambience)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>The Starlite, as the Awakened See It</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A tidy 1960s motor court at night, alive and humming: a neon star sign buzzing at full strength, a VACANCY sign flickering, crickets, a jukebox playing faintly across the lot. Seamless loop, no voices.",
+    "text": "",
+    "speaker": "",
+    "seconds": 30,
+    "loop": true,
+    "volume": 0.5,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "YtaMKgihnKJz0KGg"
+  },
+  "_key": "!items!0ESWlNdRk47AZV2P"
+}

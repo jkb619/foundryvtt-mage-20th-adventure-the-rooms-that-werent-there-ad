@@ -1,0 +1,338 @@
+{
+  "_id": "iN2c56x1Un2stOPR",
+  "name": "Luna — Ghost-Tour Guide",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-xviii-luna.webp",
+  "folder": "RnjFcUBsnZmn80yc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Ghost-Tour Guide",
+      "nature": "Visionary",
+      "demeanor": "Performer",
+      "essence": "",
+      "affiliation": "Cult of Ecstasy",
+      "sect": "Cult of Ecstasy-leaning, not yet a member",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 2,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 2,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 2,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 3,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 3,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 3,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 2,
+        "spec": ""
+      },
+      "wits": {
+        "value": 2,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 1,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 2,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 2,
+        "spec": ""
+      },
+      "expression": {
+        "value": 3,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 2,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 1,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 2,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 0,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 1,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 1,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 0,
+        "spec": ""
+      },
+      "academics": {
+        "value": 1,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 1,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 1,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 3,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 5,
+      "max": 5
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVIII Luna</strong>. Their card points to <strong>The Curtain (Mind, Forces)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 0,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 1,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 0,
+        "spec": ""
+      },
+      "mind": {
+        "value": 2,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 1,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "Reality is a story told in the dark; the right telling changes it.",
+      "practice": "Crazy wisdom / storytelling",
+      "instruments": "Lantern, patter, a deck of her own"
+    },
+    "resonance": [],
+    "technocratic": false
+  },
+  "items": [
+    {
+      "_id": "NuibDofS6zDeClZu",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "XVIII Luna (Starlite card)",
+      "type": "gear",
+      "img": "modules/rooms-that-werent-there/assets/art/tarot-xviii-luna.webp",
+      "system": {
+        "description": "<p><em>A full moon over a motel court, a curtain half drawn across a lit window, and two beasts howling at either side of a dry pool.</em></p><p><strong>Points to:</strong> the Curtain (Mind, Forces).</p><p>On the back: the Starlite logo and <em>Mile 31 · Tonight · Check-in 11:00</em>. About 1 point of Tass.</p>",
+        "source": "",
+        "quantity": 1
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!iN2c56x1Un2stOPR.NuibDofS6zDeClZu"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Luna — Ghost-Tour Guide",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/pregen-luna.webp"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!iN2c56x1Un2stOPR"
+}

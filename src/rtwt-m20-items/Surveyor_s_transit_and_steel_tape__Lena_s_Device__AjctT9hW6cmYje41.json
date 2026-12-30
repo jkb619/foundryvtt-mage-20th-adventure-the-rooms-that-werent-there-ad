@@ -1,0 +1,52 @@
+{
+  "_id": "AjctT9hW6cmYje41",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Surveyor's transit and steel tape (Lena's Device)",
+  "type": "wonder",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "description": "<p>Lena Voss's metric-field Device, dressed as period survey gear so her Procedures stay coincidental at the Starlite. Focus for <em>Spatial Damping</em> and <em>Stress Analysis</em>.</p><p>Her tape never gives the same number twice along the breezeway.</p>",
+    "source": "",
+    "kind": "device",
+    "rating": 1,
+    "arete": 0,
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 0,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "quintessence": {
+      "value": 0,
+      "max": 0
+    },
+    "backgroundCost": 0,
+    "technocratic": true,
+    "convention": "Iteration X",
+    "vulgar": false,
+    "silent": true,
+    "counters": false
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AjctT9hW6cmYje41"
+}

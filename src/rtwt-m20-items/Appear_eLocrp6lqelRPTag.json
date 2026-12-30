@@ -1,0 +1,33 @@
+{
+  "_id": "eLocrp6lqelRPTag",
+  "folder": "ypRmK1A69jqIq9p3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Appear",
+  "type": "power",
+  "img": "icons/svg/sun.svg",
+  "system": {
+    "description": "<p>At the desk only. Nobody is behind the desk until someone rings the bell, and then somebody always is. (Charms, M20 pp. 490–494.)</p>",
+    "source": "",
+    "kind": "charm",
+    "value": 0,
+    "cost": "",
+    "pool": "",
+    "difficulty": 6
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eLocrp6lqelRPTag"
+}

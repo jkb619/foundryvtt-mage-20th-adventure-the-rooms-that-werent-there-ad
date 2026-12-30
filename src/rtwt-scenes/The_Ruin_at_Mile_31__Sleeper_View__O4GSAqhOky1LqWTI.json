@@ -1,0 +1,664 @@
+{
+  "_id": "O4GSAqhOky1LqWTI",
+  "name": "The Ruin at Mile 31 (Sleeper View)",
+  "active": false,
+  "navigation": true,
+  "navOrder": 100,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/maps/starlite-ruin-sleeper-view.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0.1,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "environment": {
+    "darknessLevel": 0.55,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/maps/starlite-ruin-sleeper-view.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!O4GSAqhOky1LqWTI.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [
+    {
+      "_id": "guEq8a7rK0KxThN2",
+      "entryId": "dc2wTiCrWLPx0esN",
+      "pageId": "PPkmCJ2edPslObFU",
+      "x": 750,
+      "y": 2500,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#ffd27a"
+      },
+      "iconSize": 48,
+      "text": "The roadside board",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!O4GSAqhOky1LqWTI.guEq8a7rK0KxThN2"
+    },
+    {
+      "_id": "yRe8TBdAHK4gQoXC",
+      "entryId": "dc2wTiCrWLPx0esN",
+      "pageId": "PPkmCJ2edPslObFU",
+      "x": 850,
+      "y": 950,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#ffd27a"
+      },
+      "iconSize": 48,
+      "text": "The ruined office and Della's rack",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!O4GSAqhOky1LqWTI.yRe8TBdAHK4gQoXC"
+    },
+    {
+      "_id": "KS4hdLPauteHQjGH",
+      "entryId": "dc2wTiCrWLPx0esN",
+      "pageId": "PPkmCJ2edPslObFU",
+      "x": 3750,
+      "y": 1040,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#ffd27a"
+      },
+      "iconSize": 48,
+      "text": "The camp nobody struck",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!O4GSAqhOky1LqWTI.KS4hdLPauteHQjGH"
+    }
+  ],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [
+    {
+      "_id": "F0VJVLY3xeB2zBDG",
+      "c": [
+        1600,
+        900,
+        1663.3333333333333,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.F0VJVLY3xeB2zBDG"
+    },
+    {
+      "_id": "YLhrEUrHJ6f7QTLz",
+      "c": [
+        1747.7777777777778,
+        900,
+        1874.4444444444443,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.YLhrEUrHJ6f7QTLz"
+    },
+    {
+      "_id": "RkD5O0qW1SJDBtO7",
+      "c": [
+        1958.888888888889,
+        900,
+        2085.5555555555557,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.RkD5O0qW1SJDBtO7"
+    },
+    {
+      "_id": "37RNqHHFnThwgpFp",
+      "c": [
+        2170,
+        900,
+        2296.666666666667,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.37RNqHHFnThwgpFp"
+    },
+    {
+      "_id": "lTlf70R248u8Pcu8",
+      "c": [
+        2381.1111111111113,
+        900,
+        2507.7777777777774,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.lTlf70R248u8Pcu8"
+    },
+    {
+      "_id": "PZ1D0gUUxfQJnhah",
+      "c": [
+        2592.222222222222,
+        900,
+        2718.888888888889,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.PZ1D0gUUxfQJnhah"
+    },
+    {
+      "_id": "oRUhuhvyQAxBAU3F",
+      "c": [
+        2803.3333333333335,
+        900,
+        2930,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.oRUhuhvyQAxBAU3F"
+    },
+    {
+      "_id": "6Wbv5393cExZIwdG",
+      "c": [
+        3014.4444444444443,
+        900,
+        3141.1111111111113,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.6Wbv5393cExZIwdG"
+    },
+    {
+      "_id": "WuMA6c6kbmTrUgP3",
+      "c": [
+        3225.555555555555,
+        900,
+        3352.2222222222217,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.WuMA6c6kbmTrUgP3"
+    },
+    {
+      "_id": "iW3EDPMM1mh1pcN6",
+      "c": [
+        3436.666666666666,
+        900,
+        3550,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.iW3EDPMM1mh1pcN6"
+    },
+    {
+      "_id": "zC98i6XQ4YMIybI8",
+      "c": [
+        1600,
+        400,
+        3550,
+        400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.zC98i6XQ4YMIybI8"
+    },
+    {
+      "_id": "uKOuWrR2cLGCpok9",
+      "c": [
+        1600,
+        400,
+        1600,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.uKOuWrR2cLGCpok9"
+    },
+    {
+      "_id": "joHEG9DT7wlXRDub",
+      "c": [
+        3550,
+        400,
+        3550,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.joHEG9DT7wlXRDub"
+    },
+    {
+      "_id": "8NYYnjq6k2meFpyh",
+      "c": [
+        3550,
+        400,
+        3550,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.8NYYnjq6k2meFpyh"
+    },
+    {
+      "_id": "G57mFYuQkTSah018",
+      "c": [
+        3600,
+        400,
+        3600,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.G57mFYuQkTSah018"
+    },
+    {
+      "_id": "hWPKZiBFa4x1uPic",
+      "c": [
+        600,
+        500,
+        1400,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.hWPKZiBFa4x1uPic"
+    },
+    {
+      "_id": "Q9RRl8Fh3CRhxCFC",
+      "c": [
+        600,
+        500,
+        600,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.Q9RRl8Fh3CRhxCFC"
+    },
+    {
+      "_id": "yvXLdFalFg8pKT99",
+      "c": [
+        1400,
+        500,
+        1400,
+        650
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.yvXLdFalFg8pKT99"
+    },
+    {
+      "_id": "fs3cLcOpPyvTw5We",
+      "c": [
+        1400,
+        650,
+        1400,
+        800
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.fs3cLcOpPyvTw5We"
+    },
+    {
+      "_id": "22KnDyW0AVGB4ubn",
+      "c": [
+        1400,
+        800,
+        1400,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.22KnDyW0AVGB4ubn"
+    },
+    {
+      "_id": "UrP10w3g1zew1Ufx",
+      "c": [
+        600,
+        1300,
+        900,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.UrP10w3g1zew1Ufx"
+    },
+    {
+      "_id": "dJBuGqALyq5YM56r",
+      "c": [
+        1019.9999999999999,
+        1300,
+        1100,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.dJBuGqALyq5YM56r"
+    },
+    {
+      "_id": "JE4WKnZUQk8C0jwn",
+      "c": [
+        1100,
+        1300,
+        1300,
+        1300
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.JE4WKnZUQk8C0jwn"
+    },
+    {
+      "_id": "57wE5VyDL6o0yK6H",
+      "c": [
+        1300,
+        1300,
+        1400,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.57wE5VyDL6o0yK6H"
+    },
+    {
+      "_id": "VHuVVXEy4j9pAse2",
+      "c": [
+        1050,
+        500,
+        1050,
+        950
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.VHuVVXEy4j9pAse2"
+    },
+    {
+      "_id": "4bg5uckDiBGXa6Vf",
+      "c": [
+        1050,
+        950,
+        1160,
+        950
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.4bg5uckDiBGXa6Vf"
+    },
+    {
+      "_id": "w4i8HwgUXT09HFOv",
+      "c": [
+        1280,
+        950,
+        1400,
+        950
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O4GSAqhOky1LqWTI.w4i8HwgUXT09HFOv"
+    }
+  ],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "6HWPFM6YjQHVvCOh",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "gauntlet": 3,
+      "ambience": {
+        "on": true,
+        "space": "open",
+        "layers": {
+          "wind": 0.4,
+          "night": 0.35
+        },
+        "note": "Night wind, paper posters stirring on the roadside board, crickets, a far-off car."
+      },
+      "description": "The same corner lot as a Sleeper sees it, before 11:00 pm or for anyone not searching (Ch. 2, The Ruin by the Road): collapsed motel, vandal tags, the burned mattress in the dry pool, the ruined office with Della's brochure rack and Marisol's camera, the roadside board of missing-persons posters, Ray Dunning's abandoned camp. Nothing done to the ruin adds a Register mark (the motel never sees it). Finding the motel: card-bearers at 11:00 get in automatically; anyone else actively searching rolls Perception + Awareness or Arete at difficulty 6. Gauntlet 3 (the crossroads Node). Hazard: a fall into the dry pool uses the Hazard window's Fall."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!O4GSAqhOky1LqWTI"
+}

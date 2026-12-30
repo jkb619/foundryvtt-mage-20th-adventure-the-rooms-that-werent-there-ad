@@ -1,0 +1,71 @@
+{
+  "_id": "QavNt7tNqnMDoioI",
+  "name": "Handout: The Route 9 Courier, January 3, 1969",
+  "pages": [
+    {
+      "_id": "cKYCiht8dGq3Itb6",
+      "name": "The Route 9 Courier, January 3, 1969",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Route 9 Courier, January 3, 1969</h3>\n<p>LOCAL MOTEL OWNER MISSING; GUESTS REPORT ROOMS THAT WEREN'T THERE By staff. County deputies are searching for Harlan Teague, 46, owner of the Starlite Motor Court at the Route 9 crossroads, who has not been seen since Christmas Eve. Twelve automobiles were found in the motel's lot on December 27, engines cold and keys on the dashboards. Their owners have not been located. Sheriff R. J. Kemper said the motel's rooms were found “neat as a pin, beds turned down, nobody in them.” Several travelers who stayed at the Starlite during the autumn told this paper of strange experiences. A salesman from Indianapolis said he was given Room 11, though the motel has only ten rooms. “I slept there two nights,” he said. “In the morning there was no door.” A woman from Champaign said her window looked out on the ocean. Mr. Teague was known locally for reading cards at the county fair. Anyone with information is asked to call the sheriff's office.</p>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!QavNt7tNqnMDoioI.cKYCiht8dGq3Itb6"
+    }
+  ],
+  "folder": "Uwyi6WENUVw0ezRX",
+  "sort": 200,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": "Ke9gLSSfNBHXF1lX",
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.dc2wTiCrWLPx0esN",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!QavNt7tNqnMDoioI"
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "9qjGwiT5P7puy5qS",
+  "folder": "sUheLVebtHZR1GY2",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Kinetic Redirect (Procedure)",
+  "type": "rote",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p><strong>Forces 2, difficulty 5.</strong> Two successes deflect one ranged attack. <strong>At the Starlite:</strong> a visible deflection is impossible in a 1968 motel, so treat it as vulgar (+1 Register mark).</p>",
+    "source": "",
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 2,
+      "life": 0,
+      "matter": 0,
+      "mind": 0,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "style": "coincidental",
+    "faction": "",
+    "practice": "",
+    "instruments": "",
+    "successes": "",
+    "roll": {
+      "attribute": "",
+      "ability": ""
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9qjGwiT5P7puy5qS"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "AI6yPp2pruB8G62T",
+  "name": "The Mending (music)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "music",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A slow, hopeful build for a ritual at an old hotel cord switchboard: soft organ and warm strings over a ticking pulse, faint telephone-line clicks and hum woven in, rising to a gentle, luminous resolution. No vocals.",
+    "text": "",
+    "speaker": "",
+    "seconds": 120,
+    "loop": false,
+    "volume": 0.55,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "Ke9gLSSfNBHXF1lX"
+  },
+  "_key": "!items!AI6yPp2pruB8G62T"
+}

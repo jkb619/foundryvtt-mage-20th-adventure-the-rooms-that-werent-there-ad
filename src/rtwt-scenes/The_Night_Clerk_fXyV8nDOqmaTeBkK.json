@@ -1,0 +1,122 @@
+{
+  "_id": "fXyV8nDOqmaTeBkK",
+  "name": "The Night Clerk",
+  "active": false,
+  "navigation": false,
+  "navOrder": 2003,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/art/night-clerk.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 864,
+  "height": 1152,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/art/night-clerk.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!fXyV8nDOqmaTeBkK.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "llJI9xNfHK6gjvfN",
+  "sort": 2003,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "gauntlet": 3,
+      "ambience": {
+        "on": true,
+        "space": "room",
+        "layers": {
+          "room": 0.4,
+          "hum": 0.3
+        },
+        "note": "Small motel office: paneling creaks, coffee on the burner, the jukebox low in the corner."
+      },
+      "description": "Theater of the mind: the Night Clerk at the front desk (Ch. 2). Ring the bell and he is there. He won't lie, leave the grounds or open Room 0; he grants up to three favors (Ch. 4: the first free, each later one +1 clock). The office never slams or shifts unless the Register is 9 or more."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!fXyV8nDOqmaTeBkK"
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "m1LypJyb5Ayk4aza",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Biggs X-5 Model R Protector (stun rounds)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "<p>A revolver that chambers any ammunition at the touch of a button (M20 p. 452). Stun rounds deal 4 bashing (the adventure's ruling). Carried by Lena Voss and Marcus Hale.</p><p>Dexterity + Firearms: difficulty 6 within 40 yards, 8 out to 80, 4 within two yards.</p><p><strong>At the Starlite:</strong> its laser sight (M20 p. 453) is overt hypertech: <strong>+1 Register mark</strong> each time it is used.</p>",
+    "source": "",
+    "kind": "ranged",
+    "attribute": "dexterity",
+    "ability": "firearms",
+    "difficulty": 6,
+    "damage": {
+      "base": 4,
+      "strength": false,
+      "type": "bashing"
+    },
+    "range": 40,
+    "rate": 4,
+    "clip": 12,
+    "ammo": 12,
+    "conceal": "",
+    "equipped": true
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!m1LypJyb5Ayk4aza"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "CWWfXW6dXmPIPWYp",
+  "name": "Card: XVI The Tower",
+  "pages": [
+    {
+      "_id": "wosDMqs9CUhmcytU",
+      "name": "XVI The Tower",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "A tall structure split by light, figures falling from it, and a hairline crack running out of the picture and across the border."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/tarot-xvi-tower.webp",
+      "_key": "!journal.pages!CWWfXW6dXmPIPWYp.wosDMqs9CUhmcytU"
+    }
+  ],
+  "folder": "VUAS0eriMx1QMjx2",
+  "sort": 400,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": null,
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.LZIhdS09rl0oAwlx",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!CWWfXW6dXmPIPWYp"
+}

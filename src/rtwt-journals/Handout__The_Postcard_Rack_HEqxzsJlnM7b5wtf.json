@@ -1,0 +1,404 @@
+{
+  "_id": "HEqxzsJlnM7b5wtf",
+  "name": "Handout: The Postcard Rack",
+  "pages": [
+    {
+      "_id": "swgQ25kEhUTedDkN",
+      "name": "The Postcard Rack",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Postcard Rack</h3>\n<ul>\n<li>Greetings from Thunder Flats · a sky full of standing lightning over a desert · (2)</li>\n<li>Sunrise at Glory Falls · a waterfall made of light · (3)</li>\n<li>Old Christmas, U.S.A. · a small-town street in snow, every clock at 11:58 · (4)</li>\n<li>Everywhere-by-the-Sea · a beach seen through a dozen windows at once · (5)</li>\n<li>The Green Country · a valley entirely overgrown, a house under the vines · (6)</li>\n<li>Lover's Lookout · a bridal suite of mirrors facing mirrors · (7)</li>\n<li>Iron Mountain Resort · a lodge made of brass, salt and glass · (8)</li>\n<li>Hitchhiker's Rest · a road shoulder under stars, no ground beneath it · (9)</li>\n<li>Lucky Jack's · a card table, three men, a hand that never ends · (10)</li>\n<li>On the bottom of every card: “Somebody's always on the road.” · Starlite Motor Court, Mile 31</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.swgQ25kEhUTedDkN"
+    },
+    {
+      "_id": "0SxFvSi6zknmVkqX",
+      "name": "(2) Thunder Flats",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 2 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-2-thunder-flats.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.0SxFvSi6zknmVkqX"
+    },
+    {
+      "_id": "Fasw5ZYNryNSp95V",
+      "name": "(3) Glory Falls",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 3 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-3-glory-falls.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.Fasw5ZYNryNSp95V"
+    },
+    {
+      "_id": "4ZlwZxQPtLLpklbj",
+      "name": "(4) Old Christmas",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 4 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-4-old-christmas.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.4ZlwZxQPtLLpklbj"
+    },
+    {
+      "_id": "WASOS19ji9QRXCXe",
+      "name": "(5) Everywhere-by-the-Sea",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 5 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-5-everywhere-by-the-sea.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.WASOS19ji9QRXCXe"
+    },
+    {
+      "_id": "9zeOV1Ud8rnTwD8V",
+      "name": "(6) The Green Country",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 6 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-6-the-green-country.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.9zeOV1Ud8rnTwD8V"
+    },
+    {
+      "_id": "SzKA2QPnwGIE0sCJ",
+      "name": "(7) Lover's Lookout",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 7 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-7-lovers-lookout.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.SzKA2QPnwGIE0sCJ"
+    },
+    {
+      "_id": "kuGmIwegvSX8MXU3",
+      "name": "(8) Iron Mountain",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 8 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-8-iron-mountain.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.kuGmIwegvSX8MXU3"
+    },
+    {
+      "_id": "6QX22PtMGXHheSLW",
+      "name": "(9) Hitchhiker's Rest",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 9 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-9-hitchhikers-rest.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.6QX22PtMGXHheSLW"
+    },
+    {
+      "_id": "H5amWOJZYXOw2fTA",
+      "name": "(10) Lucky Jack's",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "Door number 10 in the corner. \"Somebody's always on the road.\""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/postcards/room-10-lucky-jacks.webp",
+      "_key": "!journal.pages!HEqxzsJlnM7b5wtf.H5amWOJZYXOw2fTA"
+    }
+  ],
+  "folder": "Uwyi6WENUVw0ezRX",
+  "sort": 800,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": "Ke9gLSSfNBHXF1lX",
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.dc2wTiCrWLPx0esN",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!HEqxzsJlnM7b5wtf"
+}

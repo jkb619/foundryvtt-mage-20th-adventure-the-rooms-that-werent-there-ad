@@ -1,0 +1,22 @@
+{
+  "_id": "RnjFcUBsnZmn80yc",
+  "name": "Pregenerated Cabal",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100,
+  "color": "#268c8a",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!RnjFcUBsnZmn80yc"
+}

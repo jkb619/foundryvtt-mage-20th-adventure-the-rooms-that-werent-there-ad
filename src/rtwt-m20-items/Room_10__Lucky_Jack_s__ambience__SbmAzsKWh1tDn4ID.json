@@ -1,0 +1,44 @@
+{
+  "_id": "SbmAzsKWh1tDn4ID",
+  "name": "Room 10: Lucky Jack's (ambience)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>Room 10: Lucky Jack's (Entropy)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A smoky card room: cards shuffled and dealt, poker chips clicking into a big pot, three men muttering and sighing without words, a hanging lamp creaking on its chain. Seamless loop, no clear speech.",
+    "text": "",
+    "speaker": "",
+    "seconds": 30,
+    "loop": true,
+    "volume": 0.5,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "7lwqqcgrHc1gqGrA"
+  },
+  "_key": "!items!SbmAzsKWh1tDn4ID"
+}

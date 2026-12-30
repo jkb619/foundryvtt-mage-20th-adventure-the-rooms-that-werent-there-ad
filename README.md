@@ -20,7 +20,21 @@ Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mil
 
 Each system has its own Adventure pack, character pack and item pack. Foundry shows only the packs that match your world's system.
 
-Requires Foundry VTT v13 or later (verified on v14).
+Requires Foundry VTT v13 or later (verified on v14). The mta20 version needs mta20 1.8.142 or later.
+
+## What's new in 1.2.0 (mta20 version)
+
+- Scenes carry the system's era, Gauntlet and ambience settings, plus a Storyteller note the co-GM reads; the 1968 rooms keep their date.
+- 23 sound cues, ready for the Storyteller (or the AI) to make.
+- The agents' Devices, the pacification spray and the sedative injector use the current system rules, and every NPC and pregen is ready for the AI combat director.
+- A Co-GM Story Bible, so the AI Game Master can run the adventure; a macro that reveals the dream cards to the table.
+- Text restored where the original conversion scrambled it, a light prose pass, house rulings labelled, page citations corrected, and a one-page minimum-rules summary.
+
+The World of Darkness version is unchanged.
+
+## Source
+
+`src/` holds the packs as editable JSON. Rebuild a pack with `npx @foundryvtt/foundryvtt-cli package pack -n <pack> --in src/<pack> --out packs`. `dev/build-scripts/` holds the original conversion scripts.
 
 ## Installation
 

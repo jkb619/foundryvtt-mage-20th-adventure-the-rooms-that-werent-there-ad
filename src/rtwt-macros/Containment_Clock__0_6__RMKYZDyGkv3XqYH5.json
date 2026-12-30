@@ -1,0 +1,26 @@
+{
+  "_id": "RMKYZDyGkv3XqYH5",
+  "name": "Containment Clock (0–6)",
+  "type": "script",
+  "img": "icons/svg/clockwork.svg",
+  "command": "// Containment Clock tracker. Stores its value on this macro.\nconst key = \"clock\", max = 6, label = \"Containment Clock\";\nconst cur = this.getFlag(\"world\", key) ?? 0;\nconst show = async (v) => {\n  const pips = Array.from({length: max}, (_, i) => i < v ? \"■\" : \"□\").join(\" \");\n  ChatMessage.create({speaker: {alias: \"The Starlite\"}, whisper: ChatMessage.getWhisperRecipients(\"GM\"),\n    content: `<h3>${label}: ${v} / ${max}</h3><p style=\"font-size:1.4em;letter-spacing:2px\">${pips}</p><p><em>3: Lena and Ruiz try Room 0 · 4: AFET 3, sweepers authorized · 6: the Device deploys, Node seized</em></p>`});\n};\nnew foundry.applications.api.DialogV2({\n  window: {title: label},\n  content: `<p>Current ${label}: <strong>${cur}</strong> / ${max}</p>`,\n  buttons: [\n    {action: \"dec\", label: \"−1\", callback: async () => { const v = Math.max(0, cur - 1); await this.setFlag(\"world\", key, v); show(v); }},\n    {action: \"inc\", label: \"+1\", default: true, callback: async () => { const v = Math.min(max, cur + 1); await this.setFlag(\"world\", key, v); show(v); }},\n    {action: \"reset\", label: \"Reset\", callback: async () => { await this.setFlag(\"world\", key, 0); show(0); }}\n  ]\n}).render({force: true});",
+  "scope": "global",
+  "folder": "i3g9WESwL2DFmoFY",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "author": null,
+  "_key": "!macros!RMKYZDyGkv3XqYH5"
+}

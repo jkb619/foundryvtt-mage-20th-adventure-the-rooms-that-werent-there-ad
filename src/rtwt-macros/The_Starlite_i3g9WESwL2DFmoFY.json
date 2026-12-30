@@ -1,0 +1,22 @@
+{
+  "_id": "i3g9WESwL2DFmoFY",
+  "name": "The Starlite",
+  "type": "Macro",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100,
+  "color": "#c4302c",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!i3g9WESwL2DFmoFY"
+}

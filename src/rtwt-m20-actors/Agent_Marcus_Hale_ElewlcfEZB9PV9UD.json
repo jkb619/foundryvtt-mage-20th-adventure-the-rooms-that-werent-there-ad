@@ -1,0 +1,635 @@
+{
+  "_id": "ElewlcfEZB9PV9UD",
+  "name": "Agent Marcus Hale",
+  "img": "modules/rooms-that-werent-there/assets/art/marcus-hale.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Narrative Specialist (Watchers)",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "New World Order",
+      "sect": "Watchers",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 2,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 2,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 2,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 4,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 4,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 3,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 3,
+        "spec": ""
+      },
+      "wits": {
+        "value": 4,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 2,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 1,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 3,
+        "spec": ""
+      },
+      "expression": {
+        "value": 3,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 2,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 2,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 4,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 2,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 0,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 0,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 7,
+      "max": 7
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>New World Order — Narrative Specialist (Watchers)</strong></p><p><strong>Disposition:</strong> professionally calm, almost paternal; narrates quietly into his radio.</p><p><strong>Motivation:</strong> keep the condemnation story clean and keep the Starlite out of the records for good.</p><p><strong>Stands:</strong> at the roadside sign, with the van radio.</p><p><strong>Opposes the Mending:</strong> his counter-narrative adds +1 difficulty to the Weaver each turn he is active (no roll). A Mind strand that agrees with his story may turn that into +1 success on the Curtain instead (ruling).</p><p><strong>Off-ramp (withdraws if…):</strong> hand him a better story than \"condemned.\" If the characters give him a version he can file (\"historic structure, survey complete, nothing to report\"), he takes it. The Director's people handle memory work later, off-screen.</p><p><strong>Sample line:</strong> \"Nobody's in trouble. It's an old building. Let's all step out to the road.\"</p><p><strong>Hale and the motel.</strong> Hale's story is the one thing at the Starlite that works <em>with</em> the motel's reality: to the world it really is a ruin. Clever players can point this out to him.</p><p><strong>The board in the file.</strong> Hale's copy of the 1969 field file holds a photograph of every poster on the roadside board. The Technocracy doesn't know where those people went either. A character who brings up the board in a parley with Hale gains −1 difficulty on that social roll (ruling).</p><p><em>Technocratic names:</em> Enlightenment = Arete; Data = Correspondence (M20 pp. 173, 524–525). Data normally needs targets on the grid; here the agents' survey gear and the motel's switchboard count as technology on both ends (ruling). Dr. Ruiz uses plain Prime; Primal Utility is the Syndicate's Sphere (M20 p. 526). Inside Room 0 and the guest rooms, all Procedures suffer +1 difficulty for Opposed Resonance. Health: Bruised, Hurt −1, Injured −1, Wounded −2, Mauled −2, Crippled −5, Incapacitated.</p><p><strong>At the Starlite</strong> the agents dress every Procedure as surveying, sampling or paperwork, which keeps it coincidental. Overt hypertech (laser sights, weapon lights, a drone, a glowing sampler, the containment Device) is vulgar on the grounds: +1 Register mark, and the motel reacts against that agent.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 1,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 0,
+        "spec": ""
+      },
+      "mind": {
+        "value": 2,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 0,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "",
+      "practice": "",
+      "instruments": ""
+    },
+    "resonance": [],
+    "technocratic": true
+  },
+  "items": [
+    {
+      "_id": "AFb5D25Yz2YpuFmh",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Biggs X-5 Model R Protector (stun rounds)",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>A revolver that chambers any ammunition at the touch of a button (M20 p. 452). Stun rounds deal 4 bashing (the adventure's ruling). Carried by Lena Voss and Marcus Hale.</p><p>Dexterity + Firearms: difficulty 6 within 40 yards, 8 out to 80, 4 within two yards.</p><p><strong>At the Starlite:</strong> its laser sight (M20 p. 453) is overt hypertech: <strong>+1 Register mark</strong> each time it is used.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 4,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 40,
+        "rate": 4,
+        "clip": 12,
+        "ammo": 12,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.AFb5D25Yz2YpuFmh"
+    },
+    {
+      "_id": "6DCSKvVYKQTer2MG",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Pacification spray",
+      "type": "weapon",
+      "img": "icons/svg/poison.svg",
+      "system": {
+        "description": "<p>Removes two dice from the target's pools for one turn per success (M20 p. 453). Carried by Marcus Hale and Elena Ruiz.</p><p><strong>At the Starlite:</strong> looks like any aerosol can; <strong>no Register mark</strong>.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 5,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 3,
+        "rate": 1,
+        "clip": 5,
+        "ammo": 5,
+        "conceal": "",
+        "equipped": true,
+        "onHit": "sedated",
+        "onHitResist": "",
+        "onHitDiff": 7,
+        "onHitOn": "target",
+        "onHitDelivery": "inhaled"
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.6DCSKvVYKQTer2MG"
+    },
+    {
+      "_id": "0l1fuwTxUpTTTOKL",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reinforced field clothing (armor 1)",
+      "type": "armor",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+        "source": "",
+        "rating": 1,
+        "penalty": 0,
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.0l1fuwTxUpTTTOKL"
+    },
+    {
+      "_id": "3os7kkDJR8cNDXsC",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Van radio patched to the Director",
+      "type": "gear",
+      "img": "icons/svg/sound.svg",
+      "system": {
+        "description": "<p>Mundane tech, no Sphere needed. Marcus Hale opens Director Calder Voss's channel and holds out the handset or turns up the van speaker. The jukebox plays loudest over that speaker.</p>",
+        "source": "",
+        "quantity": 1
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.3os7kkDJR8cNDXsC"
+    },
+    {
+      "_id": "HWj5QLTuLrhbI1FD",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Read the Room (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Mind 1, difficulty 4.</strong> Hale senses emotions and surface intentions.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 1,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.HWj5QLTuLrhbI1FD"
+    },
+    {
+      "_id": "ONeYp5OOf4Vkpyk9",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Condemned (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Mind 2, Create Impressions.</strong> He keeps narrating the motel as a ruin: \"structure unsafe, roof compromised, no occupancy since 1971.\" If he aims it at one mage, the difficulty is their Willpower + 3, so it is mostly a story told to the world, not a weapon.</p><p><strong>Against the Mending:</strong> no roll; the Weaver's difficulty rises by +1 every turn he is active.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 2,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.ONeYp5OOf4Vkpyk9"
+    },
+    {
+      "_id": "OuBikpZYmcDSWEMS",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Locate Anomaly (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Data 1, difficulty 4.</strong> He senses spatial warps nearby.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 1,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.OuBikpZYmcDSWEMS"
+    },
+    {
+      "_id": "Ywt567s6CrtqrMzk",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Media",
+      "type": "ability",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "",
+        "source": "",
+        "group": "knowledge",
+        "value": 3,
+        "spec": ""
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!ElewlcfEZB9PV9UD.Ywt567s6CrtqrMzk"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Agent Marcus Hale",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/marcus-hale.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!ElewlcfEZB9PV9UD"
+}

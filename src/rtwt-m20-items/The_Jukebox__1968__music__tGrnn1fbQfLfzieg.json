@@ -1,0 +1,44 @@
+{
+  "_id": "tGrnn1fbQfLfzieg",
+  "name": "The Jukebox, 1968 (music)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "music",
+    "origin": "ai",
+    "src": "",
+    "prompt": "An original late-1960s pop-rock instrumental with warm organ, jangly electric guitar and a soft backbeat, heard through a motel jukebox and old outdoor speakers along a breezeway: slightly tinny, lots of spring reverb, faint vinyl crackle. Wistful, late at night. No vocals.",
+    "text": "",
+    "speaker": "",
+    "seconds": 120,
+    "loop": true,
+    "volume": 0.45,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "Ke9gLSSfNBHXF1lX"
+  },
+  "_key": "!items!tGrnn1fbQfLfzieg"
+}

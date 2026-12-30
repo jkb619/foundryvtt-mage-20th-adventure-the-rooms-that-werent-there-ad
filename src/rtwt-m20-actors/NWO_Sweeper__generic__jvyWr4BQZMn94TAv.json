@@ -1,0 +1,377 @@
+{
+  "_id": "jvyWr4BQZMn94TAv",
+  "name": "NWO Sweeper (generic)",
+  "img": "modules/rooms-that-werent-there/assets/tokens/nwo-sweeper.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mortal",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "",
+      "sect": "",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 3,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 3,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 3,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 2,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 2,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 2,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 2,
+        "spec": ""
+      },
+      "wits": {
+        "value": 3,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 2,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 2,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 0,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 2,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 2,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 3,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 2,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 2,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 0,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 0,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 5,
+      "max": 5
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p>Authorized by Director Voss at containment clock 4; the team arrives at 6, when the Device deploys. <em>Module note:</em> the adventure gives no traits; these are generic values for an enhanced Technocratic operative (no Spheres). Use several.</p>",
+    "faith": 0,
+    "quintessence": 0
+  },
+  "items": [
+    {
+      "_id": "xWiqaHYtPvSNiyyx",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Biggs X-5 Model R Protector (stun rounds)",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>A revolver that chambers any ammunition at the touch of a button (M20 p. 452). Stun rounds deal 4 bashing (the adventure's ruling). Carried by Lena Voss and Marcus Hale.</p><p>Dexterity + Firearms: difficulty 6 within 40 yards, 8 out to 80, 4 within two yards.</p><p><strong>At the Starlite:</strong> its laser sight (M20 p. 453) is overt hypertech: <strong>+1 Register mark</strong> each time it is used.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 4,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 40,
+        "rate": 4,
+        "clip": 12,
+        "ammo": 12,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jvyWr4BQZMn94TAv.xWiqaHYtPvSNiyyx"
+    },
+    {
+      "_id": "uEoK3D8fLNJzZ9wl",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Taser",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>No extra damage for successes (M20 p. 453). A target who takes damage equal to or greater than their Stamina in one hit is stunned (M20 p. 417). Carried by Lena Voss.</p><p><strong>At the Starlite:</strong> too modern for the motel, <strong>+1 Register mark</strong> per use.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 5,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 5,
+        "rate": 1,
+        "clip": 1,
+        "ammo": 1,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jvyWr4BQZMn94TAv.uEoK3D8fLNJzZ9wl"
+    },
+    {
+      "_id": "kjTZ32LGhdOtsj2S",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reinforced field clothing (armor 1)",
+      "type": "armor",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+        "source": "",
+        "rating": 1,
+        "penalty": 0,
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jvyWr4BQZMn94TAv.kjTZ32LGhdOtsj2S"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "NWO Sweeper (generic)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/nwo-sweeper.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!jvyWr4BQZMn94TAv"
+}

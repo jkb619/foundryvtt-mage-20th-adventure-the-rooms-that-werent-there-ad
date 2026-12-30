@@ -1,0 +1,29 @@
+{
+  "_id": "ckZi5Dp3MlRcMxMz",
+  "folder": "W1XED5hXeeolGrli",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Ace of Questing (hook 1, the office)",
+  "type": "gear",
+  "img": "modules/rooms-that-werent-there/assets/art/card-back.webp",
+  "system": {
+    "description": "<p>Hook 1 on the pegboard: the desk, \"where every journey checks in.\" If the Mending collapses, the Clerk's last act leaves the Ace of Questing as a little Tass.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ckZi5Dp3MlRcMxMz"
+}

@@ -1,0 +1,587 @@
+{
+  "_id": "e2PYtXla4niyCOq6",
+  "name": "Agent Derek Cho",
+  "img": "modules/rooms-that-werent-there/assets/art/derek-cho.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Resource Evaluator",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "Syndicate",
+      "sect": "",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 2,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 2,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 2,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 3,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 4,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 3,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 3,
+        "spec": ""
+      },
+      "wits": {
+        "value": 4,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 2,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 1,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 3,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 2,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 2,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 0,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 2,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 2,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 6,
+      "max": 6
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Syndicate — Resource Evaluator</strong></p><p><strong>Disposition:</strong> pragmatic, slightly amused, always calculating cost. He has a clipboard of property records and has clearly already looked up who owns the land.</p><p><strong>Motivation:</strong> determine whether the Node has usable value. He prefers a quick deal or a withdrawal.</p><p><strong>Stands:</strong> on the courtyard walkway by the ice machine, watching through Room 0's window.</p><p><strong>Opposes the Mending:</strong> his nudge adds +1 difficulty to one caster's roll.</p><p><strong>Off-ramp (withdraws if…):</strong> a deal: a future favor, a promise of first refusal, or the location of a \"less valuable\" Node. He also recruits any character who seems open to it. He is the only agent who will pay the Clerk $8 for a room, which removes one Register mark and amuses him enormously.</p><p><strong>Sample line:</strong> \"The county assessor has this lot at nine hundred dollars. I think the county assessor is wrong.\"</p><p><em>Technocratic names:</em> Enlightenment = Arete; Data = Correspondence (M20 pp. 173, 524–525). Data normally needs targets on the grid; here the agents' survey gear and the motel's switchboard count as technology on both ends (ruling). Dr. Ruiz uses plain Prime; Primal Utility is the Syndicate's Sphere (M20 p. 526). Inside Room 0 and the guest rooms, all Procedures suffer +1 difficulty for Opposed Resonance. Health: Bruised, Hurt −1, Injured −1, Wounded −2, Mauled −2, Crippled −5, Incapacitated.</p><p><strong>At the Starlite</strong> the agents dress every Procedure as surveying, sampling or paperwork, which keeps it coincidental. Overt hypertech (laser sights, weapon lights, a drone, a glowing sampler, the containment Device) is vulgar on the grounds: +1 Register mark, and the motel reacts against that agent.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 0,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 2,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 0,
+        "spec": ""
+      },
+      "mind": {
+        "value": 1,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 0,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "",
+      "practice": "",
+      "instruments": ""
+    },
+    "resonance": [],
+    "technocratic": true
+  },
+  "items": [
+    {
+      "_id": "5peFLvsPVF4C6ViR",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Biggs X-5 Model A Protector (lethal rounds)",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>Can fire three-round bursts (M20 p. 452). Carried by Derek Cho; drawn <strong>only at AFET 4</strong>, and Calder's standing order forbids firing it within 10 yards of Room 0 or the pool.</p><p><strong>At the Starlite:</strong> every lethal round fired on the grounds is damage to the motel (+1 Register mark). A round fired near the pool or Room 0 anyway (an agent breaking orders, or a character with a captured gun) also advances the containment clock one segment.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 5,
+          "strength": false,
+          "type": "lethal"
+        },
+        "range": 40,
+        "rate": 4,
+        "clip": 13,
+        "ammo": 13,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.5peFLvsPVF4C6ViR"
+    },
+    {
+      "_id": "A6CKm78B2yJ2sFcj",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reinforced field clothing (armor 1)",
+      "type": "armor",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+        "source": "",
+        "rating": 1,
+        "penalty": 0,
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.A6CKm78B2yJ2sFcj"
+    },
+    {
+      "_id": "2rzqv7EgW1mOhiMt",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Clipboard of county property records",
+      "type": "gear",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Derek Cho has already looked up who owns the land at Mile 31. The county assessor has the lot at nine hundred dollars. Cho thinks the assessor is wrong.</p>",
+        "source": "",
+        "quantity": 1
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.2rzqv7EgW1mOhiMt"
+    },
+    {
+      "_id": "HyWlmumSzyMMNzQK",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Probability Nudge (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Entropy 2, Control Probability, difficulty 5.</strong> +1 difficulty to one character's roll each turn (usually the Weaver's), worked through Room 0's window from the walkway.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 2,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.HyWlmumSzyMMNzQK"
+    },
+    {
+      "_id": "Ejsrp5oMry2LNruS",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Bluff Read (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Mind 1, difficulty 4.</strong> He discerns truth from lies.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 1,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.Ejsrp5oMry2LNruS"
+    },
+    {
+      "_id": "JmMNA5a1KtcYBfH1",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Spot Weakness (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Entropy 1, difficulty 4.</strong> He finds the flaw in an Effect or an argument and gains +1 success on his next Social roll against that character.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 1,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.JmMNA5a1KtcYBfH1"
+    },
+    {
+      "_id": "4gENAryBnRoN7GHi",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Finance",
+      "type": "ability",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "",
+        "source": "",
+        "group": "knowledge",
+        "value": 4,
+        "spec": ""
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!e2PYtXla4niyCOq6.4gENAryBnRoN7GHi"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Agent Derek Cho",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/derek-cho.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!e2PYtXla4niyCOq6"
+}

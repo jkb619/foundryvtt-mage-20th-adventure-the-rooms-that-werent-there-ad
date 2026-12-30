@@ -1,0 +1,72 @@
+{
+  "_id": "8otJkZHUX1zXky2j",
+  "name": "Card: XVIII Luna",
+  "pages": [
+    {
+      "_id": "nIyTgUiOIwZz2oju",
+      "name": "XVIII Luna",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "A full moon over a motel court, a curtain half drawn across a lit window, and two beasts howling at either side of a dry pool."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/tarot-xviii-luna.webp",
+      "_key": "!journal.pages!8otJkZHUX1zXky2j.nIyTgUiOIwZz2oju"
+    }
+  ],
+  "folder": "VUAS0eriMx1QMjx2",
+  "sort": 200,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": null,
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.LZIhdS09rl0oAwlx",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!8otJkZHUX1zXky2j"
+}

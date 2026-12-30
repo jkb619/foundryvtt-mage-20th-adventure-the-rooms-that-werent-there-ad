@@ -1,0 +1,153 @@
+{
+  "_id": "s7skOMFOT8zsanlA",
+  "name": "The Jukebox (1968)",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Plays on its own; loudest outside Room 9. Feeding it a quarter removes one Register mark.</p>",
+  "results": [
+    {
+      "_id": "zexkWKpZqXytkLWC",
+      "type": "text",
+      "name": "Hey Jude",
+      "description": "Hey Jude",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!s7skOMFOT8zsanlA.zexkWKpZqXytkLWC"
+    },
+    {
+      "_id": "zLSIj705fnfPsRvz",
+      "type": "text",
+      "name": "Mrs. Robinson",
+      "description": "Mrs. Robinson",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!s7skOMFOT8zsanlA.zLSIj705fnfPsRvz"
+    },
+    {
+      "_id": "OkCI3SkWFhsL4cjc",
+      "type": "text",
+      "name": "Hello, I Love You",
+      "description": "Hello, I Love You",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!s7skOMFOT8zsanlA.OkCI3SkWFhsL4cjc"
+    },
+    {
+      "_id": "etnIeqsoLG4srg6H",
+      "type": "text",
+      "name": "Jumpin' Jack Flash",
+      "description": "Jumpin' Jack Flash",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!s7skOMFOT8zsanlA.etnIeqsoLG4srg6H"
+    },
+    {
+      "_id": "H1dJ2RBil4Kd3coA",
+      "type": "text",
+      "name": "The Weight",
+      "description": "The Weight",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!s7skOMFOT8zsanlA.H1dJ2RBil4Kd3coA"
+    }
+  ],
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "jIUu9ptHCOKDwwwV",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!s7skOMFOT8zsanlA"
+}

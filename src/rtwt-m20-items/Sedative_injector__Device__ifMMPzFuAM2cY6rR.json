@@ -1,0 +1,38 @@
+{
+  "_id": "ifMMPzFuAM2cY6rR",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Sedative injector (Device)",
+  "type": "gear",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "description": "<p>Dexterity + Medicine, difficulty 6, touch. Three doses. A struck target makes a Stamina roll (difficulty 7) or loses their next action. Carried by Elena Ruiz.</p><p><strong>At the Starlite:</strong> a syringe is period-plausible; no Register mark.</p>",
+    "source": "",
+    "bonuses": [],
+    "quantity": 3,
+    "touch": true,
+    "primium": 0,
+    "status": "stun",
+    "statusResist": "attribute.stamina",
+    "statusDiff": 7,
+    "delivery": "injected",
+    "protects": "",
+    "protectBy": 2
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ifMMPzFuAM2cY6rR"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "uHex23TB3vj8VoB7",
+  "name": "The Night Clerk's Office (ambience)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>The Night Clerk</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A small 1960s motel office late at night: wood paneling creaking, a coffee pot ticking on its burner, a jukebox glowing and playing softly in the corner, a deck of cards being shuffled slowly. Seamless loop, no voices.",
+    "text": "",
+    "speaker": "",
+    "seconds": 30,
+    "loop": true,
+    "volume": 0.5,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "fXyV8nDOqmaTeBkK"
+  },
+  "_key": "!items!uHex23TB3vj8VoB7"
+}

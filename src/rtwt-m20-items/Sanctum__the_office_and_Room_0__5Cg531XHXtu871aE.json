@@ -1,0 +1,30 @@
+{
+  "_id": "5Cg531XHXtu871aE",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Sanctum (the office and Room 0)",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>A small stock of goods; ritual difficulties −1; Arcane 2 for anyone inside; motel-flavored magick is coincidental; rival paradigms are vulgar (M20 pp. 323–324).</p>",
+    "source": "",
+    "value": 2,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5Cg531XHXtu871aE"
+}

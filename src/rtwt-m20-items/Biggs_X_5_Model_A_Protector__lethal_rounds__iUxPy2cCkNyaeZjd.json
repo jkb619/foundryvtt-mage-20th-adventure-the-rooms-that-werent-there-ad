@@ -1,0 +1,43 @@
+{
+  "_id": "iUxPy2cCkNyaeZjd",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Biggs X-5 Model A Protector (lethal rounds)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "<p>Can fire three-round bursts (M20 p. 452). Carried by Derek Cho; drawn <strong>only at AFET 4</strong>, and Calder's standing order forbids firing it within 10 yards of Room 0 or the pool.</p><p><strong>At the Starlite:</strong> every lethal round fired on the grounds is damage to the motel (+1 Register mark). A round fired near the pool or Room 0 anyway (an agent breaking orders, or a character with a captured gun) also advances the containment clock one segment.</p>",
+    "source": "",
+    "kind": "ranged",
+    "attribute": "dexterity",
+    "ability": "firearms",
+    "difficulty": 6,
+    "damage": {
+      "base": 5,
+      "strength": false,
+      "type": "lethal"
+    },
+    "range": 40,
+    "rate": 4,
+    "clip": 13,
+    "ammo": 13,
+    "conceal": "",
+    "equipped": true
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iUxPy2cCkNyaeZjd"
+}

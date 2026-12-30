@@ -1,0 +1,30 @@
+{
+  "_id": "VJrQtuhTG1NzJH6J",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Library (Harlan's ledger and deck)",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>Harlan's ledger, his card notes, and a shoebox of guest letters. Pools with the characters' own Library ratings (M20 p. 318).</p>",
+    "source": "",
+    "value": 2,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VJrQtuhTG1NzJH6J"
+}

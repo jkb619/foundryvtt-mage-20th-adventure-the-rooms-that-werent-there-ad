@@ -1,0 +1,77 @@
+{
+  "_id": "Rm6NGJV31DCtEYtD",
+  "name": "The Road Spirit (Room 9)",
+  "img": "modules/rooms-that-werent-there/assets/tokens/road-spirit.webp",
+  "folder": "SrRNBSXyVjg6l1OU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "spirit",
+  "system": {
+    "identity": {
+      "concept": "",
+      "affiliation": "",
+      "sect": ""
+    },
+    "willpower": {
+      "value": 4,
+      "max": 4
+    },
+    "rage": {
+      "value": 2,
+      "max": 2
+    },
+    "gnosis": {
+      "value": 5,
+      "max": 5
+    },
+    "essence": {
+      "value": 15,
+      "max": 15
+    },
+    "soak": {
+      "bonus": 0
+    },
+    "initiativeBonus": 0,
+    "biography": "",
+    "notes": "<p>Something tall, made of headlights and dust, standing just behind Danny Rourke on the Penumbra road shoulder of Room 9. It has kept Danny company for fifty-eight years and won't let him go. <strong>Dealing with it:</strong> Spirit bargains with it; Prime offers it a point of Quintessence instead; Charisma + Etiquette offers it a ride. Freed, it lets them go with a wave of headlight.</p><p><em>Module note:</em> the adventure gives it no traits; these are placeholder values for a minor spirit. Later: Hook 9, The Road Spirit.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Road Spirit (Room 9)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/road-spirit.webp"
+    },
+    "disposition": 0,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "essence"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Rm6NGJV31DCtEYtD"
+}

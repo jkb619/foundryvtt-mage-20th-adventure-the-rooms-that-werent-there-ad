@@ -1,0 +1,51 @@
+{
+  "_id": "tTiorPiFcxkB5nnv",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Containment Device",
+  "type": "wonder",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "description": "<p>Deployed at the pool drain when the containment clock reaches 6. The most vulgar thing that happens all night. When it switches on, the Node is seized, and the motel's last act is to slam every door at once.</p>",
+    "source": "",
+    "kind": "device",
+    "rating": 1,
+    "arete": 0,
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 0,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "quintessence": {
+      "value": 0,
+      "max": 0
+    },
+    "backgroundCost": 0,
+    "technocratic": true,
+    "convention": "",
+    "vulgar": true,
+    "counters": false
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tTiorPiFcxkB5nnv"
+}

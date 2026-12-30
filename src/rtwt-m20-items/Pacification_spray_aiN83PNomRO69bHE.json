@@ -1,0 +1,48 @@
+{
+  "_id": "aiN83PNomRO69bHE",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Pacification spray",
+  "type": "weapon",
+  "img": "icons/svg/poison.svg",
+  "system": {
+    "description": "<p>Removes two dice from the target's pools for one turn per success (M20 p. 453). Carried by Marcus Hale and Elena Ruiz.</p><p><strong>At the Starlite:</strong> looks like any aerosol can; <strong>no Register mark</strong>.</p>",
+    "source": "",
+    "kind": "ranged",
+    "attribute": "dexterity",
+    "ability": "firearms",
+    "difficulty": 6,
+    "damage": {
+      "base": 5,
+      "strength": false,
+      "type": "bashing"
+    },
+    "range": 3,
+    "rate": 1,
+    "clip": 5,
+    "ammo": 5,
+    "conceal": "",
+    "equipped": true,
+    "onHit": "sedated",
+    "onHitResist": "",
+    "onHitDiff": 7,
+    "onHitOn": "target",
+    "onHitDelivery": "inhaled"
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aiN83PNomRO69bHE"
+}

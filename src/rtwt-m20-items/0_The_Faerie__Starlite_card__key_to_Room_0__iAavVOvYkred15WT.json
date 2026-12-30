@@ -1,0 +1,29 @@
+{
+  "_id": "iAavVOvYkred15WT",
+  "folder": "W1XED5hXeeolGrli",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "0 The Faerie (Starlite card, key to Room 0)",
+  "type": "gear",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-0-faerie.webp",
+  "system": {
+    "description": "<p>Harlan Teague's own card, labeled \"H.T. — Mgr.\" in the cashbox. <strong>Only the Faerie opens Room 0 the first time.</strong> After that, the door answers to any Starlite card held by someone the motel has accepted as a guest.</p><p>Harlan gave it to Danny Rourke on Christmas Eve, 1968. Danny holds it in Room 9 and hands it to anyone who frees him or sits with him for a turn and listens. <em>The card is never withheld.</em></p><p><strong>Storyteller holds this card</strong> until Danny hands it over.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iAavVOvYkred15WT"
+}

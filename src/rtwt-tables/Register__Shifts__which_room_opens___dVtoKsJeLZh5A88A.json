@@ -1,0 +1,278 @@
+{
+  "_id": "dVtoKsJeLZh5A88A",
+  "name": "Register: Shifts (which room opens?)",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>At Register 5–6 the next door the offender opens leads to a different room than its number says.</p>",
+  "results": [
+    {
+      "_id": "rwb6N1AOymsdxIbO",
+      "type": "text",
+      "name": "1: the office",
+      "description": "1: the office",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.rwb6N1AOymsdxIbO"
+    },
+    {
+      "_id": "EG6iAMYS3rg1vXk1",
+      "type": "text",
+      "name": "Room 2: Thunder Flats",
+      "description": "Room 2: Thunder Flats",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.EG6iAMYS3rg1vXk1"
+    },
+    {
+      "_id": "Z6i0TzTZQBXQWKHP",
+      "type": "text",
+      "name": "Room 3: Glory Falls",
+      "description": "Room 3: Glory Falls",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.Z6i0TzTZQBXQWKHP"
+    },
+    {
+      "_id": "5SEd4UmbCFUrClFm",
+      "type": "text",
+      "name": "Room 4: Old Christmas",
+      "description": "Room 4: Old Christmas",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.5SEd4UmbCFUrClFm"
+    },
+    {
+      "_id": "qKHy0gDD8UM8e9k5",
+      "type": "text",
+      "name": "Room 5: Everywhere-by-the-Sea",
+      "description": "Room 5: Everywhere-by-the-Sea",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.qKHy0gDD8UM8e9k5"
+    },
+    {
+      "_id": "uXD50LYHgnelKScv",
+      "type": "text",
+      "name": "Room 6: The Green Country",
+      "description": "Room 6: The Green Country",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.uXD50LYHgnelKScv"
+    },
+    {
+      "_id": "BFfNGwskzDjHhygB",
+      "type": "text",
+      "name": "Room 7: Lover's Lookout",
+      "description": "Room 7: Lover's Lookout",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.BFfNGwskzDjHhygB"
+    },
+    {
+      "_id": "5WmtID8xUmH3Fo9l",
+      "type": "text",
+      "name": "Room 8: Iron Mountain",
+      "description": "Room 8: Iron Mountain",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.5WmtID8xUmH3Fo9l"
+    },
+    {
+      "_id": "EDDP9osFQTocDC6Y",
+      "type": "text",
+      "name": "Room 9: Hitchhiker's Rest",
+      "description": "Room 9: Hitchhiker's Rest",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.EDDP9osFQTocDC6Y"
+    },
+    {
+      "_id": "HiN2jxL1uATpBH1Z",
+      "type": "text",
+      "name": "0: a blank wall. The Clerk apologizes for the mix-up.",
+      "description": "0: a blank wall. The Clerk apologizes for the mix-up.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!dVtoKsJeLZh5A88A.HiN2jxL1uATpBH1Z"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "jIUu9ptHCOKDwwwV",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!dVtoKsJeLZh5A88A"
+}

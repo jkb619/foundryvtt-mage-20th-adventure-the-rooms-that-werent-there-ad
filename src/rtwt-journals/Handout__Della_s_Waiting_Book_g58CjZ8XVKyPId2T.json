@@ -1,0 +1,108 @@
+{
+  "_id": "g58CjZ8XVKyPId2T",
+  "name": "Handout: Della's Waiting Book",
+  "pages": [
+    {
+      "_id": "oqNc9AJEC6ZPofRN",
+      "name": "Della's Waiting Book",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/dellas-reading.webp",
+      "_key": "!journal.pages!g58CjZ8XVKyPId2T.oqNc9AJEC6ZPofRN"
+    },
+    {
+      "_id": "qo5TmvkGJGd1YwXL",
+      "name": "Della's Waiting Book",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: Della's Waiting Book (selected entries)</h3>\n<ul>\n<li>Jan. 3, 1969. Sheriff says they'll keep looking. I have put the lamp in Mother's window so Harlan can see it from the court.</li>\n<li>Aug. 30, 1970. State man came about the highway. I told him Harlan would want to speak to him himself.</li>\n<li>Dec. 24, 1971. Walked down at eleven like always. Heard the neon buzzing, plain as day, and the sign pole empty. Smelled chlorine. I did not imagine it.</li>\n<li>Nov. 25, 1976. Del Mercer came by last night with a box for Harlan. Said it was paid for and he was a man who delivered. I told him there was nobody to sign for it. He went down anyway. His car isn't there this morning.</li>\n<li>Aug. 24, 1979. A man knocked at eleven and asked for Room 11. I told him we never had one. He said, very polite, that he had been told there was. He had no shoes on.</li>\n<li>May 25, 1983. The Sorensen girl's mother came up the hill crying. I let her sit in Mother's chair. I did not tell her what I think.</li>\n<li>Dec. 24, 1986. Heard the jukebox all the way up here. That song the Rourke boy liked.</li>\n<li>Dec. 24, 1987. The lamp in Mother's window is lit and I did not light it. Someone is sitting in her chair. I am going up.</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!g58CjZ8XVKyPId2T.qo5TmvkGJGd1YwXL"
+    }
+  ],
+  "folder": "Uwyi6WENUVw0ezRX",
+  "sort": 600,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": "jN34lK7rG9OBvpFW",
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.dc2wTiCrWLPx0esN",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!g58CjZ8XVKyPId2T"
+}

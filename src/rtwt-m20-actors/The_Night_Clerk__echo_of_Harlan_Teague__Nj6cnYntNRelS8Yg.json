@@ -1,0 +1,276 @@
+{
+  "_id": "Nj6cnYntNRelS8Yg",
+  "name": "The Night Clerk (echo of Harlan Teague)",
+  "img": "modules/rooms-that-werent-there/assets/art/night-clerk.webp",
+  "folder": "SrRNBSXyVjg6l1OU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "spirit",
+  "system": {
+    "identity": {
+      "concept": "",
+      "affiliation": "",
+      "sect": ""
+    },
+    "willpower": {
+      "value": 6,
+      "max": 6
+    },
+    "rage": {
+      "value": 1,
+      "max": 1
+    },
+    "gnosis": {
+      "value": 7,
+      "max": 7
+    },
+    "essence": {
+      "value": 15,
+      "max": 15
+    },
+    "soak": {
+      "bonus": 0
+    },
+    "initiativeBonus": 0,
+    "biography": "",
+    "notes": "<p><strong>The echo of Harlan Teague, founder of the Starlite Motor Court.</strong> An older man in a short-sleeved white shirt, a thin black tie and a gray cardigan; at the edges he goes to static like a television between channels. He shuffles a deck without looking.</p><p><strong>Wants:</strong> to see the motel safe in the hands of someone who will keep the light on, and to let his twelve guests check out at last. <strong>Fears:</strong> that the motel becomes a government building. <strong>Won't:</strong> lie, leave the grounds, or open Room 0 himself (he does not know where the Faerie went). <strong>Motto:</strong> \"Somebody's always on the road.\"</p><p><strong>A fading spirit.</strong> He cannot be harmed by ordinary means and never attacks anyone. He can grant up to <strong>three favors</strong>. The first is free; each later one advances the containment clock one segment: <em>Ring the bell</em> (+1 automatic success), <em>Your key, sir</em> (pull a card-bearer back into Room 0), <em>Wrong room</em> (an agent loses their next action), <em>Hold the board</em> (Weaver for a turn at 2 dice, difficulty 6, or a strand of a Sphere no one else has), <em>Open Room 0</em> (only if the Faerie is lost).</p><p>Traits after the adventure (genius loci): Willpower 6, Rage 1, Gnosis 7, Essence 15 (ruling; compare M20 p. 632).</p>"
+  },
+  "items": [
+    {
+      "_id": "G2i9Vn17qkLOwlVJ",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Airt Sense",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>The Clerk always knows the way around his own grounds. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.G2i9Vn17qkLOwlVJ"
+    },
+    {
+      "_id": "YEIs8tJusz8eaLfP",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Appear",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>At the desk only. Nobody is behind the desk until someone rings the bell, and then somebody always is. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.YEIs8tJusz8eaLfP"
+    },
+    {
+      "_id": "sVTmn01lh0A2e3yK",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Insight",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>He reads what a guest needs. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.sVTmn01lh0A2e3yK"
+    },
+    {
+      "_id": "WcNhjmHHEdlrkxe7",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Mind Speech",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>As lines in the register, in a hand nobody recognizes. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.WcNhjmHHEdlrkxe7"
+    },
+    {
+      "_id": "prWCoMdSN5SQYtb1",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Peek",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>He sees the physical world from the edge of the Umbra. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.prWCoMdSN5SQYtb1"
+    },
+    {
+      "_id": "K6NG140FGZ2sT8wG",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Re-form",
+      "type": "power",
+      "img": "icons/svg/sun.svg",
+      "system": {
+        "description": "<p>He goes to static at the edges, and comes back. (Charms, M20 pp. 490–494.)</p>",
+        "source": "",
+        "kind": "charm",
+        "value": 0,
+        "cost": "",
+        "pool": "",
+        "difficulty": 6
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Nj6cnYntNRelS8Yg.K6NG140FGZ2sT8wG"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Night Clerk (echo of Harlan Teague)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/night-clerk.webp"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "essence"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Nj6cnYntNRelS8Yg"
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "ZZCr39JHVTrUDvuS",
+  "name": "The Starlite as a Chantry",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400,
+  "color": "#268c8a",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!ZZCr39JHVTrUDvuS"
+}

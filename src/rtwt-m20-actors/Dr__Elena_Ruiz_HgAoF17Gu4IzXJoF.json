@@ -1,0 +1,673 @@
+{
+  "_id": "HgAoF17Gu4IzXJoF",
+  "name": "Dr. Elena Ruiz",
+  "img": "modules/rooms-that-werent-there/assets/art/elena-ruiz.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Pattern Sampler",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "Progenitors",
+      "sect": "",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 2,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 3,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 3,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 2,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 3,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 2,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 4,
+        "spec": ""
+      },
+      "wits": {
+        "value": 3,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 2,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 2,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 1,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 2,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 0,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 1,
+        "spec": "Quintessence"
+      },
+      "investigation": {
+        "value": 0,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 3,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 4,
+        "spec": "Biology"
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 6,
+      "max": 6
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Progenitor — Pattern Sampler</strong></p><p><strong>Disposition:</strong> clinically curious and polite; addresses the Clerk, the pool and the guests as specimens.</p><p><strong>Motivation:</strong> obtain a clean sample of the Node's Quintessence.</p><p><strong>Stands:</strong> at the dry pool, sampler on the drain.</p><p><strong>Opposes the Mending:</strong> each turn she succeeds, she bottles a point and the containment clock advances one segment (once; it does not stack with the Quintessence clock cost).</p><p><strong>Off-ramp (withdraws if…):</strong> let her take one vial. She withdraws, satisfied. It is a real moral cost: the Node loses 1 Quintessence for good, and the Progenitors now have a sample.</p><p><strong>Sample line:</strong> \"Fascinating. The water's been gone for fifty years and the drain is still wet.\"</p><p><em>Technocratic names:</em> Enlightenment = Arete; Data = Correspondence (M20 pp. 173, 524–525). Data normally needs targets on the grid; here the agents' survey gear and the motel's switchboard count as technology on both ends (ruling). Dr. Ruiz uses plain Prime; Primal Utility is the Syndicate's Sphere (M20 p. 526). Inside Room 0 and the guest rooms, all Procedures suffer +1 difficulty for Opposed Resonance. Health: Bruised, Hurt −1, Injured −1, Wounded −2, Mauled −2, Crippled −5, Incapacitated.</p><p><strong>At the Starlite</strong> the agents dress every Procedure as surveying, sampling or paperwork, which keeps it coincidental. Overt hypertech (laser sights, weapon lights, a drone, a glowing sampler, the containment Device) is vulgar on the grounds: +1 Register mark, and the motel reacts against that agent.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 0,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 2,
+        "spec": ""
+      },
+      "matter": {
+        "value": 1,
+        "spec": ""
+      },
+      "mind": {
+        "value": 0,
+        "spec": ""
+      },
+      "prime": {
+        "value": 1,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 0,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "",
+      "practice": "",
+      "instruments": ""
+    },
+    "resonance": [],
+    "technocratic": true
+  },
+  "items": [
+    {
+      "_id": "K6bbe2WyNMZ2azRA",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Pacification spray",
+      "type": "weapon",
+      "img": "icons/svg/poison.svg",
+      "system": {
+        "description": "<p>Removes two dice from the target's pools for one turn per success (M20 p. 453). Carried by Marcus Hale and Elena Ruiz.</p><p><strong>At the Starlite:</strong> looks like any aerosol can; <strong>no Register mark</strong>.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 5,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 3,
+        "rate": 1,
+        "clip": 5,
+        "ammo": 5,
+        "conceal": "",
+        "equipped": true,
+        "onHit": "sedated",
+        "onHitResist": "",
+        "onHitDiff": 7,
+        "onHitOn": "target",
+        "onHitDelivery": "inhaled"
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.K6bbe2WyNMZ2azRA"
+    },
+    {
+      "_id": "YuSda3fmN1Fwv6Xl",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Sedative injector (Device)",
+      "type": "gear",
+      "img": "icons/svg/blood.svg",
+      "system": {
+        "description": "<p>Dexterity + Medicine, difficulty 6, touch. Three doses. A struck target makes a Stamina roll (difficulty 7) or loses their next action. Carried by Elena Ruiz.</p><p><strong>At the Starlite:</strong> a syringe is period-plausible; no Register mark.</p>",
+        "source": "",
+        "bonuses": [],
+        "quantity": 3,
+        "touch": true,
+        "primium": 0,
+        "status": "stun",
+        "statusResist": "attribute.stamina",
+        "statusDiff": 7,
+        "delivery": "injected",
+        "protects": "",
+        "protectBy": 2
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.YuSda3fmN1Fwv6Xl"
+    },
+    {
+      "_id": "tNXIM9gHZ1LUVqFL",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reinforced field clothing (armor 1)",
+      "type": "armor",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+        "source": "",
+        "rating": 1,
+        "penalty": 0,
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.tNXIM9gHZ1LUVqFL"
+    },
+    {
+      "_id": "s6SoyQVt6j57q6DP",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Sampler case (asbestos air-sampling pump)",
+      "type": "wonder",
+      "img": "icons/svg/lightning.svg",
+      "system": {
+        "description": "<p>Elena Ruiz's Device: it bottles drawn Quintessence, which her own Prime 1 cannot do (bottling Quintessence is Prime 3, M20 p. 520). Disguised as an asbestos air-sampling pump.</p><p><strong>If its disguise is damaged, or Ruiz switches it to full draw,</strong> it glows and whines like nothing from 1968: overt hypertech, +1 Register mark, and the motel reacts against her.</p>",
+        "source": "",
+        "kind": "device",
+        "rating": 1,
+        "arete": 0,
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 3,
+          "spirit": 0,
+          "time": 0
+        },
+        "quintessence": {
+          "value": 0,
+          "max": 0
+        },
+        "backgroundCost": 0,
+        "technocratic": true,
+        "convention": "Progenitors",
+        "vulgar": false,
+        "silent": true,
+        "counters": false
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.s6SoyQVt6j57q6DP"
+    },
+    {
+      "_id": "4waeaKX2OjISu92U",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Bio-scanner",
+      "type": "wonder",
+      "img": "icons/svg/lightning.svg",
+      "system": {
+        "description": "<p>Elena Ruiz's handheld focus for <em>Bio-Scan</em> (Life 1).</p>",
+        "source": "",
+        "kind": "device",
+        "rating": 1,
+        "arete": 0,
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "quintessence": {
+          "value": 0,
+          "max": 0
+        },
+        "backgroundCost": 0,
+        "technocratic": true,
+        "convention": "Progenitors",
+        "vulgar": false,
+        "counters": false
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.4waeaKX2OjISu92U"
+    },
+    {
+      "_id": "bZV9wqUMXbFebCaW",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Bio-Scan (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Life 1, difficulty 4.</strong> She reads a target's health and physical state.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 1,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.bZV9wqUMXbFebCaW"
+    },
+    {
+      "_id": "403pALQtIlJZzb7l",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Draw Sample (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Prime 1, difficulty 4</strong> (rules-review correction: Ruiz is a Progenitor and uses plain Prime; Rank 1 coincidental is difficulty 4). She draws Quintessence from the Node at the pool drain: each success drains 1 point and advances the containment clock one segment. That advance is the clock's Quintessence cost; it does not stack. Her sampler case bottles it.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 1,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.403pALQtIlJZzb7l"
+    },
+    {
+      "_id": "ygDmWIBYv1pEBGQq",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Metabolic Ease (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Life 2, difficulty 5.</strong> She heals or steadies herself.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 2,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!HgAoF17Gu4IzXJoF.ygDmWIBYv1pEBGQq"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Dr. Elena Ruiz",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/elena-ruiz.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!HgAoF17Gu4IzXJoF"
+}

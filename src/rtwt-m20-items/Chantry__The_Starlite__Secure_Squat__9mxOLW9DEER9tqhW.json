@@ -1,0 +1,30 @@
+{
+  "_id": "9mxOLW9DEER9tqhW",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Chantry: The Starlite (Secure Squat)",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>A legacy pool of 10 points, plus any Chantry dots the characters contribute. Ruling: Harlan's surviving investment counts as 10 pool points, the bottom of the Secure Squat tier (10–20 points) (M20 pp. 308–309).</p>",
+    "source": "",
+    "value": 2,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9mxOLW9DEER9tqhW"
+}

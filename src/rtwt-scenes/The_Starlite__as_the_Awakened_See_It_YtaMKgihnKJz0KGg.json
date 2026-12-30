@@ -1,0 +1,122 @@
+{
+  "_id": "YtaMKgihnKJz0KGg",
+  "name": "The Starlite, as the Awakened See It",
+  "active": false,
+  "navigation": false,
+  "navOrder": 2001,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/art/starlite-awakened.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 864,
+  "height": 1152,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/art/starlite-awakened.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!YtaMKgihnKJz0KGg.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "llJI9xNfHK6gjvfN",
+  "sort": 2001,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "gauntlet": 3,
+      "ambience": {
+        "on": true,
+        "space": "open",
+        "layers": {
+          "hum": 0.45,
+          "night": 0.3
+        },
+        "note": "The motel alive: neon at full buzz, crickets, a jukebox across the lot."
+      },
+      "description": "Theater of the mind: the Starlite as the Awakened see it once it opens (Ch. 2, Finding the Starlite). On the motel's grounds (the asphalt) the Starlite is a reality zone and is itself the witness (ruling, Ch. 2): treat every vulgar Effect as vulgar with witnesses (choose Vulgar, witnessed in the Cast window) and add a Register mark; overt post-1968 gear (laser sights, weapon lights, the taser, Ruiz's sampler at full draw) also adds a mark. Fitting 1968-motel coincidences are -1 difficulty, vulgar +1 (Acceptance/Rejection)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!YtaMKgihnKJz0KGg"
+}

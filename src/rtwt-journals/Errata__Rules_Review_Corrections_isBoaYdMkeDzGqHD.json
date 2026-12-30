@@ -1,0 +1,60 @@
+{
+  "_id": "isBoaYdMkeDzGqHD",
+  "name": "Errata: Rules-Review Corrections",
+  "pages": [
+    {
+      "_id": "DV34rf6TXFrrN4Fx",
+      "name": "Corrections Applied",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Rules-Review Corrections Applied</h2><p>These corrections from the rules review were applied to the journals, character sheets and items. Corrected text is <span class=\"rtwt-errata\">highlighted like this</span>; hover for a note. The original adventure files are unchanged.</p><ul><li>Unbelief quotation</li><li>Unbelief as invisibility is a ruling</li><li>On-site antagonists</li><li>Paradox Realm escape page</li><li>Pocket-world escape page</li><li>Extra damage page</li><li>Kinetic Redirect page and vulgarity</li><li>Transmute Minor Forces page</li><li>Concealment added to the M20 list</li><li>Concealment in Appendix Two</li><li>Common Effects pages</li><li>Horizon Realm Spheres</li><li>Spent Tass</li><li>Horizon drift page</li><li>Talisman page</li><li>Sources cited</li><li>Key tracing page</li><li>Camcorder needs Forces 2</li><li>Tass needs Prime 1</li><li>A Second Door needs Correspondence 4</li><li>Pacification spray reading</li><li>Roadside-board count (Intro)</li><li>Roadside-board count (What Lingers)</li><li>Roadside-board count (Hook 13)</li><li>Unit numbering</li><li>Roleplaying XP award</li><li>Per-session XP maximum</li><li>Sanctum XP cost</li><li>Diner outside the Sanctum</li><li>Penthouse is an exception</li><li>Wellspring is an exception</li><li>Odds table is optimistic</li><li>Ruiz uses Prime</li><li>Draw Sample difficulty and clock</li><li>Technocratic Sphere names</li><li>Condemned roll</li><li>Witness is a ruling (Ch. 2)</li><li>Witness is a ruling (Ch. 4)</li><li>Interference explanation (Ch. 3)</li><li>Interference sidebar (Ch. 4)</li><li>House Rule One sidebar (The Witness page)</li><li>House Rule Two sidebar (About This Adventure page)</li><li>Agent sheets: Ruiz uses plain Prime and Draw Sample is difficulty 4; Kinetic Redirect is vulgar at the Starlite; Condemned needs no roll against the Mending; pacification spray wording.</li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!isBoaYdMkeDzGqHD.DV34rf6TXFrrN4Fx"
+    }
+  ],
+  "folder": "5mnxq7T5pdYTJOJ2",
+  "sort": 150,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!isBoaYdMkeDzGqHD"
+}

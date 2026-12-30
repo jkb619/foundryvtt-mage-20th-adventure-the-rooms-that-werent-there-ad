@@ -1,0 +1,72 @@
+{
+  "_id": "qdzd08331YyBzcyz",
+  "name": "Card: IX The Hermit",
+  "pages": [
+    {
+      "_id": "BcgZWtJIWAvijNsR",
+      "name": "IX The Hermit",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "A figure resonant with you walks a night highway holding up a lantern. Far down the road, a small sign glows."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/tarot-ix-hermit.webp",
+      "_key": "!journal.pages!qdzd08331YyBzcyz.BcgZWtJIWAvijNsR"
+    }
+  ],
+  "folder": "VUAS0eriMx1QMjx2",
+  "sort": 100,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": null,
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.LZIhdS09rl0oAwlx",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!qdzd08331YyBzcyz"
+}

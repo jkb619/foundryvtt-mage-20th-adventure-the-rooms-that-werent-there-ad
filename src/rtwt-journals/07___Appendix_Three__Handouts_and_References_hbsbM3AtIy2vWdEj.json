@@ -1,0 +1,276 @@
+{
+  "_id": "hbsbM3AtIy2vWdEj",
+  "name": "07 · Appendix Three: Handouts and References",
+  "pages": [
+    {
+      "_id": "Vbg2AiS8JR5XU1I7",
+      "name": "References",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p class=\"rtwt-epigraph\"><em>“Look at your cards. Those aren't my faces.”</em></p>\n<p class=\"rtwt-epigraph\">— The Night Clerk</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.Vbg2AiS8JR5XU1I7"
+    },
+    {
+      "_id": "FvkhW0xyozZH5ZcI",
+      "name": "Storyteller Quick Reference",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<aside class=\"rtwt-sidebar\"><h3>The Night at a Glance</h3>\n<ul>\n<li>Finding the Starlite: card-bearers at 11:00 get in automatically. Anyone else actively searching rolls Perception + Awareness or Arete (difficulty 6). Sleepers never see anything but a ruin.</li>\n<li>The ruin and the hill: the roadside board, the Teague house, and anything done to the ruin before the motel opens are outside the Register. After the vans, a trip up the hill and back costs one clock segment, and coming back means searching again unless you hold a card.</li>\n<li>The Register: +1 mark per vulgar Effect, overt post-1968 tech, botch, or damage. −1 per hospitality or repair (once per character per scene). It cools by 1 per quiet scene. Reactions hit the offender: 1–2 Notice, 3–4 Objects (doors slam), 5–6 Shifts (wrong room), 7–8 Evicts (+1 clock), 9–10 No Vacancy.</li>\n<li>Vulgar here: always witnessed. Sphere + 5, plus a Register mark and +1 clock.</li>\n<li>A room: 3 successes, everyone rolls, +1 per extra distinct Sphere that turn, −1 for the room's own Sphere; mundane route 5 successes at difficulty 7. A freed room banks 1 Mending success on its Need (max +3) and clears 1 mark.</li>\n<li>The Mending: shared track of 8 / 10 / 12 / 14 / 15 for 1 / 2 / 3 / 4 / 5+ mages. One Weaver rolls; each different-Sphere strand adds +1 (max +3; spares shield). Needs: Light, Curtain, Door, Slab.</li>\n<li>Modifiers: Node −1, own card −1, instrument −1, room card in its jack −1, Quintessence −1 per point, mundane help or same-Sphere support −1 per success, off-Sphere Need +1. Net ±3, minimum 3.</li>\n<li>Clock: +1 per turn and per room opened after the vans; +1 per botch, vulgar Effect, point taken, lethal round or wall breached; plus Register Evictions. 3 = Lena and Ruiz try Room 0's door; 4 = AFET 3 and sweepers; 6 = seized.</li>\n<li>Room 0: first opened only by the Faerie; then by any Starlite card. Coming back in through Lena's damping: Perception + Awareness or Arete (6). A returning caster makes a Wits + Esoterica resume roll.</li>\n<li>Force limits: AFET 2 → AFET 3 when an agent is hurt or at clock 4 → AFET 4 only if an agent dies. Never lethal near Room 0 or the pool.</li>\n</ul>\n</aside>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Agent</strong></th><th><strong>Stands</strong></th><th><strong>Wants</strong></th><th><strong>Opposes</strong></th><th><strong>Withdraws if…</strong></th></tr></thead><tbody><tr><td>Lena Voss</td><td>Office, near Room 0's door</td><td>Clean data</td><td>1 strand (solo: +1 diff.) −</td><td>Given a reportable floor plan, 3+ health levels lost, or evicted twice</td></tr><tr><td>Marcus Hale</td><td>Roadside sign</td><td>Keep the story</td><td>+1 diff. to Weaver</td><td>Handed a better story</td></tr><tr><td>Elena Ruiz</td><td>Pool drain</td><td>A sample</td><td>+1 clock</td><td>Allowed one vial</td></tr><tr><td>Derek Cho</td><td>Walkway, Room 0's window</td><td>A price</td><td>+1 diff. to one caster</td><td>Offered a deal</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.FvkhW0xyozZH5ZcI"
+    },
+    {
+      "_id": "WMsNln7wfaxhdUri",
+      "name": "Room Key",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<table class=\"rtwt-table\"><thead><tr><th><strong>Room</strong></th><th><strong>Postcard</strong></th><th><strong>Sphere</strong></th><th><strong>Need</strong></th><th><strong>Guest, and the mundane route</strong></th></tr></thead><tbody><tr><td>1</td><td>— (the office)</td><td>Ace</td><td>—</td><td>The Night Clerk. Safe ground.</td></tr><tr><td>2</td><td>Thunder Flats</td><td>Forces</td><td>Curtain</td><td>Walter Pruitt · Intelligence + Technology</td></tr><tr><td>3</td><td>Glory Falls</td><td>Prime</td><td>Light</td><td>Agnes Lyle · Charisma + Expression</td></tr><tr><td>4</td><td>Old Christmas</td><td>Time</td><td>Light</td><td>E. Marsh · Wits + Empathy</td></tr><tr><td>5</td><td>Everywhere-by-the-Sea</td><td>Correspondence</td><td>Door</td><td>Lorraine Bell Intelligence + Investigation ·</td></tr><tr><td>6</td><td>The Green Country</td><td>Life</td><td>Slab</td><td>Ruth Calloway Strength + Survival ·</td></tr><tr><td>7</td><td>Lover's Lookout</td><td>Mind</td><td>Curtain</td><td>Gene and Patty Doyle Manipulation + Empathy ·</td></tr><tr><td>8</td><td>Iron Mountain</td><td>Matter</td><td>Slab</td><td>Hollis Webb Intelligence + Crafts ·</td></tr><tr><td>9</td><td>Hitchhiker's Rest</td><td>Spirit</td><td>Door</td><td>Danny Rourke (the Faerie) · Charisma + Etiquette</td></tr><tr><td>10</td><td>Lucky Jack's</td><td>Entropy</td><td>Slab</td><td>Brandt, Moretti, Fenner · Wits + Gambling</td></tr><tr><td>0</td><td>— (Harlan's quarters)</td><td>The Faerie</td><td>all four</td><td>Harlan, holding the board. The Mending.</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.WMsNln7wfaxhdUri"
+    },
+    {
+      "_id": "D38GsfDJF3spfEYX",
+      "name": "Quick-Start Concepts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>If you'd rather hand out pregenerated characters, build these four on the character sheet at the back of this book. Each is Arete 2, with one Sphere at Rank 2 and one at Rank 1, and fits one card.</p>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Card</strong></th><th><strong>Concept</strong></th><th><strong>Affiliation</strong></th><th><strong>Spheres</strong></th><th><strong>Focus</strong></th></tr></thead><tbody><tr><td>IX The Hermit</td><td>Overnight long-haul trucker</td><td>Hollow One-leaning</td><td>Prime ••, Time •</td><td>Thermos, CB radio, a road atlas</td></tr><tr><td>XVIII Luna</td><td>Ghost-tour guide</td><td>Cult of Ecstasy-leaning</td><td>Mind ••, Forces •</td><td>Lantern, patter, a deck of her own</td></tr><tr><td>VII The Chariot</td><td>Vintage-car mechanic</td><td>Son of Ether-leaning</td><td>Correspondence ••, Spirit •</td><td>Wrenches, road maps, a 1966 Mustang</td></tr><tr><td>XVI The Tower</td><td>Demolition-crew foreman</td><td>Verbena-leaning</td><td>Matter ••, Life •</td><td>Hard hat, plumb bob, seeds in a pocket</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.D38GsfDJF3spfEYX"
+    },
+    {
+      "_id": "PetnqT8uYXcncmYZ",
+      "name": "Sources Cited",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p><em>Mage: The Ascension 20th Anniversary Edition:</em> pp. 78–79, 111–112, 173, 234–243, 301–309, 314–324, 328–330, 333, 335–338, 344–345, 411–422, 447, 452–453, 484–495, 501–503, 508–509, 513–526, 531–532, 539–542, 547–553, 611, 632, 647. <em>Mage Made Easy:</em> pp. 10–11. <em>Technocracy Reloaded:</em> pp. 68–69, 136–137. <em>The Book of Secrets:</em> pp. 62–64, 143–146, <span class=\"rtwt-errata\" title=\"Rules-review correction\">148</span>. <em>How Do You DO That?:</em> pp. 41, 44, 90–106. <em>Mage: The Ascension Tarot</em> booklet (card associations, flavor only).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.PetnqT8uYXcncmYZ"
+    },
+    {
+      "_id": "AEWN3EwdNjgwMrYl",
+      "name": "Handouts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>The next page has the four card faces, the Faerie, and the shared Starlite card back at handout size. Print it, cut along the frames, and give each player their own card face during Chapter One. Keep the Faerie until Danny Rourke hands it over. The clipping, register page, postcards and ledger excerpt are boxed in Chapter Two, as are the roadside board of missing-persons posters, the brochure rack and mailbox, and Della Teague's waiting book. All of them can be photocopied straight from there.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.AEWN3EwdNjgwMrYl"
+    },
+    {
+      "_id": "nh09j6f5NY7LFvvX",
+      "name": "Handouts: Print and Cut",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>Card faces, the Faerie, and the shared Starlite card back, at roughly 2.1 × 3.1 inches. Each player gets their own</p>\n<p>card face and a copy of the back.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!hbsbM3AtIy2vWdEj.nh09j6f5NY7LFvvX"
+    }
+  ],
+  "folder": "HZtRCY6N6GFar5MW",
+  "sort": 8000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!hbsbM3AtIy2vWdEj"
+}

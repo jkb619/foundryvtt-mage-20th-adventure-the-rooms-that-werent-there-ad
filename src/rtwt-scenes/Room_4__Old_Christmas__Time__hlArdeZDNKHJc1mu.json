@@ -1,0 +1,141 @@
+{
+  "_id": "hlArdeZDNKHJc1mu",
+  "name": "Room 4: Old Christmas (Time)",
+  "active": false,
+  "navigation": false,
+  "navOrder": 1002,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/postcards/room-4-old-christmas.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 1500,
+  "height": 1000,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/postcards/room-4-old-christmas.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!hlArdeZDNKHJc1mu.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [
+    {
+      "_id": "THKYGRP907bAU8Hl",
+      "entryId": "dc2wTiCrWLPx0esN",
+      "pageId": "ocO55IY04IVnlr8C",
+      "x": 750,
+      "y": 900,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#ffd27a"
+      },
+      "iconSize": 48,
+      "text": "Room 4: the Clock",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!hlArdeZDNKHJc1mu.THKYGRP907bAU8Hl"
+    }
+  ],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": "dc2wTiCrWLPx0esN",
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ftGkV7IuUjnxfr8m",
+  "sort": 1002,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "setIn": "1968-12-24T23:58",
+      "ambience": {
+        "on": true,
+        "space": "open",
+        "layers": {
+          "wind": 0.2,
+          "room": 0.3
+        },
+        "note": "Snow hush, a transistor radio counting down, a clock that never moves."
+      },
+      "description": "Room 4: Christmas Eve 1968, 11:58 pm, held for fifty-eight years: E. Marsh forever arriving (Time; Need: Light). Mundane: Wits + Empathy. The scene's Set in date marks the frozen moment; entering it is not time travel. Pocket world (Ch. 2, How a Room Works): 3 successes free it; everyone rolls; +1 per extra distinct Sphere that turn; the room's own Sphere -1; a mundane route needs 5 successes at difficulty 7. A botch adds a Register mark and one die of bashing damage as the room shoves back (plain damage, not a Hazard). Agents in here suffer +1 difficulty (Opposed Resonance). On the motel's grounds (the asphalt) the Starlite is a reality zone and is itself the witness (ruling, Ch. 2): treat every vulgar Effect as vulgar with witnesses (choose Vulgar, witnessed in the Cast window) and add a Register mark; overt post-1968 gear (laser sights, weapon lights, the taser, Ruiz's sampler at full draw) also adds a mark. Fitting 1968-motel coincidences are -1 difficulty, vulgar +1 (Acceptance/Rejection)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!hlArdeZDNKHJc1mu"
+}

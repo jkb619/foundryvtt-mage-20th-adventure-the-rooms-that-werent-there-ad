@@ -1,0 +1,22 @@
+{
+  "_id": "SrRNBSXyVjg6l1OU",
+  "name": "The Starlite",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300,
+  "color": "#c4302c",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!SrRNBSXyVjg6l1OU"
+}

@@ -1,0 +1,338 @@
+{
+  "_id": "OxxNSr6tLRx5AaMV",
+  "name": "Chariot — Vintage-Car Mechanic",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-vii-chariot.webp",
+  "folder": "RnjFcUBsnZmn80yc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Vintage-Car Mechanic",
+      "nature": "Architect",
+      "demeanor": "Maverick",
+      "essence": "",
+      "affiliation": "Society of Ether",
+      "sect": "Son of Ether-leaning, not yet a member",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 3,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 3,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 2,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 2,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 2,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 2,
+        "spec": ""
+      },
+      "perception": {
+        "value": 3,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 3,
+        "spec": ""
+      },
+      "wits": {
+        "value": 2,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 2,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 1,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 1,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 1,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 1,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 3,
+        "spec": "Auto Repair"
+      },
+      "drive": {
+        "value": 3,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 0,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 0,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 0,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 2,
+        "spec": ""
+      },
+      "academics": {
+        "value": 1,
+        "spec": ""
+      },
+      "computer": {
+        "value": 1,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 1,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 1,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 2,
+        "spec": ""
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 5,
+      "max": 5
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>VII The Chariot</strong>. Their card points to <strong>The Door (Correspondence, Spirit)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Society of Ether: Matter. See Quick-Start Concepts in Appendix Three.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 2,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 0,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 1,
+        "spec": ""
+      },
+      "mind": {
+        "value": 0,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 1,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "Every road connects; the Ether carries the signal.",
+      "practice": "Weird Science / mechanics",
+      "instruments": "Wrenches, road maps, a 1966 Mustang"
+    },
+    "resonance": [],
+    "technocratic": false
+  },
+  "items": [
+    {
+      "_id": "4kD3i3YtKx4cJFVZ",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "VII The Chariot (Starlite card)",
+      "type": "gear",
+      "img": "modules/rooms-that-werent-there/assets/art/tarot-vii-chariot.webp",
+      "system": {
+        "description": "<p><em>A figure resonant with you drives a convertible drawn by two sphinxes toward a row of doors standing open in an empty field.</em></p><p><strong>Points to:</strong> the Door (Correspondence, Spirit).</p><p>On the back: the Starlite logo and <em>Mile 31 · Tonight · Check-in 11:00</em>. About 1 point of Tass.</p>",
+        "source": "",
+        "quantity": 1
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!OxxNSr6tLRx5AaMV.4kD3i3YtKx4cJFVZ"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Chariot — Vintage-Car Mechanic",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/pregen-chariot.webp"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!OxxNSr6tLRx5AaMV"
+}

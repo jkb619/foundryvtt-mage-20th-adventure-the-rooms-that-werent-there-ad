@@ -1,0 +1,153 @@
+{
+  "_id": "maI6TFg7L8GbLt72",
+  "name": "Register Reactions (draw by current marks)",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Not random: use the result that matches the Register's current marks when an act pushes it over a threshold. Apply it to whoever caused the mark. Add a mark for each vulgar Effect, overt post-1968 tech, botch, or damage; remove one per act of hospitality or repair (once per character per scene). It cools by 1 per quiet scene (three turns during the Mending).</p>",
+  "results": [
+    {
+      "_id": "mOFvduAnepMYmGH9",
+      "type": "text",
+      "name": "Takes notice: the lights flicker and the jukebox skips to…",
+      "description": "Takes notice: the lights flicker and the jukebox skips to a different song. The offender's next vulgar Effect suffers +1 difficulty.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!maI6TFg7L8GbLt72.mOFvduAnepMYmGH9"
+    },
+    {
+      "_id": "5flqe7WPTQbmAeBp",
+      "type": "text",
+      "name": "Objects: the nearest door to the offender slams and locks…",
+      "description": "Objects: the nearest door to the offender slams and locks; they lose their next action. A card plus Arete (diff 6), or Matter 2/Entropy 2, opens it.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!maI6TFg7L8GbLt72.5flqe7WPTQbmAeBp"
+    },
+    {
+      "_id": "lLgj1VMo99lzUFaE",
+      "type": "text",
+      "name": "Shifts: rooms swap places. The next door the offender ope…",
+      "description": "Shifts: rooms swap places. The next door the offender opens leads to a different room (roll Register: Shifts).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!maI6TFg7L8GbLt72.lLgj1VMo99lzUFaE"
+    },
+    {
+      "_id": "2Rz0Oh0GnZOMeI6h",
+      "type": "text",
+      "name": "Evicts: the offender is put out on the road shoulder and …",
+      "description": "Evicts: the offender is put out on the road shoulder and must search for the motel again (a card-bearer needs two turns). Clock +1.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!maI6TFg7L8GbLt72.2Rz0Oh0GnZOMeI6h"
+    },
+    {
+      "_id": "iLPA9yIbkZuo02kz",
+      "type": "text",
+      "name": "No Vacancy: VACANCY flips to NO. Every door locks; each n…",
+      "description": "No Vacancy: VACANCY flips to NO. Every door locks; each new mark advances the clock. At 10 everyone outside Room 0 is ejected; clock +2.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!maI6TFg7L8GbLt72.iLPA9yIbkZuo02kz"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "jIUu9ptHCOKDwwwV",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!maI6TFg7L8GbLt72"
+}

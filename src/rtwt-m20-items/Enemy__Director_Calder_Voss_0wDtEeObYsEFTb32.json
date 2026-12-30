@@ -1,0 +1,31 @@
+{
+  "_id": "0wDtEeObYsEFTb32",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Enemy: Director Calder Voss",
+  "type": "flaw",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "description": "<p>A shared Enemy imposed by the story (Book of Secrets p. 62; M20 p. 647). Worth no points. From the night the Node is secured, he is a lasting bureaucratic opponent: \"Noted. The variables remain. We will adjust.\"</p>",
+    "source": "",
+    "value": 0,
+    "cost": "",
+    "category": "other"
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0wDtEeObYsEFTb32"
+}

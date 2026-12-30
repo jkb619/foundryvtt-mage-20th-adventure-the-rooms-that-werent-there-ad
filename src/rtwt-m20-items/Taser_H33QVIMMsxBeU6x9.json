@@ -1,0 +1,43 @@
+{
+  "_id": "H33QVIMMsxBeU6x9",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Taser",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "<p>No extra damage for successes (M20 p. 453). A target who takes damage equal to or greater than their Stamina in one hit is stunned (M20 p. 417). Carried by Lena Voss.</p><p><strong>At the Starlite:</strong> too modern for the motel, <strong>+1 Register mark</strong> per use.</p>",
+    "source": "",
+    "kind": "ranged",
+    "attribute": "dexterity",
+    "ability": "firearms",
+    "difficulty": 6,
+    "damage": {
+      "base": 5,
+      "strength": false,
+      "type": "bashing"
+    },
+    "range": 5,
+    "rate": 1,
+    "clip": 1,
+    "ammo": 1,
+    "conceal": "",
+    "equipped": true
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!H33QVIMMsxBeU6x9"
+}

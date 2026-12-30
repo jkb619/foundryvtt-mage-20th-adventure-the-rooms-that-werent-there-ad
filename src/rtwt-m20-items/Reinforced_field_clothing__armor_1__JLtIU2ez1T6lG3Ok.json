@@ -1,0 +1,31 @@
+{
+  "_id": "JLtIU2ez1T6lG3Ok",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Reinforced field clothing (armor 1)",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+    "source": "",
+    "rating": 1,
+    "penalty": 0,
+    "equipped": true
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JLtIU2ez1T6lG3Ok"
+}

@@ -1,0 +1,622 @@
+{
+  "_id": "jLTy2xPX8O9rwxGy",
+  "name": "Agent Lena Voss",
+  "img": "modules/rooms-that-werent-there/assets/art/lena-voss.webp",
+  "folder": "J5bfbuyozmM749ts",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "mage",
+  "system": {
+    "identity": {
+      "player": "",
+      "concept": "Statistician and Spatial Analyst",
+      "nature": "",
+      "demeanor": "",
+      "essence": "",
+      "affiliation": "Iteration X",
+      "sect": "",
+      "chronicle": "",
+      "rank": ""
+    },
+    "attributes": {
+      "strength": {
+        "value": 2,
+        "spec": ""
+      },
+      "dexterity": {
+        "value": 3,
+        "spec": ""
+      },
+      "stamina": {
+        "value": 3,
+        "spec": ""
+      },
+      "charisma": {
+        "value": 2,
+        "spec": ""
+      },
+      "manipulation": {
+        "value": 2,
+        "spec": ""
+      },
+      "appearance": {
+        "value": 2,
+        "spec": ""
+      },
+      "perception": {
+        "value": 4,
+        "spec": ""
+      },
+      "intelligence": {
+        "value": 4,
+        "spec": ""
+      },
+      "wits": {
+        "value": 3,
+        "spec": ""
+      }
+    },
+    "abilities": {
+      "alertness": {
+        "value": 3,
+        "spec": ""
+      },
+      "art": {
+        "value": 0,
+        "spec": ""
+      },
+      "athletics": {
+        "value": 0,
+        "spec": ""
+      },
+      "awareness": {
+        "value": 1,
+        "spec": ""
+      },
+      "brawl": {
+        "value": 0,
+        "spec": ""
+      },
+      "empathy": {
+        "value": 0,
+        "spec": ""
+      },
+      "expression": {
+        "value": 0,
+        "spec": ""
+      },
+      "intimidation": {
+        "value": 0,
+        "spec": ""
+      },
+      "leadership": {
+        "value": 0,
+        "spec": ""
+      },
+      "streetwise": {
+        "value": 0,
+        "spec": ""
+      },
+      "subterfuge": {
+        "value": 0,
+        "spec": ""
+      },
+      "craft": {
+        "value": 0,
+        "spec": ""
+      },
+      "drive": {
+        "value": 0,
+        "spec": ""
+      },
+      "etiquette": {
+        "value": 0,
+        "spec": ""
+      },
+      "firearms": {
+        "value": 2,
+        "spec": ""
+      },
+      "martialarts": {
+        "value": 2,
+        "spec": ""
+      },
+      "meditation": {
+        "value": 0,
+        "spec": ""
+      },
+      "melee": {
+        "value": 0,
+        "spec": ""
+      },
+      "research": {
+        "value": 0,
+        "spec": ""
+      },
+      "stealth": {
+        "value": 1,
+        "spec": ""
+      },
+      "survival": {
+        "value": 0,
+        "spec": ""
+      },
+      "technology": {
+        "value": 3,
+        "spec": ""
+      },
+      "academics": {
+        "value": 0,
+        "spec": ""
+      },
+      "computer": {
+        "value": 3,
+        "spec": ""
+      },
+      "cosmology": {
+        "value": 0,
+        "spec": ""
+      },
+      "enigmas": {
+        "value": 0,
+        "spec": ""
+      },
+      "esoterica": {
+        "value": 0,
+        "spec": ""
+      },
+      "investigation": {
+        "value": 2,
+        "spec": ""
+      },
+      "law": {
+        "value": 0,
+        "spec": ""
+      },
+      "medicine": {
+        "value": 0,
+        "spec": ""
+      },
+      "occult": {
+        "value": 0,
+        "spec": ""
+      },
+      "politics": {
+        "value": 0,
+        "spec": ""
+      },
+      "science": {
+        "value": 3,
+        "spec": "Physics"
+      }
+    },
+    "health": {
+      "bashing": 0,
+      "lethal": 0,
+      "aggravated": 0,
+      "extra": 0,
+      "value": 7,
+      "max": 7
+    },
+    "willpower": {
+      "value": 6,
+      "max": 6
+    },
+    "experience": {
+      "total": 0,
+      "spent": 0,
+      "log": ""
+    },
+    "soak": {
+      "lethal": false,
+      "aggravated": false,
+      "bonus": 0
+    },
+    "biography": "",
+    "notes": "<p><strong>Iteration X — Statistician and Spatial Analyst</strong></p><p><strong>Disposition:</strong> cool, clipped, impatient with the unmeasurable. She treats the motel as a malfunctioning system and is personally offended that its rooms don't add up.</p><p><strong>Motivation:</strong> map the geometry, contain it, and extract clean data. She disables rather than kills.</p><p><strong>Stands:</strong> in the office, within 20 feet of Room 0's door.</p><p><strong>Opposes the Mending:</strong> one strand unravels (−1) each turn she succeeds; against a lone mage, +1 difficulty.</p><p><strong>Off-ramp (withdraws if…):</strong> give her a clean measurement she can report, and she files the anomaly as \"closed.\" The motel's real floor plan, drawn by someone who knows, will do it. She also withdraws after taking 3 or more health levels, or after the motel evicts her twice.</p><p><strong>Sample line:</strong> \"Ten doors on the outside. Twelve guests. Thirty-one rooms by my count. Explain that.\"</p><p><strong>The Voss connection:</strong> Lena is Director Calder Voss's niece, and this is her first field command under his eye. Characters who learn it (Hale lets it slip; Cho sells it) gain leverage: she wants a clean report more than a win.</p><p><em>Technocratic names:</em> Enlightenment = Arete; Data = Correspondence (M20 pp. 173, 524–525). Data normally needs targets on the grid; here the agents' survey gear and the motel's switchboard count as technology on both ends (ruling). Dr. Ruiz uses plain Prime; Primal Utility is the Syndicate's Sphere (M20 p. 526). Inside Room 0 and the guest rooms, all Procedures suffer +1 difficulty for Opposed Resonance. Health: Bruised, Hurt −1, Injured −1, Wounded −2, Mauled −2, Crippled −5, Incapacitated.</p><p><strong>At the Starlite</strong> the agents dress every Procedure as surveying, sampling or paperwork, which keeps it coincidental. Overt hypertech (laser sights, weapon lights, a drone, a glowing sampler, the containment Device) is vulgar on the grounds: +1 Register mark, and the motel reacts against that agent.</p>",
+    "arete": 2,
+    "spheres": {
+      "correspondence": {
+        "value": 2,
+        "spec": ""
+      },
+      "entropy": {
+        "value": 0,
+        "spec": ""
+      },
+      "forces": {
+        "value": 2,
+        "spec": ""
+      },
+      "life": {
+        "value": 0,
+        "spec": ""
+      },
+      "matter": {
+        "value": 1,
+        "spec": ""
+      },
+      "mind": {
+        "value": 0,
+        "spec": ""
+      },
+      "prime": {
+        "value": 0,
+        "spec": ""
+      },
+      "spirit": {
+        "value": 0,
+        "spec": ""
+      },
+      "time": {
+        "value": 0,
+        "spec": ""
+      }
+    },
+    "wheel": {
+      "quintessence": 0,
+      "paradox": 0,
+      "permanent": 0
+    },
+    "focus": {
+      "paradigm": "",
+      "practice": "",
+      "instruments": ""
+    },
+    "resonance": [],
+    "technocratic": true
+  },
+  "items": [
+    {
+      "_id": "2Gh9rBzYI2hoFMCM",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Biggs X-5 Model R Protector (stun rounds)",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>A revolver that chambers any ammunition at the touch of a button (M20 p. 452). Stun rounds deal 4 bashing (the adventure's ruling). Carried by Lena Voss and Marcus Hale.</p><p>Dexterity + Firearms: difficulty 6 within 40 yards, 8 out to 80, 4 within two yards.</p><p><strong>At the Starlite:</strong> its laser sight (M20 p. 453) is overt hypertech: <strong>+1 Register mark</strong> each time it is used.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 4,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 40,
+        "rate": 4,
+        "clip": 12,
+        "ammo": 12,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.2Gh9rBzYI2hoFMCM"
+    },
+    {
+      "_id": "t8rWw24f0pajyghQ",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Taser",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": "<p>No extra damage for successes (M20 p. 453). A target who takes damage equal to or greater than their Stamina in one hit is stunned (M20 p. 417). Carried by Lena Voss.</p><p><strong>At the Starlite:</strong> too modern for the motel, <strong>+1 Register mark</strong> per use.</p>",
+        "source": "",
+        "kind": "ranged",
+        "attribute": "dexterity",
+        "ability": "firearms",
+        "difficulty": 6,
+        "damage": {
+          "base": 5,
+          "strength": false,
+          "type": "bashing"
+        },
+        "range": 5,
+        "rate": 1,
+        "clip": 1,
+        "ammo": 1,
+        "conceal": "",
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.t8rWw24f0pajyghQ"
+    },
+    {
+      "_id": "VVQ2gH4zEGNF4FIU",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reinforced field clothing (armor 1)",
+      "type": "armor",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": "<p>Reinforced work clothes, coveralls or a very good suit, under a county high-visibility vest. Armor 1 (M20 p. 447).</p>",
+        "source": "",
+        "rating": 1,
+        "penalty": 0,
+        "equipped": true
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.VVQ2gH4zEGNF4FIU"
+    },
+    {
+      "_id": "sAxfXDWeUSIgvqlr",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Surveyor's transit and steel tape (Lena's Device)",
+      "type": "wonder",
+      "img": "icons/svg/lightning.svg",
+      "system": {
+        "description": "<p>Lena Voss's metric-field Device, dressed as period survey gear so her Procedures stay coincidental at the Starlite. Focus for <em>Spatial Damping</em> and <em>Stress Analysis</em>.</p><p>Her tape never gives the same number twice along the breezeway.</p>",
+        "source": "",
+        "kind": "device",
+        "rating": 1,
+        "arete": 0,
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "quintessence": {
+          "value": 0,
+          "max": 0
+        },
+        "backgroundCost": 0,
+        "technocratic": true,
+        "convention": "Iteration X",
+        "vulgar": false,
+        "silent": true,
+        "counters": false
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.sAxfXDWeUSIgvqlr"
+    },
+    {
+      "_id": "IK5pjEisZ5MKQaGA",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Spatial Damping (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Data 2, difficulty 5.</strong> Coincidental here: Lena works it through a surveyor's transit and steel tape. She thickens space around Room 0's door; each success subtracts one success from a Correspondence Effect within 20 feet (Thicken Space, M20 p. 513).</p><p><strong>Against the Mending:</strong> one strand unravels (−1 from the track) each turn she succeeds; against a lone mage, +1 difficulty to the Weaver instead.</p><p><strong>Coming back into Room 0 through her damping:</strong> Perception + Awareness or Arete (difficulty 6), needing one success after hers are subtracted. Correspondence 1 gives −2 difficulty.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 2,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.IK5pjEisZ5MKQaGA"
+    },
+    {
+      "_id": "NlEGeoNKFGgTlpZC",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Kinetic Redirect (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Forces 2, difficulty 5.</strong> Two successes deflect one ranged attack. <strong>At the Starlite:</strong> a visible deflection is impossible in a 1968 motel, so treat it as vulgar (+1 Register mark).</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 2,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.NlEGeoNKFGgTlpZC"
+    },
+    {
+      "_id": "4Y1DAqr1XttHPC1U",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Stress Analysis (Procedure)",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p><strong>Matter 1, difficulty 4.</strong> She reads walls and doors to find where the motel is anchored, and reads the pegboard to find Room 0's door.</p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 1,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "",
+        "practice": "",
+        "instruments": "",
+        "successes": "",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!jLTy2xPX8O9rwxGy.4Y1DAqr1XttHPC1U"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Agent Lena Voss",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/lena-voss.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!jLTy2xPX8O9rwxGy"
+}

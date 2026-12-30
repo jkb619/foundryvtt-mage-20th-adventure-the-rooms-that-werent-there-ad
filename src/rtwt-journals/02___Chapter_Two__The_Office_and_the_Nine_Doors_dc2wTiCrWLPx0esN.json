@@ -1,0 +1,600 @@
+{
+  "_id": "dc2wTiCrWLPx0esN",
+  "name": "02 · Chapter Two: The Office and the Nine Doors",
+  "pages": [
+    {
+      "_id": "2IML7RvmnRSPSRwO",
+      "name": "XVIII Luna",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p class=\"rtwt-epigraph\"><em>“Ring if you need anything. I'm always up.”</em></p>\n<p class=\"rtwt-epigraph\">— The Night Clerk</p>\n<h3>XVIII Luna</h3>\n<figure class=\"rtwt-figure rtwt-card\"><img src=\"modules/rooms-that-werent-there/assets/art/tarot-xviii-luna.webp\"><figcaption>XVIII Luna</figcaption></figure>\n<p><strong>Associations for the tarot card: intuition; illusion; the place seen only by moonlight.</strong> <em>The strangers find a motel that is not there and an office where the lamp is still on. The clues tell a story from 1968 in order. Nine doors wait along the breezeway, and behind each one is a small, broken world.</em></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.2IML7RvmnRSPSRwO"
+    },
+    {
+      "_id": "1Uwo8Rso4CCWO9vV",
+      "name": "Finding the Starlite",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/starlite-awakened.webp\"><figcaption>The Starlite Motor Court, as the Awakened see it.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>Mile 31 is a crossroads in the middle of nothing. Corn stubble runs off into the dark on all four sides. On the northeast corner, a lot of broken asphalt and thistle surrounds a long, low ruin: a roofline sagging into cinderblock, a sign pole with no sign, and a white county notice stapled to a plywood door. Up the rise behind it, black against the stars, stands a tall old house with a steep roof and every window dark. At the edge of the road shoulder, a sign board on two posts is shingled thick with paper that stirs in the wind. It is exactly what it looks like. Then a car goes by, and in its headlights, for a moment, the ruin is not a ruin.</em></p></blockquote>\n<p><strong>The Starlite hides from anyone who isn't looking for it.</strong> This is the most important fact about the place, and it never changes. To a Sleeper driving past, the Starlite is a dilapidated wreck. It stays that way no matter how many repairs the characters make, how many lights they turn on, or how loud the jukebox plays. That is Unbelief at work (M20 p. 553). Even an Awakened person who isn't actively searching sees only the wreck.</p>\n<ul>\n<li><strong>Card-bearers at 11:00:</strong> the motel opens for them automatically. The neon star buzzes on, the VACANCY sign flickers blue, and the ruin is a tidy motor court with the office lamp lit.</li>\n<li><strong>Anyone actively searching</strong> (with a card, a clue, or a good reason to believe the motel is there) rolls Perception + Awareness, or Arete, at difficulty 6. One success is enough. A card-bearer's companions can follow a card-bearer in.</li>\n<li><strong>Leaving</strong> takes no roll. Step off the asphalt onto the road shoulder and the motel is a ruin behind you again. Coming back means searching again, unless you hold a card.</li>\n</ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.1Uwo8Rso4CCWO9vV"
+    },
+    {
+      "_id": "PPkmCJ2edPslObFU",
+      "name": "The Ruin by the Road",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/sleeper-ruin.webp\"><figcaption>What a Sleeper sees at Mile 31.</figcaption></figure>\n<p>The Starlite has two faces. The <strong>ruin</strong> is what the world sees: a real, collapsing building on a real corner lot, where Sleepers have come and gone for fifty years. The <strong>motel</strong> is what the Awakened see once the Starlite opens for them: the tidy 1968 motor court with the office lamp lit. Both are true at once. Before 11:00, after a character steps off the asphalt, or any time someone isn't searching, they stand in the ruin. Everything in this section belongs to that face, along with the roadside board and the house on the hill, which stand outside the motel's grounds and look the same to everyone.</p>\n<p>Use the ruin as an overture. Characters who arrive early have nothing to do but explore it, and the details below reward them with hints. Characters who arrive at 11:00 sharp can still read the roadside board on the way in, and anyone who steps off the asphalt later can come back to it. <strong>The ruin bleeds through.</strong> Once the motel opens, the ruin is gone but not forgotten. In each scene on the grounds, describe one trace of it in the tidy court: a beer-can pull-tab on the freshly swept walk, the ghost of a spray-painted word under new paint that is there only from the corner of the eye, the smell of an old campfire drifting up out of the pool. The motel cannot tidy away what the world did to it. This is flavor only and costs nothing.</p>\n<p><strong>Vandals don't count.</strong> The Register tracks damage done to the motel's face by people it can see. Fifty years of Sleepers kicking in doors on the ruin never added a mark, because the motel never saw them. A character who smashes a window in the ruin before 11:00 has vandalized a wreck and nothing more. The same act after the motel opens adds a Register mark.</p>\n<h3>The Board at the Edge of the Lot</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>Where the asphalt meets the road shoulder stands the motel's old rate board, a plywood panel on two creosote posts that once spelled out $8 · COLOR TV · VACANCY in slide-in letters. The letters are long gone. In their place is paper, layer on layer of it, stapled and taped and thumbtacked over fifty years: missing-persons posters, curled and sun-bleached, the newest bright over the old like fresh shingles on a rotten roof. Faces look out at the road. Most of them have been looking a long time.</em></p></blockquote>\n<p>The roadside board stands on the shoulder, outside the motel's grounds, so it looks the same to everyone, Sleeper or Awakened, at any hour. Families post here because it is the last landmark at the crossroads, and because, as one poster puts it, this is “where the road goes quiet.” A character who peels the layers back carefully rolls Perception + Investigation (difficulty 6). Each success uncovers one more poster, starting from the top. A few minutes of Time 2 Past Sight (M20 p. 522) simply shows the posters going up, one by one, across the decades.</p>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/roadside-board.webp\"><figcaption>The board at the edge of the lot.</figcaption></figure>\n<aside class=\"rtwt-handout\"><h3>Handout: The Board at the Edge of the Lot (top layer first)</h3>\n<ul>\n<li>2026 · HAVE YOU SEEN OUR DAD? Raymond “Ray” Dunning, 52. Last seen March 24, 2026, sleeping rough near old Route 9. Gray beard, tan work jacket, travels with a brown dog named Biscuit. Dad, nobody's mad. Please call. Laminated, two fresh staples.</li>\n<li>2004 · MISSING Marisol Ortega, 27, of Champaign. Last seen October 24, 2004, photographing “the abandoned motel at Mile 31.” Dark hair, red rain jacket, carrying a video camera. Inkjet print, blurred by rain.</li>\n<li>1987 · PLEASE HELP US FIND DELLA Della Teague, 71, of the house on the hill above old Route 9. Last seen at home, December 24, 1987. She may be confused and may be looking for her brother. Contact the Ladies' Circle, Vesper Free Will Baptist. Mimeographed in purple ink.</li>\n<li>1983 · MISSING ON PROM NIGHT Tammy Sorensen, 17, and Rick Vail, 18, of Vesper High. Last seen May 24, 1983. Rick's blue Camaro was found at the crossroads, engine cold, keys on the dash. Two yearbook photos, the colors gone green.</li>\n<li>1976 · MISSING Delbert “Del” Mercer, 61, of Mercer Printing, Vesper. Last seen November 24, 1976. Told his wife he was “making a delivery out on 9.” His car has not been found. Typeset by someone who cared, on good card stock.</li>\n<li>1969 · HAVE YOU SEEN MY SON? Daniel “Danny” Rourke, 19, of Terre Haute. Last seen hitchhiking on Route 9 before Christmas, 1968. Army field jacket, bedroll, a harmonica in his pocket. Danny, come home, I'm not angry. Mrs. Maureen Rourke. Typewritten, mostly buried.</li>\n<li>HAVE YOU SEEN E. MARSH? The bottom layer, undated. The rest has gone to pulp, and a phone number begins KLondike 5–. Little is left but the tacks.</li>\n</ul>\n</aside>\n<p><strong>Storyteller note: what the roadside board points to.</strong> Let the players draw their own lines. Each poster is a hint, not an answer:</p>\n<ul>\n<li><strong>Count the dates.</strong> Every legible date falls on the 24th of a month, and every disappearance happened at night. Players who notice have found the motel's pulse: the Work happened on the 24th, and its echo still loosens the doors at 11:58 on the 24th of every month (<em>ruling</em>). Nothing in tonight's rules depends on this. If you set the adventure on the 24th, let the doors feel especially loose. The pattern also foreshadows what happens if the Door is left unmended (Chapter Four, Outcomes).</li>\n<li><strong>Danny Rourke</strong> is the guest in Room 9. The poster lets players recognize him by his field jacket and bedroll before the jukebox leads them there, and gives them something to tell him. His mother is a ready hook for The Twelve Families (Appendix Two, Hook 4). <strong>E. Marsh</strong> is the Marsh of the register. Someone • looked for Marsh in 1969, so Marsh had people. If you wrote a character's mentor onto that register line, a member of the mentor's family put up this poster (Hook 6).</li>\n<li><strong>Del Mercer</strong> printed Harlan's deck (the office photograph says “First deck back from Mercer Printing”). His poster points toward Hook 3, The Rest of the Deck: there are Starlite cards out in the world, and a Starlite card leads whoever holds it to Mile 31.</li>\n<li><strong>Tammy and Rick</strong> vanished the way the 1968 guests did, with the car at the crossroads and the keys on the dash, just as the clipping describes. Their initials are on the pool's diving board, and one of the mirrors in Room 7 remembers them.</li>\n<li><strong>Della Teague</strong> is Harlan's sister, and her house is up the hill. Her poster is the plainest pointer toward The House on the Hill, and toward the Night Clerk's saddest blind spot: he remembers 1968, so he believes she is still alive.</li>\n<li><strong>Marisol Ortega</strong> took the blurry photo the characters may have found online in Chapter One. Her camera is still in the ruined office.</li>\n<li><strong>Ray Dunning</strong> is the freshest name, and his camp is still on the grounds. He is the clearest sign that whatever happens here is still happening.</li>\n</ul>\n<h3>Vandals and Tags</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>The ruin has been a party spot, a dare and a shelter for fifty years, and it shows. Every window along the breezeway is broken, and most of the doors have been kicked in and left hanging. Spray paint covers the cinderblock in layers, bubble letters over class years over hearts over tags. A stained mattress has been dragged out of a room and down into the dry pool, where somebody burned it. The deep end is a midden of beer cans around a blackened fire ring.</em></p></blockquote>\n<p>The ruin rewards a slow walk. A character who reads the walls and the trash like an archaeologist (Intelligence + Investigation, difficulty 6) can date the visitors: steel pull-tab cans from the early '70s at the bottom of the pool, stay-tab cans from the '80s and '90s above them, and energy-drink cans on top. The visitors kept coming. Not all of them left. A few of the tags are worth reading aloud:</p>\n<ul>\n<li><strong>CLASS OF '79</strong> and <strong>STAIRWAY 2 HEAVEN</strong>, across the plywood over the office door: the ordinary graffiti of a bored county.</li>\n<li><strong>KEEP DRIVING</strong>, in tall white letters facing the road on the end wall of the breezeway.</li>\n<li><strong>DONT SIGN THE BOOK</strong>, small and neat, in red marker on the office doorframe.</li>\n<li><strong>T+R 4-EVER 5/83</strong>, inside a heart on the diving board.</li>\n<li><strong>VACANCY</strong>, sprayed in shaky capitals under the dead sign, with a date: <strong>12-24-87</strong>.</li>\n<li><strong>MARISOL WAS HERE 10/04:)</strong>, on the side of the ice machine. <strong>ROOM 11 THIS WAY</strong>, in black marker and fairly • fresh, at the end of the breezeway past Room 10, with an arrow that points at a blank cinderblock wall. <strong>Storyteller note.</strong> The ordinary tags set the scene; the warnings are hints. No Sleeper has ever seen the motel, but Unbelief hides the wonder, not the unease, and some of the people who came here felt watched, felt the pull of a book they could not see, or felt how badly the place wanted guests. “DONT SIGN THE BOOK” points at the register. Nobody knows who wrote it, the Clerk included. “VACANCY 12-24-87” went up the night Della Teague vanished; let players connect it to her poster. “ROOM 11” points toward Hook 8 in Appendix Two and toward What Lingers, below. Asked about Room 11, the Clerk frowns as if reaching for a piece he is missing, and says the Starlite has ten rooms. He believes it.</li>\n</ul>\n<h3>The Camp Nobody Struck</h3>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/camp-nobody-struck.webp\"><figcaption>The camp nobody struck.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>At the far end of the breezeway, past Room 10, somebody made a home. A blue tarp is lashed between two pillars as a lean-to. Under it lie a sleeping bag, unzipped and still holding the shape of a body, a rolled-up coat for a pillow, a camp stove, and a paperback with a bus ticket for a bookmark. A can of beans sits beside the stove with a spoon still standing in it, the beans gone gray with mold. A dog's leash is clipped to a pipe. The collar on the end of it is still buckled. Just past the tarp, at the foot of the blank end wall, a pair of work boots stands side by side, laces tucked in, toes to the cinderblock, the way a guest leaves their shoes outside a door.</em></p></blockquote>\n<p>Ray Dunning lived here through the winter and left in the middle of a meal. Nothing was taken: his wallet is in the coat, with eleven dollars and a photo of two grown children. The newest thing in the camp is a free county paper from the week of March 24, 2026. A character who examines the camp (Perception + Investigation or Survival, difficulty 6) notices that no tracks lead away, neither his nor the dog's, and that the boots were set down, not dropped. Life 1 finds no trace of illness or violence. Spirit 1 tastes the faint chill of a place where the <strong>Gauntlet</strong>, the barrier between the physical world and the spirit world, thinned for a moment. Time 2 shows a gray-bearded man at 11:58 on a March night, saying “All right, then” to the wall. The dog trots through first and its collar slips off. The man steps out of his boots and follows. <strong>Storyteller note.</strong> The camp is the loudest “something is still here” in the book. Ray didn't wander off. He checked in somewhere, politely, and he wasn't the first: Della Teague's slippers stand the same way beside her mother's rocking chair (see The House on the Hill). The blank wall is where “ROOM 11 THIS WAY” points. Nothing opens there tonight, whatever the characters try. A Correspondence 1 sense finds only the impression of a door-shaped space that isn't currently anywhere. Leave the question open. If the players fetch the Clerk, he comes out, stands looking at the boots for a long while, and says, “We don't have an eleven.” Then, more quietly: “Do we?”</p>\n<h3>The Ruined Office and Della's Rack</h3>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/ruined-office.webp\"><figcaption>Two things don&#x27;t belong.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>In the ruin, the office is a shell. The counter is swollen plywood, the paneling has peeled away in sheets, and the ceiling tiles lie in a soft gray drift on the floor. Two things don't belong. One is a wire brochure rack by the door, upright and full, its pamphlets faded but squared neatly, as if someone still tends it. The other is a red rain jacket hanging from a nail behind the counter, and under it, in the dust, a video camera.</em></p></blockquote>\n<p><strong>Della Teague</strong> stocked that rack. For nineteen years after her brother vanished she walked down the hill every evening, squared the brochures, and sat behind the ruined counter until midnight in case anyone came to check in. She could never see the motel, but she never stopped keeping it. Nobody has touched the rack since 1987, and the vandals who smashed everything else in the room left it alone. The rusted mailbox on its post beside the roadside board holds the last of Harlan's mail. Its door has rusted shut: a Strength roll (difficulty 6), a crowbar, or Matter 1 to see inside first.</p>\n<p><strong>Storyteller note.</strong> The ephemera in the handout below tell the town's story and point up the hill:</p>\n<ul>\n<li><strong>The brochure</strong> names Della as co-host and shows the house, which sends the players up the hill. Count the doors in the line drawing: there are eleven along the breezeway, though the text promises ten units.</li>\n<li><strong>Gravity Hill</strong> is color, but it also hints that the land around the crossroads has been a little wrong for a long time. A Prime 1 or Correspondence 1 sense at the Node feels the same gentle tilt.</li>\n<li><strong>The diner flyer and the highway notice</strong> tell the story of the town dying. The notice marks the moment the world stopped looking, when Unbelief (M20 p. 553) began closing the curtain.</li>\n<li><strong>The underlined verse</strong> is Della's. She believed her brother was in one of the many rooms, and she was right.</li>\n<li><strong>The Mercer matchbook and invoice</strong> both say Harlan ordered two extra decks, which were never delivered before he vanished. Neither deck is in the cashbox. That is why Del Mercer drove out on 9 in 1976, a man who always delivered, and it is the seed of Hook 3, The Rest of the Deck.</li>\n<li><strong>Marisol's camera</strong> is a 2004 camcorder with a dead battery. Reviving it takes the right cable and Intelligence + Technology (difficulty 6), or <span class=\"rtwt-errata\" title=\"Rules-review correction\">Forces 2</span> for a moment's charge (coincidental: old batteries sometimes hold a little). The last tape shows the ruin by flashlight. Her light swings toward the end wall past Room 10, and for three frames there is a door there, standing open, with a brass 11 on it. Her voice whispers, “Okay. Okay, there's a light on.” Then static. Shown the footage, the Clerk says, “Saw her at the window once. She never came in. Not through my door, anyway.”</li>\n</ul>\n<aside class=\"rtwt-sidebar\"><h3>Storyteller Only: What Lingers</h3>\n<p>Every hint in this section points the same way: something besides the twelve guests lives in the Starlite's folds, and it takes in people who need a room. This book deliberately doesn't say what it is. Here is what the clues establish, and three ways to read them.</p>\n<ul>\n<li>What the clues establish. <span class=\"rtwt-errata\" title=\"Rules-review correction\">Six people have vanished at the crossroads since 1968 (seven posters, eight names)</span>, always at night and always on the 24th of a month. At least two left their shoes paired at a wall, like guests. The 1966 brochure shows an eleventh door, Harlan's 1958 plan has an eleventh unit in the margin, and the clipping's salesman slept in Room 11. Something sits in Ida Teague's rocking chair.</li>\n<li>A refuge. Room 11 is the room Harlan built before the Work for travelers with nowhere else to go. The vanished are inside it, safe and stalled, waiting to check out like the twelve guests. What sits in the chair is Della, still keeping the light on.</li>\n<li>A lodger. Something from deeper in the Horizon or the Umbra checked into Room 11 (Appendix Two, Hook 8) and liked the motel's way of taking in guests. It is patient, polite and hungry. It wears Della's shape at the window because that is the shape that waits.</li>\n<li>Both. Della went looking for the lodger in 1987 and has been keeping it in ever since, the way her brother holds the switchboard in Room 0.</li>\n<li>Tonight. Whatever you choose, nothing from Room 11 acts during this adventure. It watches. Use it as atmosphere and a promise, and pay it off in a later story (Hooks 8 and 13).</li>\n</ul>\n</aside>\n<aside class=\"rtwt-handout\"><h3>Handout: The Brochure Rack and the Mailbox</h3>\n<ul>\n<li>The Starlite's own brochure (1966), printed in teal and red. STARLITE MOTOR COURT · Mile 31 on Scenic Route 9 · 10 Modern Units · COLOR TV! · Refrigerated Air Conditioning! · Heated Pool · Free Ice · Phones in Every Room · Weekly Rates · Your Hosts, Harlan &amp; Della Teague. A line drawing shows the court, the pool, the neon star, and the house on the hill, labeled Owner's Residence: Ring Anytime.</li>\n<li>SEE GRAVITY HILL! (1974). Where Your Car Rolls UPHILL! Two miles west of Vesper on Old 9. Free! A cartoon car climbs a hill by itself.</li>\n<li>The Blue Moon Diner (1972). We've MOVED! Now at Vesper Plaza, Interstate Exit 12. Same pie, new view. On the back, in pencil: Della, pie's on me if you ever come down off that hill. Bev.</li>\n<li>A Word to the Traveler (1977), a church tract from Vesper Free Will Baptist. Where will you spend the long night of eternity? One verse is underlined twice in ballpoint: “In my Father's house are many rooms.”</li>\n<li>Three matchbooks. One from the Starlite (Dial VE 3-1100). One from Mercer Printing (We Print Anything!), with proof run, 2 extra decks, H.T. penciled inside the cover. One from the Hi-Hat Lounge at Vesper Plaza, with a phone number written in lipstick.</li>\n<li>From the mailbox, unopened (August 1970). STATE HIGHWAY COMMISSION. NOTICE TO ROADSIDE BUSINESSES. Upon opening of the Interstate segment, State Route 9 between Mile 22 and Mile 40 will be redesignated a county road, and directional signage for private businesses will be removed. Addressed to Harlan Teague, Prop.</li>\n<li>Also in the mailbox. A Mercer Printing invoice dated December 20, 1968, for 2 decks, custom back, PAID, to be delivered, and a Christmas card addressed to Harlan &amp; Della that nobody ever opened.</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.PPkmCJ2edPslObFU"
+    },
+    {
+      "_id": "DD0ysXvHtzysRUAP",
+      "name": "The Witness: How the Motel Pushes Back",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>This adventure has <strong>no Sleeper witnesses, ever.</strong> No Sleeper can see past the ruin, so no Sleeper can watch a mage do the impossible here. That does not make magick free. The motel itself is the witness. It remembers being an ordinary roadside motel in 1968, and it resents anything that could not have happened in one.</p>\n<aside class=\"rtwt-sidebar\"><h3>The Reality of the Starlite</h3>\n<p>The motel's grounds, including its rooms, are a reality zone, an area where the local reality favors some kinds of magick and rejects others (M20 pp. 611–617). Show the boundary on your table map: the edge of the asphalt.</p>\n<ul>\n<li>Coincidental here: anything a 1968 roadside motel could plausibly produce. Faulty wiring, a sticking lock, a lucky hand of cards, a radio that picks up a far station, a draft that slams a door, ice from the ice machine, a guest who “must have stepped out.” Under Acceptance, practices that fit the zone gain −1 difficulty (M20 p. 611).</li>\n<li>Vulgar and witnessed <span class=\"rtwt-errata\" title=\"Rules-review correction\">(ruling: M20 counts only Sleepers who are present, pp. 531, 547)</span>: anything that could not happen in a 1968 motel. That includes overt magick and overt post-1968 technology: laser sights, drones, hypertech scanners with glowing displays, a sampler that visibly drinks light. Treat these as vulgar with witnesses: difficulty Highest Sphere + 5, and a botch earns Paradox as for vulgar with witnesses (M20 pp. 501–502). Under Rejection they also suffer +1 difficulty (M20 p. 611).</li>\n<li>Phones and cars work, but badly. Phones get one bar and play 1968 radio through the static. A car's engine idles rough. Mundane modern gear is not vulgar unless it does something impossible.</li>\n<li>Near the Node: −1 difficulty to Effects worked in Room 0 or at the pool drain. The Node is too weak to give more (M20 p. 503).</li>\n<li>The Technocracy obeys these rules too. The agents know reality zones. They dress their Procedures as surveying and sampling to keep them coincidental. Any time they slip into overt hypertech, the motel pushes back on them exactly as it does on mages.</li>\n</ul>\n</aside>\n<h3>The Register</h3>\n<p>Every vulgar act on the grounds is written down. Literally: a line appears in the guest register on the front desk, in a hand nobody at the table recognizes, with the time and a short note (“11:42. Room 2. Lightning, indoors.”). Track this on the <strong>Register track</strong>, a row of ten boxes, on top of each character's ordinary Paradox. Paradox still happens; the Register is the motel's <em>own</em> response.</p>\n<p><strong>Add one mark</strong> to the Register for each of these:</p>\n<ul>\n<li>a vulgar Effect on the grounds, whether it succeeds or fails;</li>\n<li>a use of overt post-1968 technology (a laser sight lighting up, a drone launched, the containment Device switched on);</li>\n<li>a botch on any magickal roll on the grounds;</li>\n<li>deliberate damage to the motel: a kicked-in door, a smashed window, a lethal round fired, a wall breached. <strong>Remove one mark</strong> for an act of hospitality or repair: making a bed, fixing the ice machine, feeding the jukebox, wiping down the counter, freeing a guest from a room (see The Nine Doors), or simply paying for a room (the Clerk takes cash; $8 a night). Each character can remove at most one mark per scene this way. <strong>Repairs are real, but only to the Awakened.</strong> A character who rehangs a door, reglazes a window or rewires the neon really does fix it, for anyone who can see the motel. A Sleeper driving past the next morning still sees a dilapidated ruin with a broken sign. Repairs feed the motel's goodwill. They never fix its invisibility. Players will try. Let them, and describe the van driver who rolls by at dawn and sees nothing but weeds. <strong>The motel reacts to whoever caused the mark.</strong> When the Register reaches a new threshold, apply that effect to the character or agent whose act pushed it over. The track is shared, so one reckless person makes the motel cranky for everybody.</li>\n</ul>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Marks</strong></th><th><strong>The motel…</strong></th><th><strong>Effect</strong></th></tr></thead><tbody><tr><td>1–2</td><td><strong>Takes notice</strong></td><td>The lights flicker and the jukebox skips to a different song. The offender's next vulgar Effect suffers +1 difficulty.</td></tr><tr><td>3–4</td><td><strong>Objects</strong></td><td>Doors slam. The nearest door to the offender slams and locks, and the offender loses their next action. A locked door opens with a Starlite card plus an Arete roll (difficulty 6), or Matter 2 or Entropy 2 (coincidental: a sticky lock).</td></tr><tr><td>5–6</td><td><strong>Shifts</strong></td><td>Rooms swap places. The next door the offender opens leads to a different room than its number says (roll 1d10; 1 is the office, 0 is a blank wall). The Clerk apologizes for the mix-up.</td></tr><tr><td>7–8</td><td><strong>Evicts</strong></td><td>The offender is put out on the road shoulder, outside the motel, and must search for it again to come back (a card-bearer needs two turns). The containment clock advances one segment.</td></tr><tr><td>9–10</td><td><strong>No Vacancy</strong></td><td>The VACANCY sign flips to NO. Every door locks, and each new mark advances the clock one segment. At 10, everyone outside Room 0 is ejected onto the road shoulder and the clock advances two segments.</td></tr><tr><td><strong>The Register</strong> nobody added mark. During turns.</td><td><strong>cools.</strong> At the start of a mark during the last the Mending, “a scene”</td><td>each new scene, if The Office scene, erase one means three</td></tr></tbody></table>\n<p><strong>Backlash wears the motel's face.</strong> When a character's Paradox backlashes on the grounds, it takes motel form (<em>ruling</em>, using M20 pp. 548–553). Small backlashes are bashing damage from a slammed door, or a Flaw such as hearing 1968 radio for a day. A backlash large enough to make a Paradox Realm opens the nearest door onto the offender's own Paradox Realm, a pocket world that echoes the Sphere they abused and always has a way out that needs no magick <span class=\"rtwt-errata\" title=\"Rules-review correction\">(M20 p. 553)</span>.</p>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/night-clerk.webp\"><figcaption>The Night Clerk, still on shift.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>The office smells of pine cleaner, cigarettes and coffee left on the burner too long. Wood paneling. A rack of postcards by the door. A jukebox glows in the corner, playing something with a lot of reverb. Behind the counter, a pegboard of numbered hooks holds tarot cards in clear diamond-shaped key fobs. A brass bell sits on the counter beside an open guest register. Nobody is behind the desk until someone rings the bell, and then somebody always is.</em></p></blockquote>\n<p>The office is <strong>hook 1</strong> on the pegboard and the safe ground of the adventure. Nothing in the office slams or shifts unless the Register is at 9 or higher.</p>\n<h3>The Night Clerk</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>He is an older man in a short-sleeved white shirt, a thin black tie and a gray cardigan, and at the edges he goes to static like a television between channels. He has a deck of cards in his hand and he shuffles them without looking. “Evening. You found us. Not everybody does anymore.” He turns the register around so it faces you. “Sign in, would you? Then I'll get your keys.”</em></p></blockquote>\n<p class=\"rtwt-stat\"><strong>The Night Clerk</strong> (the echo of Harlan Teague, founder of the Starlite Motor Court)</p>\n<p class=\"rtwt-stat\"><strong>Wants:</strong> to see the motel safe in the hands of someone who will keep the light on. To let his twelve guests check out at last. <strong>Fears:</strong> that the motel becomes a government building. <strong>Won't:</strong> lie, leave the grounds, or open Room 0 himself (he does not know where the Faerie went). <strong>Motto:</strong> “Somebody's always on the road,” printed on the bottom of every Starlite postcard.</p>\n<p class=\"rtwt-stat\"><strong>Traits:</strong> a fading spirit. He cannot be harmed by ordinary means and never attacks anyone. He can grant up to three favors during the adventure (see The Clerk's Favors, Chapter Four). The first is free; each later favor advances the containment clock by one segment.</p>\n<p>He answers simple questions about Nodes (M20 p. 319) and Chantries, places of gathered will (M20 pp. 78–79), in the language of a man who ran a motel. He does not know the characters' futures. He remembers 1968 in pieces, and he will not lie about the pieces he is missing. If a character asks why he doesn't just tell them everything: “Son, I don't <em>remember</em> everything. That's what the register's for.”</p>\n<aside class=\"rtwt-sidebar\"><h3>The Clerk's Answers</h3>\n<ul>\n<li>“Who are you?” “Night man. Used to own the place. Now I'm what it remembers of him. Harlan, if you want a name.”</li>\n<li>“Why us?” “The place picked you. I just mailed the keys. Look at your cards. Those aren't my faces.”</li>\n<li>“What is this place?” “A motel. Was going to be more than that. A waystation, somewhere a person on the road could rest who couldn't rest anywhere else.”</li>\n<li>“What happened?” “Christmas Eve, '68. Twelve guests. We tried something big. It about half took.” He looks at the pegboard. “Nobody checked out.”</li>\n<li>“What's wrong with it now?” “The well's running dry. Folks used to be able to find us if they needed to. Now the doors don't hold, and the whole place is sliding off its corner like a plate off a table.”</li>\n<li>“How do we fix it?” “One fix, as many hands as you've got: keep the light on, keep the curtain drawn, make the door hold, and set her back square on her slab. It all comes together in my room. Room 0.” He glances at the cashbox. “Trouble is, I can't find my key.”</li>\n<li>“Who's coming?” “Somebody already came. Three nights back. Took something off my board.” He touches the empty hook. “They'll be back with friends.”</li>\n<li>“Can we take a card off the board?” “Those are the room keys. Take what you need. Just don't let anybody else have them.”</li>\n<li>“Who lives up the hill?” “My sister, Della. Keeps the books and won't set foot in a room after dark. Says the place gives her the shivers.” He smiles. “She'll be asleep by now. Farm hours.” If someone tells him about her poster, he is quiet a long time. “She'd have waited. Della always waited.”</li>\n</ul>\n</aside><aside class=\"rtwt-sidebar rtwt-errata-box\"><h3>Using House Rule One (Witnessed Paradox) Here</h3><p>\"The motel is the witness\" is this adventure's ruling. In M20 a witness is a Sleeper who is physically present (pp. 531, 547). It sits alongside your table's <strong>Rule One: Witnessed Paradox</strong>:</p><ul><li><strong>Awakened onlookers roll as normal.</strong> Cabal-mates and agents who see a vulgar Effect that earns Paradox make their Rule One roll.</li><li><strong>The Mending is a ritual,</strong> so Rule One rolls once, when it ends.</li><li><strong>The motel itself never rolls.</strong> It reacts through the Register instead.</li></ul></aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.DD0ysXvHtzysRUAP"
+    },
+    {
+      "_id": "z1aIBnCg5bVGZrik",
+      "name": "The Clues",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>The clues tell the motel's story in order, from the night of the Great Work to three days ago. The characters can find them in any order, but they read best in the order below. Each clue has <strong>what the players see</strong>, and a short <strong>Storyteller note</strong> on what it points to. Keep the notes private.</p>\n<h3>1. The Register</h3>\n<p>The guest register lies open on the counter, turned to the last page anyone used before tonight. Twelve guests checked in on December 24, 1968. The <strong>Out</strong> column is blank on every line. A new line for each character appears in the register when they sign. If anyone refuses to sign, their line fills itself in with their name in someone else's handwriting.</p>\n<aside class=\"rtwt-handout\"><h3>Handout: The Register, December 24, 1968</h3>\n<p>STARLITE MOTOR COURT · Mile 31, St. Rt. 9 · GUEST REGISTER</p>\n<ul>\n<li>Dec 24 '68 · Walter Pruitt, Dayton O. · TV Repair · Room 2 · Out: —</li>\n<li>Dec 24 '68 · Agnes Lyle, Terre Haute · Choir Dir. · Room 3 · Out: —</li>\n<li>Dec 24 '68 · Lorraine Bell, Chicago · Rand Postcard Co. · Room 5 · Out: —</li>\n<li>Dec 24 '68 · Ruth Calloway, R.N., Gary Ind. · Room 6 · Out: —</li>\n<li>Dec 24 '68 · Mr. &amp; Mrs. Gene Doyle (Just Married!) · Room 7 · Out: —</li>\n<li>Dec 24 '68 · Hollis Webb, Paducah · Welding · Room 8 · Out: —</li>\n<li>Dec 24 '68 · Danny Rourke · no car · Room 9 · Out: —</li>\n<li>Dec 24 '68 · L. Brandt / S. Moretti / I. Fenner · Midwest Notions &amp; Sundries · Room 10 · Out: —</li>\n<li>Dec 24 '68, 11:58 pm · E. Marsh · Room 4 · Out: —</li>\n<li>Paid in full. Late arrival. Mgr. — H.T.</li>\n</ul>\n</aside>\n<p><strong>Storyteller note.</strong> The register establishes the twelve guests, their room numbers, and the fact that nobody checked out. The room numbers tell the characters which door each guest is behind. <strong>E. Marsh is a hook.</strong> If one of the characters has a Mentor (M20 pp. 318–319), consider writing the mentor's name on that line instead, in the mentor's real handwriting. Three ways to play it:</p>\n<ul>\n<li><strong>The mentor is still in Room 4.</strong> Time stopped for them at 11:58 pm in 1968. They are young, confused and checking in.</li>\n<li><strong>The mentor got out.</strong> Their line is in different ink, and they have never spoken of it. The Out column on their line is blank because they left through a door that wasn't the front one.</li>\n<li><strong>A namesake.</strong> It's a coincidence, or a relative, and the mentor has some explaining to do.</li>\n</ul>\n<h3>2. The Clipping</h3>\n<p>A yellowed newspaper clipping is taped to the inside of the cashbox lid, the way a man keeps something he can't throw away.</p>\n<aside class=\"rtwt-handout\"><h3>Handout: The Route 9 Courier, January 3, 1969</h3>\n<p>LOCAL MOTEL OWNER MISSING; GUESTS REPORT ROOMS THAT WEREN'T THERE By staff. County deputies are searching for Harlan Teague, 46, owner of the Starlite Motor Court at the Route 9 crossroads, who has not been seen since Christmas Eve. Twelve automobiles were found in the motel's lot on December 27, engines cold and keys on the dashboards. Their owners have not been located. Sheriff R. J. Kemper said the motel's rooms were found “neat as a pin, beds turned down, nobody in them.” Several travelers who stayed at the Starlite during the autumn told this paper of strange experiences. A salesman from Indianapolis said he was given Room 11, though the motel has only ten rooms. “I slept there two nights,” he said. “In the morning there was no door.” A woman from Champaign said her window looked out on the ocean. Mr. Teague was known locally for reading cards at the county fair. Anyone with information is asked to call the sheriff's office.</p>\n</aside>\n<p><strong>Storyteller note.</strong> The clipping fixes the date and confirms that the guests vanished. The autumn stories show the motel was already strange before the Work: Harlan had been testing his doors for months. “Room 11” is a dangling hook for Appendix Two. The ocean window is Room 5.</p>\n<h3>3. The Photograph</h3>\n<p>In a dime-store frame on the wall behind the desk: a black-and-white snapshot of the Clerk, younger and solid, grinning in front of the brand-new sign in 1961. He is fanning out a deck of cards toward the camera. The backs show the star-and-keyhole logo. Under the photo, in ballpoint: <em>“First deck back from Mercer Printing. They work!”</em></p>\n<p><strong>Storyteller note.</strong> The photo identifies the Clerk as Harlan Teague and the deck as his. “They work!” tells the players the cards are keys. A character who examines the photo with Time 2 (Past Sight, M20 p. 522) sees Harlan open Room 5 with a card and step through into sunlight.</p>\n<h3>4. The Postcard Rack</h3>\n<p>A wire rack by the door holds the motel's postcards: real-photo cards of the Starlite, plus nine cards of places that do not exist. Each one shows a door number in its corner.</p>\n<aside class=\"rtwt-handout\"><h3>Handout: The Postcard Rack</h3>\n<ul>\n<li>Greetings from Thunder Flats · a sky full of standing lightning over a desert · (2)</li>\n<li>Sunrise at Glory Falls · a waterfall made of light · (3)</li>\n<li>Old Christmas, U.S.A. · a small-town street in snow, every clock at 11:58 · (4)</li>\n<li>Everywhere-by-the-Sea · a beach seen through a dozen windows at once · (5)</li>\n<li>The Green Country · a valley entirely overgrown, a house under the vines · (6)</li>\n<li>Lover's Lookout · a bridal suite of mirrors facing mirrors · (7)</li>\n<li>Iron Mountain Resort · a lodge made of brass, salt and glass · (8)</li>\n<li>Hitchhiker's Rest · a road shoulder under stars, no ground beneath it · (9)</li>\n<li>Lucky Jack's · a card table, three men, a hand that never ends · (10)</li>\n<li>On the bottom of every card: “Somebody's always on the road.” · Starlite Motor Court, Mile 31</li>\n</ul>\n</aside>\n<p><strong>Storyteller note.</strong> The postcards are a map of the rooms. Each place matches the pocket world behind that door. A player who lays the cards out against the pegboard numbers has worked out what is behind each door before opening it.</p>\n<h3>5. The Ledger</h3>\n<p>In the desk's locked drawer (a worn lock: Matter 2, Entropy 2, a hairpin and Dexterity + Larceny at difficulty 6, or simply asking the Clerk) is a cloth-bound accounts ledger. The front half is ordinary motel bookkeeping. The back half is Harlan's occult notes.</p>\n<aside class=\"rtwt-handout\"><h3>Handout: Ledger Excerpt (back pages)</h3>\n<p>Rooms by the Questing suit, as the cards tell it:</p>\n<ul>\n<li>2 — the Lightning (Forces). · 3 — the Well (Prime). · 4 — the Clock (Time). · 5 — the Window (Correspondence). · 6 — the Garden (Life). · 7 — the Mirror (Mind). · 8 — the Forge (Matter). · 9 — the Road (Spirit). · 10 — the Hand (Entropy).</li>\n<li>1 — the Ace. The desk. Where every journey checks in.</li>\n<li>0 — the Faerie. My room. The switchboard. Only the Faerie opens it and only the Faerie should. Keep it on you, Harlan.</li>\n<li>Dec. 24. Twelve guests, nine doors, one board. When the Earth comes up over the Moon on the television, every door at once. If it holds, we never close again.</li>\n<li>Dec. 24, later, different pen. — It didn't hold right. The doors took them. Giving the Faerie to the Rourke boy. He's the only one with sense enough to come back with it. Going to my room to hold the board.</li>\n</ul>\n</aside>\n<p><strong>Storyteller note.</strong> The ledger explains the Work, pairs each room with its Sphere, and tells the players the most important fact in the adventure: <strong>the Faerie is the key to Room 0, and Harlan gave it to Danny Rourke, the guest in Room 9.</strong> Each Sphere symbol on the page is drawn in Harlan's own private style. Characters who know a Sphere recognize its symbol and feel Appropriate Resonance when they enter that room (see The Nine Doors).</p>\n<h3>6. The Cashbox</h3>\n<p>The steel cashbox under the counter is unlocked. Inside, instead of money, is a felt-lined tray with 78 slots, each labeled in Harlan's hand with a card name. Most of the deck is there. The Questing cards Ace through 10 are missing, because they hang on the pegboard. Four slots are empty, and each holds a fresh slip of paper with a character's name on it, in blue ballpoint, in the same hand as the writing on their cards. <strong>Slot 0, The Faerie, is empty.</strong> Its label says <em>“H.T. — Mgr.”</em></p>\n<p><strong>Storyteller note.</strong> This confirms the cards are the motel's keys, that the Clerk chose the characters by name, and that one card is still missing. Counting is the puzzle. A player who counts the empty slots finds exactly one that nobody can account for. Clever players may ask whether the Faerie is in the motel at all. It is, in Room 9.</p>\n<h3>7. The Jukebox</h3>\n<p>The jukebox plays 1968 songs on its own: Hey Jude, Mrs. Robinson, Hello I Love You, Jumpin' Jack Flash, The Weight. It's wired to old speakers that run the length of the breezeway, the kind every motel pool had. Outside, the music follows anyone holding a card. <strong>It plays loudest outside Room 9.</strong> Danny Rourke fed it his last quarters that night. The song is always the one that was playing when he walked through his door.</p>\n<p><strong>Storyteller note.</strong> The jukebox is the trail to the Faerie. Characters who pay attention to the volume can walk straight to Room 9 without reading the ledger. If you want the Faerie somewhere else (for example, behind a door whose Sphere nobody at the table has), move Danny and the jukebox's loud spot together. Feeding the jukebox a quarter removes one Register mark.</p>\n<h3>8. The Empty Hook</h3>\n<p>The pegboard has hooks numbered 0 to 10. Hooks 1 through 10 hold their cards. <strong>Hook 0 is empty.</strong> The paint around it has a fresh, bright scratch, as though someone pried something off in a hurry, and a few flecks of new paint lie on the counter. A character with Perception + Investigation (difficulty 6) finds a muddy boot print on the counter, made by a modern tactical boot. Time 2 shows a man in a high-visibility vest three nights ago, frowning at a pegboard he can only half see, working an old brass key off hook 0 with a pocketknife. <strong>Storyteller note.</strong> Hook 0 held the brass key to the manager's quarters, a perfectly ordinary key. The scout took it as a sample. It opens nothing: Room 0 answers only to the Faerie. The scratch tells the players that someone was here before them, recently, and that they were modern and equipped. It sets up the vans. If the characters look at the empty hook and ask the Clerk about it, he becomes uneasy (see The Clerk's Answers).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.z1aIBnCg5bVGZrik"
+    },
+    {
+      "_id": "zsVKgyNKi50yyEam",
+      "name": "The Nine Doors",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/room-door-forge.webp\"><figcaption>Room 8, the Forge. Everything in it is made of the wrong thing.</figcaption></figure>\n<p>Each guest room along the breezeway is a pocket world that echoes one Sphere. Each one has trapped its guest in the moment the Work went wrong. Open the door with any Starlite card and you step into the room's postcard. Open it without a card and it is a gutted motel room, mattress gone, wallpaper hanging.</p>\n<h3>How a Room Works</h3>\n<p>A room is a short scene: a single problem that any one Sphere can solve, faster with more of them.</p>\n<ul>\n<li><strong>Three successes free the room.</strong> The characters bank successes on a small track for that room, the same way they will in the Mending. Each character in the room rolls once per turn with whatever Effect they can describe. There is no Weaver; everyone's successes count. <strong>Many hands.</strong> Each <em>different</em> Sphere that scores at least • one success in the same turn adds <strong>+1</strong> to that turn's total. So two mages with two different Spheres usually free a room in one turn; a lone mage takes two or three.</li>\n<li><strong>The room's own Sphere</strong> gains − 1 difficulty for Appropriate Resonance. Using the room's own card from the pegboard as a focus gives another − 1. These do not stack beyond the usual net − 3 (M20 p. 503). <strong>Coincidental by default.</strong> An Effect that works <em>with</em> • the room's nature is coincidental, because it fits what the room already is. Fighting the room openly is vulgar and earns Register marks.</li>\n<li><strong>No magick needed.</strong> Every room also has a mundane route, which needs 5 successes on an Ability roll at difficulty 7. Pocket worlds of this kind must always have an escape that needs no magick <span class=\"rtwt-errata\" title=\"Rules-review correction\">(M20 p. 553)</span>.</li>\n<li><strong>Failure isn't fatal.</strong> A turn with no successes costs nothing but time. A botch adds a Register mark and does one die of bashing damage as the room shoves back.</li>\n<li><strong>When a room is freed,</strong> its guest's echo walks out through the door and up to the office. They sign out in the register, in the Out column, and are gone. The postcard fades from the rack. Freeing a guest is an act of hospitality: remove one Register mark.</li>\n<li><strong>The boon.</strong> Each freed room banks <strong>1 success</strong> on its natural Need at the start of the Mending (see the table). The boons are capped at +3 total, and they are not counted in the Chapter Four odds.</li>\n</ul>\n<table class=\"rtwt-table\"><thead><tr><th><strong>Room</strong></th><th><strong>Postcard</strong></th><th><strong>Sphere</strong></th><th><strong>Need</strong></th><th><strong>The guest</strong></th></tr></thead><tbody><tr><td>2</td><td>Thunder Flats</td><td>Forces</td><td>Curtain</td><td>Walter Pruitt, TV repairman</td></tr><tr><td>3</td><td>Glory Falls</td><td>Prime</td><td>Light</td><td>Agnes Lyle, choir director</td></tr><tr><td>4</td><td>Old Christmas</td><td>Time</td><td>Light</td><td>E. Marsh, the latecomer</td></tr><tr><td>5</td><td>Everywhere-by-the-Sea</td><td>Correspondence</td><td>Door</td><td>Lorraine Bell, postcard saleswoman</td></tr><tr><td>6</td><td>The Green Country</td><td>Life</td><td>Slab</td><td>Ruth Calloway, nurse</td></tr><tr><td>7</td><td>Lover's Lookout</td><td>Mind</td><td>Curtain</td><td>Gene and Patty Doyle, newlyweds</td></tr><tr><td>8</td><td>Iron Mountain</td><td>Matter</td><td>Slab</td><td>Hollis Webb, welder</td></tr><tr><td>9</td><td>Hitchhiker's Rest</td><td>Spirit</td><td>Door</td><td>Danny Rourke, hitchhiker, <strong>holds the Faerie</strong></td></tr><tr><td>10</td><td>Lucky Jack's</td><td>Entropy</td><td>Slab</td><td>Brandt, Moretti and Fenner, salesmen</td></tr><tr><td><strong>How much</strong> minutes characters whichever room scene</td><td><strong>time is there?</strong> Each of game time. The free their second comes first (Chapter is one turn of</td><td>room takes vans arrive after room, or at Three). After that, the containment</td><td>a few <strong>What's</strong> the broadcast's 12:30, static, every grounds clock bad tube;</td><td><strong>wrong:</strong> the room is caught in the moment the energy flowed through the motel. It is all heat and lightning in a box. <strong>Any Sphere:</strong> Forces the charge or tunes the set; Matter finds the Mind talks Walter into putting down the</td></tr></tbody></table>\n<p>(Chapter Four), so the characters must choose which rooms are worth it. Room 9 always is.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.zsVKgyNKi50yyEam"
+    },
+    {
+      "_id": "7yq6r9l6z5g9ik8w",
+      "name": "Room 2: Thunder Flats (Forces)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 2: Thunder Flats (Forces)</h3>\n<p><em>A console television on a wheeled stand fills the room with blue light. On the screen, grainy and silver, the Earth is rising over the Moon, over and over. The air crackles. Every metal thing in the room has a little standing spark on it, and the curtains billow in a hot wind from nowhere. A man in a repairman's coverall sits cross-legged in front of the set with his screwdriver in his hand, adjusting the horizontal hold, again and again.</em> screwdriver; Time lets the broadcast finally end; Entropy blows the right fuse. <strong>Mundane:</strong> Intelligence + Technology to fix the set without electrocuting yourself. <strong>Freed:</strong> Walter switches the set off. “Huh. Thought I'd never get that picture to hold.”</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.7yq6r9l6z5g9ik8w"
+    },
+    {
+      "_id": "m5TvTTPzJQ4Y78RY",
+      "name": "Room 3: Glory Falls (Prime)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 3: Glory Falls (Prime)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>The bathroom door stands open and light pours out of it like water, overflowing the tub, flowing across the carpet in a shallow glowing sheet. It is warm. It smells of hymnals and lilies. A woman in a church coat stands ankle-deep in it, singing the same three notes of a carol, unable to reach the fourth.</em></p></blockquote>\n<p><strong>What's wrong:</strong> the Node's Quintessence flooded this room and has nowhere to go. <strong>Any Sphere:</strong> Prime drains the light back into the Node or shapes it; Forces turns it to plain warmth; Mind or Spirit helps Agnes find the note; Matter pulls the plug, which has rusted shut. <strong>Mundane:</strong> Charisma + Expression</p>\n<p>or Performance to sing the fourth note with her. <strong>Freed:</strong> Agnes finishes the carol. The light drains away down the tub with a contented gurgle.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.m5TvTTPzJQ4Y78RY"
+    },
+    {
+      "_id": "ocO55IY04IVnlr8C",
+      "name": "Room 4: Old Christmas (Time)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 4: Old Christmas (Time)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>It is 11:58 on Christmas Eve, 1968, and it has been for fifty-eight years. Tinsel on the lamp. A transistor radio counting down to the broadcast. Someone is in the doorway with a suitcase in one hand and a room key in the other, about to step in, and they have been about to step in since before you were born.</em></p></blockquote>\n<p><strong>What's wrong:</strong> E. Marsh arrived two minutes before the Work and has been arriving ever since. <strong>Any Sphere:</strong> Time lets the two minutes pass; Correspondence pulls Marsh one step forward; Mind wakes them to the present; Entropy breaks the loop's pattern; Spirit speaks to the room. <strong>Mundane:</strong> Wits + Empathy to convince Marsh, in a loop of conversation, that it's later than they think. <strong>Freed:</strong> Marsh steps in, then turns, puzzled. If Marsh is a character's mentor, this is the moment for a scene. Otherwise Marsh tips their hat, walks to the office, signs out, and fades.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.ocO55IY04IVnlr8C"
+    },
+    {
+      "_id": "IvigqwqFDX8wdOOm",
+      "name": "Room 5: Everywhere-by-the-Sea (Correspondence)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 5: Everywhere-by-the-Sea (Correspondence)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>The room has one bed and a dozen windows, more than the walls can hold. Through one is a beach at noon. Through another a city under snow. A canyon. A rice paddy. A Paris street. A woman in a traveling suit stands with her sample case open, pressing postcards to each window as if trying to find the one that matches.</em></p></blockquote>\n<p><strong>What's wrong:</strong> Lorraine is lost among the places. Her own window, home, is somewhere in the wall. <strong>Any Sphere:</strong> Correspondence finds the window to Chicago; Mind reads which place she longs for; Time shows which window she came in through; Life follows her heartbeat to home; Matter sorts the postcards. <strong>Mundane:</strong> Intelligence + Investigation to match the postcards to the windows. <strong>Freed:</strong> Lorraine climbs out of the Chicago window and is somehow in the office a moment later, signing out.</p>\n<p><strong>A trace from the hill.</strong> Among Lorraine's postcards are a few that match no window at all: a tall house on a hill at night, with one upstairs window lit. Characters who have been to the Teague house recognize it. <strong>Storyteller note.</strong> The rooms leak. Over the years a few of Lorraine's cards have fallen through into the Teague mailbox, and Della kept them (they are in her mother's vanity; see The House on the Hill).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.IvigqwqFDX8wdOOm"
+    },
+    {
+      "_id": "Uj27j9JHUuc9xrEQ",
+      "name": "Room 6: The Green Country (Life)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 6: The Green Country (Life)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>Vines. Wall to wall, ceiling to floor, the room has grown over. Ivy has eaten the bed. Moss carpets the floor. Somewhere under the leaves a woman in a nurse's uniform is pruning, patiently, with tiny surgical scissors, and every leaf she cuts grows back as two.</em></p></blockquote>\n<p><strong>What's wrong:</strong> the Work's life force ran wild here. <strong>Any Sphere:</strong> Life calms the growth; Entropy lets the oldest vines finally die back; Prime starves the room of the Quintessence feeding it; Forces brings in cold; Matter finds Ruth's tangled feet. <strong>Mundane:</strong> Strength + Survival to clear a path, or Intelligence + Medicine to talk shop with Ruth until she puts down the scissors. <strong>Freed:</strong> the vines go brown and still. Ruth wipes her hands. “Well. That's enough of that.”</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.Uj27j9JHUuc9xrEQ"
+    },
+    {
+      "_id": "ZpiPFBAK1G2o7Ad2",
+      "name": "Room 7: Lover's Lookout (Mind)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 7: Lover's Lookout (Mind)</h3>\n<p><em>The honeymoon suite. Mirrors on every wall and the ceiling, each one showing the room and the two newlyweds in it. In every reflection the couple is a little different: older, younger, happier, angry, gone. The real couple sits back to back on the bed, each staring into a different mirror, each convinced the other is the reflection.</em> <strong>What's wrong:</strong> Gene and Patty each believe the other is the illusion. <strong>Any Sphere:</strong> Mind shows them each other; Life proves which one has a pulse; Forces dims the mirrors; Entropy cracks the right glass; Correspondence turns them to face each other; Spirit reads their bond. <strong>Mundane:</strong> Manipulation + Empathy, or simply getting them to hold hands. <strong>Freed:</strong> they turn around. Patty laughs first. They walk out together and sign out on the same line.</p>\n<p><strong>A trace from the board.</strong> In one mirror, low in the corner and only for a moment, the reflection shows two teenagers instead of the Doyles: a girl in a powder-blue prom dress and a boy in a rented tux, holding hands and looking for the way out. Then it is the Doyles again. <strong>Storyteller note.</strong> These are Tammy Sorensen and Rick Vail from the roadside board (1983). They passed through Room 7 on a night its door came unstuck, and went on somewhere else. Freeing the Doyles doesn't free them. Asked about them, Patty says only, “Oh, the kids? They didn't stay.”</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.ZpiPFBAK1G2o7Ad2"
+    },
+    {
+      "_id": "8onyemQHakvOpaqt",
+      "name": "Room 8: Iron Mountain (Matter)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 8: Iron Mountain (Matter)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>Everything in the room is made of the wrong thing. The bed is poured glass. The curtains are brass chain. The lamp is a pillar of rock salt, glowing. The carpet crunches like gravel. In the corner a big man in a welder's apron is trying to light a cigarette with a lighter made of cheese.</em></p></blockquote>\n<p><strong>What's wrong:</strong> the room's matter is scrambled. Hollis has been trying to fix it the only way a welder knows. <strong>Any Sphere:</strong> Matter puts things back; Entropy lets the wrongness decay; Prime unbinds the room's pattern; Mind convinces Hollis it is just a room; Forces gives him a working flame. <strong>Mundane:</strong> Intelligence + Crafts to figure out what each object is <em>supposed</em> to be. <strong>Freed:</strong> the lighter clicks and lights. Hollis grins. “Well, I'll be.”</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.8onyemQHakvOpaqt"
+    },
+    {
+      "_id": "SHeJSzRH8RK5NZiu",
+      "name": "Room 9: Hitchhiker's Rest (Spirit)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 9: Hitchhiker's Rest (Spirit)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>There is no floor. There is the road shoulder of Route 9 under a sky full of stars, gravel at the edges, and below the gravel, nothing: a deep blue dark full of drifting light. A young man with a bedroll sits on the very edge with his thumb out, waiting for a ride that never comes. Something tall stands just behind him, made of headlights and dust. Every few seconds he turns over a single card in his fingers. The jukebox song is very loud here.</em></p></blockquote>\n<p><strong>What's wrong:</strong> the room opened onto the <strong>Penumbra</strong>, the shadow of the spirit world nearest our own (M20 p. 484). A road spirit has been keeping Danny company and won't let him go. <strong>Any Sphere:</strong> Spirit bargains with the road spirit; Correspondence pulls Danny back to solid ground; Mind wakes him; Life steadies him; Prime offers the spirit a point of Quintessence instead; Time shows the spirit how long it's been. <strong>Mundane:</strong> Charisma + Etiquette to offer the road spirit a ride. <strong>Freed:</strong> Danny stands up, dusts himself off, and holds out the card: <strong>0, The Faerie.</strong> “Mr. Teague said give it to whoever came for it.” The road spirit lets them go with a wave of headlight.</p>\n<p><strong>This room is the key to Room 0.</strong> If the characters can't free Danny, he will still hand over the Faerie to anyone who sits with him for a turn and listens. Freeing him matters for the boon and for Danny. The card is never withheld.</p>\n<p><strong>A trace from the board.</strong> If a character tells Danny about his mother's poster, or shows it to him, he goes very still. “She put up a sign? Ma hated asking anybody for anything.” Telling him is an act of hospitality and removes one Register mark, within the usual limit of one per character per scene.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.SHeJSzRH8RK5NZiu"
+    },
+    {
+      "_id": "8bkTNsLtVcRrX1oS",
+      "name": "Room 10: Lucky Jack's (Entropy)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Room 10: Lucky Jack's (Entropy)</h3>\n<blockquote class=\"rtwt-readaloud\"><p><em>Cigar smoke. A card table under a hanging lamp. Three salesmen in loosened ties are playing the same hand of seven-card stud they started at 11:58 in 1968, and they cannot stop until somebody wins. The pot is enormous and none of them ever has quite enough.</em></p></blockquote>\n<p><strong>What's wrong:</strong> the hand is locked in perfect, endless probability. <strong>Any Sphere:</strong> Entropy deals the winning card; Mind reads who is bluffing; Time lets the hand play out; Matter marks the deck; Correspondence sees every hand at once. <strong>Mundane:</strong> Wits + Gambling (or Subterfuge) to sit in, play and win. <strong>Freed:</strong> Lou Brandt tosses in his cards. “Fold. Christ, my feet hurt.” The three stand and file out together.</p>\n<aside class=\"rtwt-sidebar\"><h3>If the Characters …</h3>\n<ul>\n<li>…try every room. They can. The vans are coming, though, and each room after the vans costs a turn of the clock. Make that choice vivid.</li>\n<li>…try to break into Room 0 without the Faerie. The door doesn't move. Correspondence 3 could open a gate around it (M20 p. 513), but that is beyond a Rank 2 cabal and loudly vulgar. Kicking it in adds a Register mark and does nothing.</li>\n<li>…take every card off the pegboard. Smart. Cards left on the board can be used by the agents (see Chapter Three).</li>\n<li>…spend the night. The Clerk rents them a room for $8. The beds are comfortable. Nobody sleeps.</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.8bkTNsLtVcRrX1oS"
+    },
+    {
+      "_id": "gzTbSldO4SbnztfC",
+      "name": "The House on the Hill",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/teague-house.webp\"><figcaption>The Teague house.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>A gravel lane climbs from the road shoulder, past the roadside board, through a dead orchard of black and twisted apple trees, to the top of the rise behind the motel. The Teague house waits there: three stories of gray clapboard under a steep slate mansard, a square tower on one corner, and a deep porch sagging off the front like a lip. Most of its windows are broken or boarded. One upstairs window, on the side that faces the motel, still has every pane. The front door stands open on the dark. From up here you can see the whole crossroads, the lot, the long low roofline and the dry pool, and you understand that whoever lived here could watch the motel from their bed.</em></p></blockquote>\n<p><strong>Where it is.</strong> The Teague house stands about two hundred yards behind the motel, northeast of the lot, on the only rise for miles. The lane starts on the road shoulder beside the roadside board. The house is outside the motel's grounds, which end at the edge of the asphalt, so it belongs to the ordinary world. Sleepers can see it, vandals have been all through it, and the Register never hears about anything that happens there. Magick in the house follows the ordinary rules for an empty place with no witnesses (M20 pp. 501–502), not the motel's reality zone. Tell the players so if they ask whether the motel is counting.</p>\n<p><strong>How long it takes.</strong> The walk up takes about ten minutes, and a thorough search of the house takes most of an hour. Before the vans arrive that time is free, and early arrivals have plenty of it. After the vans arrive (Chapter Three), a trip to the house and back costs one segment of the containment clock, the same as a room. A character who walks up the hill has stepped off the asphalt, so they must search for the motel again to come back, unless they hold a Starlite card (see Finding the Starlite).</p>\n<h3>Downstairs</h3>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/dellas-reading.webp\"><figcaption>Della&#x27;s unfinished reading.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>The front hall smells of mice and wet plaster. A staircase climbs into the dark, its banister carved with stars. On the third step, in red spray paint, someone has written NOT UP THERE. The parlor is full of furniture under sheets gone gray. In the kitchen at the back, a feed-store calendar hangs beside the stove, turned to December 1987, the 24th circled twice. On the table, under a skin of dust, three tarot cards lie face up in a row beside a cold teacup and a composition notebook.</em></p></blockquote>\n<p>Vandals have been all through the ground floor: broken windows, a kicked-in pantry door, beer cans, a tag on every wall. They were gentler in the kitchen, and as far as anyone can tell, none of them went upstairs. Above the third step the dust is unbroken except for a single line of footprints in stocking feet, going up.</p>\n<p>The cards on the table come from Ida Teague's own deck, an old hand-painted set with plain backs, and they are a reading Della never finished: the Six of Cups (home, the past, childhood), the Eight of Cups (walking away from what you love to look for something more) and the Star (hope, and the light that guides travelers home). A character who reads it with Intelligence + Occult (difficulty 6) hears what Della must have heard: <em>go and find him.</em> The rest of Ida's deck is in a tea tin in the drawer. The notebook is Della's waiting book.</p>\n<aside class=\"rtwt-handout\"><h3>Handout: Della's Waiting Book (selected entries)</h3>\n<ul>\n<li>Jan. 3, 1969. Sheriff says they'll keep looking. I have put the lamp in Mother's window so Harlan can see it from the court.</li>\n<li>Aug. 30, 1970. State man came about the highway. I told him Harlan would want to speak to him himself.</li>\n<li>Dec. 24, 1971. Walked down at eleven like always. Heard the neon buzzing, plain as day, and the sign pole empty. Smelled chlorine. I did not imagine it.</li>\n<li>Nov. 25, 1976. Del Mercer came by last night with a box for Harlan. Said it was paid for and he was a man who delivered. I told him there was nobody to sign for it. He went down anyway. His car isn't there this morning.</li>\n<li>Aug. 24, 1979. A man knocked at eleven and asked for Room 11. I told him we never had one. He said, very polite, that he had been told there was. He had no shoes on.</li>\n<li>May 25, 1983. The Sorensen girl's mother came up the hill crying. I let her sit in Mother's chair. I did not tell her what I think.</li>\n<li>Dec. 24, 1986. Heard the jukebox all the way up here. That song the Rourke boy liked.</li>\n<li>Dec. 24, 1987. The lamp in Mother's window is lit and I did not light it. Someone is sitting in her chair. I am going up.</li>\n</ul>\n</aside>\n<p><strong>Storyteller note.</strong> The waiting book is the human heart of the house: Della kept the light on in her own way for nineteen years. Read a few lines aloud and let the rest sit. In 1971 she never <em>saw</em> the motel; she heard it and smelled it, because Unbelief hides the wonder from a Sleeper's eyes but not from the rest of her. The 1979 visitor who asked for Room 11 in his stocking feet is the lodger, or one of its guests (see What Lingers). The last entry is the night she vanished, and the stocking-foot prints on the stairs are hers.</p>\n<h3>Upstairs</h3>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/mothers-window.webp\"><figcaption>Mother&#x27;s window.</figcaption></figure>\n<blockquote class=\"rtwt-readaloud\"><p><em>At the top of the stairs the air is still and dry. The line of footprints leads to the end of the hall, to the room whose window faces the motel. Ida Teague's bedroom has been kept as she left it in 1958: a white chenille bedspread, a vanity with a silver-backed brush, a picture of Jesus whose eyes follow you, and a rocking chair turned to face the window. In front of the chair, side by side, stands a pair of women's house slippers, toes to the glass. There is dust on everything in the room except the chair, the windowsill, and the brass lamp on the sill, whose cord runs to an outlet in a house that has had no power since 1988.</em></p></blockquote>\n<p><strong>Mother's window.</strong> The window looks straight down on the lot. An Awakened character who looks out of it sees the Starlite as it truly is, neon star and lit office, without rolling, even before 11:00: the window counts as actively searching. A Sleeper sees the ruin, as always. The footprints end at the chair. They do not come back.</p>\n<p><strong>The vanity drawer</strong> holds a rubber-banded bundle of Starlite postcards of places that do not exist, none of them stamped, each with one line in a woman's hand: <em>Still looking for the one that matches. L.</em> (See Room 5.) <strong>Harlan's room</strong>, across the hall, is a boy's room from the 1930s turned into a draftsman's office: a narrow bed, a drafting table, and pencil plans pinned to the walls. The largest is the 1958 plan for the Starlite, showing the office, the pool and the breezeway, with <span class=\"rtwt-errata\" title=\"Rules-review correction\">units numbered 1 to 10 (the office is unit 1)</span> in a neat row. An eleventh unit is drawn too, faintly, not on the breezeway but in the margin, connected to nothing. Beside it, in Harlan's hand: <em>For the ones with nowhere else. Don't put it on the brochure.</em></p>\n<p><strong>The fruit cellar</strong>, under the back stairs, holds shelves of home-canned peaches and beans, every lid dated in grease pencil in the summer of 1987, and nothing else. It is the one place in the house where the motel's jukebox can be heard, faintly, through the fieldstone, playing to nobody. Prime 1 or Spirit 1 senses why: the cellar wall is as close as the house comes to the Node, and the Node is leaking uphill.</p>\n<h3>The Light in the Window</h3>\n<p>Once during the night, at a moment you choose (11:58 is traditional, or the first time the Register reaches 3), the lamp in Ida Teague's window comes on. Everyone at the motel who looks up sees it: a warm yellow square on the dark hill, and in it the outline of someone sitting very still in a rocking chair, facing down toward the court. A minute later it goes out. The agents see it too, if they are there. Hale radios it in, and for the rest of the night he keeps glancing up the hill.</p>\n<p><strong>If the characters go straight up,</strong> they find the room • as described, the lamp cold and the chair rocking very slightly.</p>\n<ul>\n<li><strong>If they ask the Clerk,</strong> see The Clerk's Answers (“Who lives up the hill?”).</li>\n<li><strong>Nothing attacks and nothing follows.</strong> Tonight the light is a promise, not a threat. <strong>Storyteller note.</strong> The house is optional. It solves nothing in the main plot and holds nothing the Mending needs. It rewards curiosity with backstory, gives the Bates-house dread a real address, and seeds later stories (Appendix Two, Hooks 8 and 13). If a player wants to use the house in a plan, for instance to watch the agents from Ida's window, let them: the view covers the whole lot. If the Node is secured, Della's waiting book and Ida's deck can join the motel's Library as flavor; they add no dots.</li>\n</ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!dc2wTiCrWLPx0esN.gzTbSldO4SbnztfC"
+    }
+  ],
+  "folder": "HZtRCY6N6GFar5MW",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!dc2wTiCrWLPx0esN"
+}

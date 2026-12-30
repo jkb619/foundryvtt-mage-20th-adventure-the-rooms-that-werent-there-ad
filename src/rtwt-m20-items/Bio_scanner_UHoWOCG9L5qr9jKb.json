@@ -1,0 +1,51 @@
+{
+  "_id": "UHoWOCG9L5qr9jKb",
+  "folder": "yNThrPp8cwXAbTl3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Bio-scanner",
+  "type": "wonder",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "description": "<p>Elena Ruiz's handheld focus for <em>Bio-Scan</em> (Life 1).</p>",
+    "source": "",
+    "kind": "device",
+    "rating": 1,
+    "arete": 0,
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 0,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "quintessence": {
+      "value": 0,
+      "max": 0
+    },
+    "backgroundCost": 0,
+    "technocratic": true,
+    "convention": "Progenitors",
+    "vulgar": false,
+    "counters": false
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UHoWOCG9L5qr9jKb"
+}

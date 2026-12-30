@@ -2,7 +2,7 @@
   "id": "rooms-that-werent-there",
   "title": "The Rooms That Weren't There (Mage: The Ascension)",
   "description": "<p>An introductory adventure for Mage: The Ascension 20th Anniversary Edition for the World of Darkness 20th edition system or the Mage: The Ascension (M20) system. Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mile 31 of old State Route 9, where nine doors open onto rooms that shouldn't exist and a Technocratic amalgam arrives disguised as a county condemnation crew.</p><p>Includes the full adventure as journals, player handouts, NPCs and pregenerated mages, items, battle maps with walls and lighting, pocket-world scenes, roll tables and tracker macros, plus a one-click Adventure import.</p><p>A fan-made adventure for personal home play. Not for sale or distribution.</p>",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "authors": [
     {
       "name": "John",
@@ -15,7 +15,7 @@
   },
   "url": "https://github.com/jkb619/foundryvtt-mage-20th-adventure-the-rooms-that-werent-there-ad",
   "manifest": "https://raw.githubusercontent.com/jkb619/foundryvtt-mage-20th-adventure-the-rooms-that-werent-there-ad/main/module.json",
-  "download": "https://github.com/jkb619/foundryvtt-mage-20th-adventure-the-rooms-that-werent-there-ad/archive/refs/tags/v1.1.1.zip",
+  "download": "https://github.com/jkb619/foundryvtt-mage-20th-adventure-the-rooms-that-werent-there-ad/archive/refs/tags/v1.2.0.zip",
   "bugs": "https://github.com/jkb619/foundryvtt-mage-20th-adventure-the-rooms-that-werent-there-ad/issues",
   "readme": "README.md",
   "relationships": {
@@ -31,7 +31,7 @@
         "id": "mta20",
         "type": "system",
         "compatibility": {
-          "minimum": "1.0.0"
+          "minimum": "1.8.142"
         }
       }
     ]

@@ -1,0 +1,30 @@
+{
+  "_id": "U7TXAJPpbGnuyPo4",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Mentor (shared): the Night Clerk",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>The Night Clerk if he chose to stay; otherwise the register itself, which answers questions in a stranger's handwriting. \"An unreliable or inexperienced mentor\" while the Node is weak. Rises to ●● at Node 3.</p>",
+    "source": "",
+    "value": 1,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!U7TXAJPpbGnuyPo4"
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "g1EEQhNBgkd4MdAH",
+  "name": "Mending: Shifted success (random Need)",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Register 5–6 during the Mending: the switchboard's labels swap; the offender's next success lands on a random Need.</p>",
+  "results": [
+    {
+      "_id": "mTUpqzk2ffSKcZu2",
+      "type": "text",
+      "name": "The Light",
+      "description": "The Light",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!g1EEQhNBgkd4MdAH.mTUpqzk2ffSKcZu2"
+    },
+    {
+      "_id": "SDQLpjg1Ih31Scnh",
+      "type": "text",
+      "name": "The Curtain",
+      "description": "The Curtain",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!g1EEQhNBgkd4MdAH.SDQLpjg1Ih31Scnh"
+    },
+    {
+      "_id": "tsZAwdpwvYAwkgXS",
+      "type": "text",
+      "name": "The Door",
+      "description": "The Door",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!g1EEQhNBgkd4MdAH.tsZAwdpwvYAwkgXS"
+    },
+    {
+      "_id": "j03bQmt1Sw4H5aC2",
+      "type": "text",
+      "name": "The Slab",
+      "description": "The Slab",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!g1EEQhNBgkd4MdAH.j03bQmt1Sw4H5aC2"
+    }
+  ],
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "jIUu9ptHCOKDwwwV",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!g1EEQhNBgkd4MdAH"
+}

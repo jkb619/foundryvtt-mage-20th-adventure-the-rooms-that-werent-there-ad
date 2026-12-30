@@ -1,0 +1,22 @@
+{
+  "_id": "mZl9iO8yNIA6eD9O",
+  "name": "The Twelve Guests",
+  "type": "Actor",
+  "folder": "SrRNBSXyVjg6l1OU",
+  "sorting": "m",
+  "sort": 310,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!mZl9iO8yNIA6eD9O"
+}

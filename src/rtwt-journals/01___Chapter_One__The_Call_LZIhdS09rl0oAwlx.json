@@ -1,0 +1,168 @@
+{
+  "_id": "LZIhdS09rl0oAwlx",
+  "name": "01 · Chapter One: The Call",
+  "pages": [
+    {
+      "_id": "rwgPGjXGDw0RpcsW",
+      "name": "The Hermit",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>The characters.</strong> The plot needs four characters, but not four specific Sphere sets. Every room can be solved with any Sphere, and Chapter Four's Mending lets any Sphere help. It works with one player or six. If you want pregenerated characters, the Quick-Start Concepts in Appendix Three suggest four that each fit one card.</p>\n<blockquote class=\"rtwt-readaloud\"><p><em>“A light at the side of the road. Someone left it on for you.”</em></p></blockquote>\n<p class=\"rtwt-epigraph\">— The Hermit's dream</p>\n<h3>The Hermit</h3>\n<figure class=\"rtwt-figure rtwt-card\"><img src=\"modules/rooms-that-werent-there/assets/art/tarot-ix-hermit.webp\"><figcaption>The Hermit</figcaption></figure>\n<p><strong>Associations for the tarot card: guidance; introspection; the lantern held up for someone still on the road.</strong> <em>Four dreams, one card each, and an envelope that was not there last night. Chapter One delivers the call and lets each player decide how to answer it.</em></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!LZIhdS09rl0oAwlx.rwgPGjXGDw0RpcsW"
+    },
+    {
+      "_id": "Yk9YPHppELQijF7q",
+      "name": "The Night Before: Personalized Dreams",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>Each character has a resonant dream tied to the tarot card they find on waking. Assign the dreams by character, not by seat: give each card to the character whose concept fits it best, or let the players choose. Each card also points toward one of the four Needs in Chapter Four's Mending. A dreamer who works “their” Need gains − 1 difficulty for <strong>Appropriate Resonance</strong>, M20's bonus for magick that suits the place and the mage (M20 p. 503), but nothing forces the assignment.</p>\n<h3>IX The Hermit</h3>\n<p><strong>Associations:</strong> guidance, a lone light, the mentor's lantern. The dream gives the mile marker. <em>Points to:</em> the Light (Prime, Time).</p>\n<blockquote class=\"rtwt-readaloud\"><p><em>You dream you are walking a two-lane highway at night with no cars on it. Far ahead a single light burns at the side of the road, steady as a lantern. You walk toward it for hours and it never gets closer, until you notice the reflectors on the shoulder are counting down, white numbers on green: 34, 33, 32. At 31 the light is suddenly beside you: a neon star over a keyhole, buzzing, half its tubes dark. Someone has left the office lamp on. You wake with the hum of neon in your teeth and the feeling that someone was waiting up for you.</em></p></blockquote>\n<h3>XVIII Luna</h3>\n<figure class=\"rtwt-figure rtwt-card\"><img src=\"modules/rooms-that-werent-there/assets/art/tarot-xviii-luna.webp\"><figcaption>XVIII Luna</figcaption></figure>\n<p><strong>Associations:</strong> intuition, illusion, the thing seen only by moonlight. The dream shows a place that hides from the eye. <em>Points to:</em> the Curtain (Mind, Forces).</p>\n<blockquote class=\"rtwt-readaloud\"><p><em>You dream of a moonlit parking lot. Every time you look straight at the building beyond it, there is nothing there but weeds and a fallen sign. Every time you look away, a row of lit windows hangs at the edge of your vision, curtains half drawn, someone moving behind them. A dog howls on one side of a dry swimming pool and a wolf answers from the other. Something crawls out of the drain. You wake certain that the place was there all along and that you were simply not allowed to see it yet.</em></p></blockquote>\n<h3>VII The Chariot</h3>\n<p><strong>Associations:</strong> travel, triumph, the will driving forward. The dream is all road and doors. <em>Points to:</em> the Door (Correspondence, Spirit).</p>\n<blockquote class=\"rtwt-readaloud\"><p><em>You dream you are driving a convertible older than you are, down a road that runs straight through a field of doors. They stand alone in the wheat, frames with no walls, each one open on a different place: a beach at noon, a city under snow, a room full of green light. You know you are supposed to choose one, and you know the right one is numbered zero. The radio plays a song you have never heard but somehow know the words to. You wake with the steering wheel still in your hands and a motel key-fob's diamond shape pressed into your palm.</em></p></blockquote>\n<h3>XVI The Tower</h3>\n<figure class=\"rtwt-figure rtwt-card\"><img src=\"modules/rooms-that-werent-there/assets/art/tarot-xvi-tower.webp\"><figcaption>XVI The Tower</figcaption></figure>\n<p><strong>Associations:</strong> sudden upheaval, a structure broken so it can be rebuilt. In the Mage Tarot this trump is associated with the Chantry. <em>Points to:</em> the Slab (Matter, Entropy, Life).</p>\n<blockquote class=\"rtwt-readaloud\"><p><em>You dream of a building settling. Concrete groans, cinderblock cracks, a long fissure runs across a parking lot and opens under a swimming pool. You are inside the walls somehow, part of the mortar, and you feel the whole place sliding off the crossroads it was built on like a tablecloth pulled from a table. A voice from a front desk says, very politely, “Hold it, would you? Just for a minute.” You hold it. You wake with your arms aching as if you had been carrying something heavy all night.</em></p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!LZIhdS09rl0oAwlx.Yk9YPHppELQijF7q"
+    },
+    {
+      "_id": "huB8rf4hvyPSsfYy",
+      "name": "The Envelope and the Card",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>Read the common box to everyone. Then give each player their own one-sentence card description, privately or by handing out the card art from Appendix Three.</p>\n<table class=\"rtwt-table\"><thead><tr><th><em>You wake with the last of the dream still on you. On the floor just inside your door lies a small manila envelope of the kind motels used to give guests their keys. It has no name and no stamp, and it was not there when you went to sleep.</em></th></tr></thead><tbody><tr><td><em>Inside is a single tarot card, old and soft at the corners and smelling faintly of cigarette smoke and pine cleaner. The face is painted in rich, slightly shifting colors, and the picture continues your dream. When you look away and look back, a small detail has shifted. On the back there is no number, only a printed logo in faded teal and red: a four-pointed star over a keyhole, and the words STARLITE MOTOR COURT.</em></td></tr></tbody></table>\n<p><strong>IX The Hermit:</strong> a figure resonant with you walks a night highway holding up a lantern. Far down the road, a small sign glows. <strong>XVIII Luna:</strong> a full moon over a motel court, a curtain half drawn across a lit window, and two beasts howling at either side of a dry pool.</p>\n<p><strong>VII The Chariot:</strong> a figure resonant with you drives a convertible drawn by two sphinxes toward a row of doors standing open in an empty field.</p>\n<p><strong>XVI The Tower:</strong> a tall structure split by light, figures falling from it, and a hairline crack running out of the picture and across the border.</p>\n<table class=\"rtwt-table\"><thead><tr><th><em>Across the logo, in blue ballpoint and a neat, old-fashioned hand, someone has written three lines:</em></th></tr></thead><tbody><tr><td><em>Mile 31 Tonight Check-in 11:00 · ·</em></td></tr><tr><td><em>The card feels faintly warm.</em></td></tr></tbody></table>\n<figure class=\"rtwt-figure\"><img src=\"modules/rooms-that-werent-there/assets/art/card-back.webp\"><figcaption>The back of every Starlite card.</figcaption></figure>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!LZIhdS09rl0oAwlx.huB8rf4hvyPSsfYy"
+    },
+    {
+      "_id": "owrtIfmc5OGBMFUt",
+      "name": "Investigating the Card",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "\n<p>Give the players time to poke at the mystery before they go. Useful results:</p>\n<ul>\n<li><strong>Look up the Starlite Motor Court:</strong> Intelligence + Computer or Investigation (difficulty 6). One success turns up a single blurry photo on an abandoned-places forum: a collapsed motel on old Route 9, “demolished? or just overgrown?” Three successes find the 1969 newspaper archive story (the clipping in Chapter Two).</li>\n<li><strong>Look up old Route 9 or Vesper:</strong> Intelligence + Investigation, or an afternoon at a library (difficulty 6). One success: the interstate bypassed Route 9 in 1971, and Vesper, the nearest town, has been shrinking ever since. Two successes: the abandoned-places forum thread about the motel has a dozen local replies (“don't go up to the house,” “read the missing board,” “my uncle says the cars sat there till spring of '69”). Three successes: the user who posted the blurry photo, <em>urbex_marisol</em>, never posted again after October 2004.</li>\n<li><strong>Find Mile 31:</strong> Intelligence + Streetwise or Survival (difficulty 6), or just a map. Old State Route 9 still exists as a county road. Mile 31 is a crossroads with a farm road, forty minutes out of town, where nothing seems to be.</li>\n<li><strong>Occult lore:</strong> Intelligence + Occult (difficulty 6). The face is a variant of the <em>Mage Tarot</em>. Three successes: a deck with advertising on the backs was a common 1950s and '60s promotional item, and someone has had this one <em>read</em> for decades. The card has been handled by many hands.</li>\n<li><strong>Awareness:</strong> Perception + Awareness (difficulty 6). The card hums faintly, like a neon tube about to come on.</li>\n<li><strong><span class=\"rtwt-errata\" title=\"Rules-review correction\">Prime 1 (or Spirit 1)</span>:</strong> the card holds a trace of Quintessence and pulls faintly toward the countryside. It is <strong>Tass</strong>, Quintessence that has taken physical form (M20 p. 319), about one point. A character may spend it once, but a spent card no longer opens doors (Chapter Two).</li>\n</ul>\n<aside class=\"rtwt-sidebar\"><h3>If the Characters …</h3>\n<ul>\n<li>…don't go. The card warms through the evening and the dream returns when they doze. Let one character arrive at 11:30 to find the others already inside. The office door opens for any card-bearer.</li>\n<li>…arrive early (say, 10:15). Mile 31 is a crossroads, a sagging sign and a lot full of weeds. Let them meet each other in the dark and compare cards. Nothing opens until 11:00, or until someone holding a card is actively looking for the motel (see Finding the Starlite).</li>\n<li>…arrive late. The others have already gone in. The neon is on for them alone.</li>\n<li>…bring a friend. The friend sees a ruin and a group of people standing in front of it. A Sleeper never sees the motel, and the motel does not count them as a witness, but they will want to know why everyone is talking to an empty doorframe.</li>\n<li>…call the police. No crime has been committed. If they push, their name lands in a Watchers report, and Hale knows it on arrival.</li>\n</ul>\n</aside>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "_key": "!journal.pages!LZIhdS09rl0oAwlx.owrtIfmc5OGBMFUt"
+    }
+  ],
+  "folder": "HZtRCY6N6GFar5MW",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!LZIhdS09rl0oAwlx"
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "W1XED5hXeeolGrli",
+  "name": "The Starlite Keys",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100,
+  "color": "#c4302c",
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!folders!W1XED5hXeeolGrli"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "NGEiVJCWhBhDfy20",
+  "name": "Card: Card Back (all players)",
+  "pages": [
+    {
+      "_id": "1YMSiQHc2YGaw2h4",
+      "name": "Card Back (all players)",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {
+        "caption": "A four-pointed star over a keyhole, and the words STARLITE MOTOR COURT. Across the logo, in blue ballpoint: Mile 31 · Tonight · Check-in 11:00"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/rooms-that-werent-there/assets/art/card-back.webp",
+      "_key": "!journal.pages!NGEiVJCWhBhDfy20.1YMSiQHc2YGaw2h4"
+    }
+  ],
+  "folder": "VUAS0eriMx1QMjx2",
+  "sort": 600,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mta20": {
+      "handout": {
+        "source": "adventure",
+        "prompt": "",
+        "sceneId": null,
+        "adventure": "HZtRCY6N6GFar5MW",
+        "journal": "JournalEntry.LZIhdS09rl0oAwlx",
+        "createdAt": 1797379200000
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "_key": "!journal!NGEiVJCWhBhDfy20"
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "xNhTLKkhbothPvCE",
+  "folder": "sUheLVebtHZR1GY2",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Condemned (Procedure)",
+  "type": "rote",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p><strong>Mind 2, Create Impressions.</strong> He keeps narrating the motel as a ruin: \"structure unsafe, roof compromised, no occupancy since 1971.\" If he aims it at one mage, the difficulty is their Willpower + 3, so it is mostly a story told to the world, not a weapon.</p><p><strong>Against the Mending:</strong> no roll; the Weaver's difficulty rises by +1 every turn he is active.</p>",
+    "source": "",
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 2,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "style": "coincidental",
+    "faction": "",
+    "practice": "",
+    "instruments": "",
+    "successes": "",
+    "roll": {
+      "attribute": "",
+      "ability": ""
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xNhTLKkhbothPvCE"
+}

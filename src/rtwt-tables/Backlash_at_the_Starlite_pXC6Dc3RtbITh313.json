@@ -1,0 +1,103 @@
+{
+  "_id": "pXC6Dc3RtbITh313",
+  "name": "Backlash at the Starlite",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Choose by the size of the backlash (ruling).</p>",
+  "results": [
+    {
+      "_id": "oMzTNImw2a498g6d",
+      "type": "text",
+      "name": "1–5 points: bashing damage as the switchboard shocks the …",
+      "description": "1–5 points: bashing damage as the switchboard shocks the caster, or a Paradox Flaw such as every radio near them playing 1968 for a day.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!pXC6Dc3RtbITh313.oMzTNImw2a498g6d"
+    },
+    {
+      "_id": "SbW1z5vVTlvZk99L",
+      "type": "text",
+      "name": "6–10 points: the Need they were mending loses 2 successes…",
+      "description": "6–10 points: the Need they were mending loses 2 successes, and the motel adds a Register mark.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!pXC6Dc3RtbITh313.SbW1z5vVTlvZk99L"
+    },
+    {
+      "_id": "lzJ6ZrwM0IlpBHyC",
+      "type": "text",
+      "name": "11+ points: the motel evicts the caster. The nearest door…",
+      "description": "11+ points: the motel evicts the caster. The nearest door opens onto their own Paradox Realm; they're out of the Mending until they find its non-magickal exit.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "worldofdarkness",
+        "systemVersion": "7.6.0",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!pXC6Dc3RtbITh313.lzJ6ZrwM0IlpBHyC"
+    }
+  ],
+  "formula": "1d3",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "jIUu9ptHCOKDwwwV",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!pXC6Dc3RtbITh313"
+}

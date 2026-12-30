@@ -1,0 +1,141 @@
+{
+  "_id": "7lwqqcgrHc1gqGrA",
+  "name": "Room 10: Lucky Jack's (Entropy)",
+  "active": false,
+  "navigation": false,
+  "navOrder": 1008,
+  "navName": "",
+  "background": {
+    "src": "modules/rooms-that-werent-there/assets/postcards/room-10-lucky-jacks.webp"
+  },
+  "foreground": null,
+  "thumb": null,
+  "width": 1500,
+  "height": 1000,
+  "padding": 0,
+  "initial": null,
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/rooms-that-werent-there/assets/postcards/room-10-lucky-jacks.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!7lwqqcgrHc1gqGrA.defaultLevel0000"
+    }
+  ],
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [
+    {
+      "_id": "mrKcc5GgBEL0tuXd",
+      "entryId": "dc2wTiCrWLPx0esN",
+      "pageId": "8bkTNsLtVcRrX1oS",
+      "x": 750,
+      "y": 900,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#ffd27a"
+      },
+      "iconSize": 48,
+      "text": "Room 10: the Hand",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!7lwqqcgrHc1gqGrA.mrKcc5GgBEL0tuXd"
+    }
+  ],
+  "sounds": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "regions": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": "dc2wTiCrWLPx0esN",
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ftGkV7IuUjnxfr8m",
+  "sort": 1008,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "era": "modern",
+      "setIn": "1968-12-24T23:58",
+      "ambience": {
+        "on": true,
+        "space": "room",
+        "layers": {
+          "room": 0.4,
+          "crowd": 0.15
+        },
+        "note": "Cards shuffled, chips in a big pot, three tired voices."
+      },
+      "description": "Room 10: Brandt, Moretti and Fenner in a poker hand that began at 11:58 in 1968 and never ends (Entropy; Need: Slab). Mundane: Wits + Gambling or Subterfuge. Pocket world (Ch. 2, How a Room Works): 3 successes free it; everyone rolls; +1 per extra distinct Sphere that turn; the room's own Sphere -1; a mundane route needs 5 successes at difficulty 7. A botch adds a Register mark and one die of bashing damage as the room shoves back (plain damage, not a Hazard). Agents in here suffer +1 difficulty (Opposed Resonance). On the motel's grounds (the asphalt) the Starlite is a reality zone and is itself the witness (ruling, Ch. 2): treat every vulgar Effect as vulgar with witnesses (choose Vulgar, witnessed in the Cast window) and add a Register mark; overt post-1968 gear (laser sights, weapon lights, the taser, Ruiz's sampler at full draw) also adds a mark. Fitting 1968-motel coincidences are -1 difficulty, vulgar +1 (Acceptance/Rejection)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "worldofdarkness",
+    "systemVersion": "7.6.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!scenes!7lwqqcgrHc1gqGrA"
+}

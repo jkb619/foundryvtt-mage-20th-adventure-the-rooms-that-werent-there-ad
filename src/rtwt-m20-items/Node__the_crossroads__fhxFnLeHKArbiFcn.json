@@ -1,0 +1,30 @@
+{
+  "_id": "fhxFnLeHKArbiFcn",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Node (the crossroads)",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>\"A small trickle of metaphysical energy.\" In this fading-magick chronicle it produces 1 Quintessence per dot per week: 1 point the characters can absorb by sitting at the switchboard, and 1 point of Tass as a 1968 quarter in the jukebox coin return. Resonance: <strong>Welcoming ●● (Odd)</strong>.</p>",
+    "source": "",
+    "value": 2,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fhxFnLeHKArbiFcn"
+}

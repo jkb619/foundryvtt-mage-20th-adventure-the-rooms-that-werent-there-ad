@@ -1,0 +1,30 @@
+{
+  "_id": "7Zyb5RT1JPnubXH7",
+  "folder": "ZZCr39JHVTrUDvuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Arcane (granted by the Sanctum)",
+  "type": "background",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": "<p>Hides the office and anyone inside it, on top of the motel's own invisibility.</p>",
+    "source": "",
+    "value": 2,
+    "max": 5
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7Zyb5RT1JPnubXH7"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "169RmyC0gAm9whWY",
+  "name": "Room 3: Glory Falls (ambience)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>Room 3: Glory Falls (Prime)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "A gentle, endless flow like warm water pouring over the edge of a bathtub and across carpet, bright and shimmering, with a soft bell-like resonance; now and then a lone voice hums three rising notes of a hymn-like tune and stops before the fourth. Seamless loop.",
+    "text": "",
+    "speaker": "",
+    "seconds": 30,
+    "loop": true,
+    "volume": 0.5,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "eDNrPZLvVsTB1O5U"
+  },
+  "_key": "!items!169RmyC0gAm9whWY"
+}

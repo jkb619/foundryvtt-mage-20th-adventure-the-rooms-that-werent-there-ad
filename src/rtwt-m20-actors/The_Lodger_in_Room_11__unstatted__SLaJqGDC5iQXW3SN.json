@@ -1,0 +1,77 @@
+{
+  "_id": "SLaJqGDC5iQXW3SN",
+  "name": "The Lodger in Room 11 (unstatted)",
+  "img": "modules/rooms-that-werent-there/assets/tokens/the-lodger.webp",
+  "folder": "SrRNBSXyVjg6l1OU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "type": "spirit",
+  "system": {
+    "identity": {
+      "concept": "",
+      "affiliation": "",
+      "sect": ""
+    },
+    "willpower": {
+      "value": 0,
+      "max": 0
+    },
+    "rage": {
+      "value": 0,
+      "max": 0
+    },
+    "gnosis": {
+      "value": 0,
+      "max": 0
+    },
+    "essence": {
+      "value": 0,
+      "max": 0
+    },
+    "soak": {
+      "bonus": 0
+    },
+    "initiativeBonus": 0,
+    "biography": "",
+    "notes": "<p><strong>Storyteller only.</strong> Something besides the twelve guests lives in the Starlite's folds, and it takes in people who need a room. The book deliberately leaves open what it is: a refuge with Della keeping the light on, a lodger from deeper in the Horizon or the Umbra wearing Della's shape at the window, or both. <strong>Tonight, nothing from Room 11 acts.</strong> It watches. See What Lingers, Hooks 8 and 13.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Lodger in Room 11 (unstatted)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/rooms-that-werent-there/assets/tokens/the-lodger.webp"
+    },
+    "disposition": 0,
+    "displayBars": 20,
+    "sight": {
+      "enabled": true,
+      "range": 0
+    },
+    "lockRotation": true,
+    "bar1": {
+      "attribute": "essence"
+    },
+    "bar2": {
+      "attribute": "willpower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!SLaJqGDC5iQXW3SN"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "le1LOFsvJCu7c85R",
+  "name": "Room 9: Hitchhiker's Rest (ambience)",
+  "type": "cue",
+  "img": "systems/mta20/assets/icons/cue.svg",
+  "folder": "N5MRQkollI6vbLW1",
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "system": {
+    "description": "<p>Sound for the scene <strong>Room 9: Hitchhiker's Rest (Spirit)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "source": "",
+    "detail": "",
+    "sound": "",
+    "syrinscape": "",
+    "syrinscapeName": "",
+    "kind": "sound",
+    "origin": "ai",
+    "src": "",
+    "prompt": "An empty road shoulder under a sky full of stars at the edge of a deep blue void: gravel shifting, a deep airy wind rising from below, the swell and fade of headlights passing with no engine, and a 1960s jukebox song playing loud from somewhere behind. Seamless loop, no voices.",
+    "text": "",
+    "speaker": "",
+    "seconds": 30,
+    "loop": true,
+    "volume": 0.5,
+    "audience": "all",
+    "madeFrom": "",
+    "scene": "B5xBPL9vImxysoNa"
+  },
+  "_key": "!items!le1LOFsvJCu7c85R"
+}

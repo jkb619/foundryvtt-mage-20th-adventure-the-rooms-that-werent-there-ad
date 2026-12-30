@@ -1,0 +1,29 @@
+{
+  "_id": "hJpSZkAYlchoTycq",
+  "folder": "W1XED5hXeeolGrli",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "VII The Chariot (Starlite card)",
+  "type": "gear",
+  "img": "modules/rooms-that-werent-there/assets/art/tarot-vii-chariot.webp",
+  "system": {
+    "description": "<p><em>A figure resonant with you drives a convertible drawn by two sphinxes toward a row of doors standing open in an empty field.</em></p><p><strong>Points to:</strong> the Door (Correspondence, Spirit).</p><p>On the back: the Starlite logo and <em>Mile 31 · Tonight · Check-in 11:00</em>. About 1 point of Tass.</p>",
+    "source": "",
+    "quantity": 1
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hJpSZkAYlchoTycq"
+}

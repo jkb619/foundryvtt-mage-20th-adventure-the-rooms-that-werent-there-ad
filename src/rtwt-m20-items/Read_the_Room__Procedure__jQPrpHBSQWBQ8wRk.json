@@ -1,0 +1,48 @@
+{
+  "_id": "jQPrpHBSQWBQ8wRk",
+  "folder": "sUheLVebtHZR1GY2",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "name": "Read the Room (Procedure)",
+  "type": "rote",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p><strong>Mind 1, difficulty 4.</strong> Hale senses emotions and surface intentions.</p>",
+    "source": "",
+    "spheres": {
+      "correspondence": 0,
+      "entropy": 0,
+      "forces": 0,
+      "life": 0,
+      "matter": 0,
+      "mind": 1,
+      "prime": 0,
+      "spirit": 0,
+      "time": 0
+    },
+    "style": "coincidental",
+    "faction": "",
+    "practice": "",
+    "instruments": "",
+    "successes": "",
+    "roll": {
+      "attribute": "",
+      "ability": ""
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.0.0",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jQPrpHBSQWBQ8wRk"
+}

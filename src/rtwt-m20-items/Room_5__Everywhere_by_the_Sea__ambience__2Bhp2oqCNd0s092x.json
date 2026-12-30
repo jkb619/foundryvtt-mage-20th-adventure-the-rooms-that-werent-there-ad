@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 5: Everywhere-by-the-Sea (Correspondence)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 5: Everywhere-by-the-Sea (Correspondence)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-5-everywhere-by-the-sea-ambience.mp3",
     "prompt": "A motel room with too many windows, each open on a different place: surf on a beach at noon, the hush of a snowy city street, wind in a canyon, a distant busy street, all faintly mixed and drifting, with postcards rustling. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A motel room with too many windows, each open on a different place: surf on a beach at noon, the hush of a snowy city street, wind in a canyon, a distant busy street, all faintly mixed and drifting, with postcards rustling. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "DzLSRjYQ9hkKNwwV"
   },
   "_key": "!items!2Bhp2oqCNd0s092x"

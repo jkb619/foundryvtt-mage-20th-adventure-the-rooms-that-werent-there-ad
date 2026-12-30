@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 8: Iron Mountain (Matter)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 8: Iron Mountain (Matter)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-8-iron-mountain-ambience.mp3",
     "prompt": "A room where everything is made of the wrong material: footsteps crunching on a gravel carpet, brass chain curtains chiming, a low hum from a glowing salt lamp, a cigarette lighter clicking again and again without catching. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A room where everything is made of the wrong material: footsteps crunching on a gravel carpet, brass chain curtains chiming, a low hum from a glowing salt lamp, a cigarette lighter clicking again and again without catching. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "7BL5BAzSII6H0dfZ"
   },
   "_key": "!items!9VkUu3VKUmb8c22x"

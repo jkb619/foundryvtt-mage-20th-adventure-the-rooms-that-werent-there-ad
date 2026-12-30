@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 2: Thunder Flats (Forces)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 2: Thunder Flats (Forces)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-2-thunder-flats-ambience.mp3",
     "prompt": "A small motel room full of static electricity: crackling sparks jumping on metal, a hot dry wind billowing curtains, a 1960s console television hissing with a grainy broadcast signal, distant thunder over a desert. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A small motel room full of static electricity: crackling sparks jumping on metal, a hot dry wind billowing curtains, a 1960s console television hissing with a grainy broadcast signal, distant thunder over a desert. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "6jdZ0jubOsARLu3r"
   },
   "_key": "!items!SPCq5oZYvCpBGu41"

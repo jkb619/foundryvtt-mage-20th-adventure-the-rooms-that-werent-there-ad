@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 10: Lucky Jack's (Entropy)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 10: Lucky Jack's (Entropy)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-10-lucky-jack-s-ambience.mp3",
     "prompt": "A smoky card room: cards shuffled and dealt, poker chips clicking into a big pot, three men muttering and sighing without words, a hanging lamp creaking on its chain. Seamless loop, no clear speech.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A smoky card room: cards shuffled and dealt, poker chips clicking into a big pot, three men muttering and sighing without words, a hanging lamp creaking on its chain. Seamless loop, no clear speech.\",30]",
     "scene": "7lwqqcgrHc1gqGrA"
   },
   "_key": "!items!SbmAzsKWh1tDn4ID"

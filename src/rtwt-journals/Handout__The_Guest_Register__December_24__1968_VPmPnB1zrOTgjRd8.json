@@ -17,8 +17,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -29,7 +29,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Register, December 24, 1968</h3>\n<p>STARLITE MOTOR COURT · Mile 31, St. Rt. 9 · GUEST REGISTER</p>\n<ul>\n<li>Dec 24 '68 · Walter Pruitt, Dayton O. · TV Repair · Room 2 · Out: —</li>\n<li>Dec 24 '68 · Agnes Lyle, Terre Haute · Choir Dir. · Room 3 · Out: —</li>\n<li>Dec 24 '68 · Lorraine Bell, Chicago · Rand Postcard Co. · Room 5 · Out: —</li>\n<li>Dec 24 '68 · Ruth Calloway, R.N., Gary Ind. · Room 6 · Out: —</li>\n<li>Dec 24 '68 · Mr. &amp; Mrs. Gene Doyle (Just Married!) · Room 7 · Out: —</li>\n<li>Dec 24 '68 · Hollis Webb, Paducah · Welding · Room 8 · Out: —</li>\n<li>Dec 24 '68 · Danny Rourke · no car · Room 9 · Out: —</li>\n<li>Dec 24 '68 · L. Brandt / S. Moretti / I. Fenner · Midwest Notions &amp; Sundries · Room 10 · Out: —</li>\n<li>Dec 24 '68, 11:58 pm · E. Marsh · Room 4 · Out: —</li>\n<li>Paid in full. Late arrival. Mgr. — H.T.</li>\n</ul>\n</aside>"
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Register, December 24, 1968</h3>\n<p><strong>STARLITE MOTOR COURT · Mile 31, St. Rt. 9 · GUEST REGISTER</strong></p>\n<ul>\n<li>Dec 24 '68 · Walter Pruitt, Dayton O. · TV Repair · Room 2 · Out: —</li>\n<li>Dec 24 '68 · Agnes Lyle, Terre Haute · Choir Dir. · Room 3 · Out: —</li>\n<li>Dec 24 '68 · Lorraine Bell, Chicago · Rand Postcard Co. · Room 5 · Out: —</li>\n<li>Dec 24 '68 · Ruth Calloway, R.N., Gary Ind. · Room 6 · Out: —</li>\n<li>Dec 24 '68 · Mr. &amp; Mrs. Gene Doyle (Just Married!) · Room 7 · Out: —</li>\n<li>Dec 24 '68 · Hollis Webb, Paducah · Welding · Room 8 · Out: —</li>\n<li>Dec 24 '68 · Danny Rourke · no car · Room 9 · Out: —</li>\n<li>Dec 24 '68 · L. Brandt / S. Moretti / I. Fenner · Midwest Notions &amp; Sundries · Room 10 · Out: —</li>\n<li>Dec 24 '68, 11:58 pm · E. Marsh · Room 4 · Out: —</li>\n<li>Paid in full. Late arrival. Mgr. — H.T.</li>\n</ul>\n</aside>"
       },
       "video": {
         "controls": true,
@@ -58,8 +58,8 @@
   },
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

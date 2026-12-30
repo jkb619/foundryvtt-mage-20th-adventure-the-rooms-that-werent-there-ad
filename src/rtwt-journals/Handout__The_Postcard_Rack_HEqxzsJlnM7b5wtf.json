@@ -17,8 +17,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -29,7 +29,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Postcard Rack</h3>\n<ul>\n<li>Greetings from Thunder Flats · a sky full of standing lightning over a desert · (2)</li>\n<li>Sunrise at Glory Falls · a waterfall made of light · (3)</li>\n<li>Old Christmas, U.S.A. · a small-town street in snow, every clock at 11:58 · (4)</li>\n<li>Everywhere-by-the-Sea · a beach seen through a dozen windows at once · (5)</li>\n<li>The Green Country · a valley entirely overgrown, a house under the vines · (6)</li>\n<li>Lover's Lookout · a bridal suite of mirrors facing mirrors · (7)</li>\n<li>Iron Mountain Resort · a lodge made of brass, salt and glass · (8)</li>\n<li>Hitchhiker's Rest · a road shoulder under stars, no ground beneath it · (9)</li>\n<li>Lucky Jack's · a card table, three men, a hand that never ends · (10)</li>\n<li>On the bottom of every card: “Somebody's always on the road.” · Starlite Motor Court, Mile 31</li>\n</ul>\n</aside>"
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Postcard Rack</h3>\n<ul>\n<li><strong>Greetings from Thunder Flats</strong> · a sky full of standing lightning over a desert · (2)</li>\n<li><strong>Sunrise at Glory Falls</strong> · a waterfall made of light · (3)</li>\n<li><strong>Old Christmas, U.S.A.</strong> · a small-town street in snow, every clock at 11:58 · (4)</li>\n<li><strong>Everywhere-by-the-Sea</strong> · a beach seen through a dozen windows at once · (5)</li>\n<li><strong>The Green Country</strong> · a valley entirely overgrown, a house under the vines · (6)</li>\n<li><strong>Lover's Lookout</strong> · a bridal suite of mirrors facing mirrors · (7)</li>\n<li><strong>Iron Mountain Resort</strong> · a lodge made of brass, salt and glass · (8)</li>\n<li><strong>Hitchhiker's Rest</strong> · a road shoulder under stars, no ground beneath it · (9)</li>\n<li><strong>Lucky Jack's</strong> · a card table, three men, a hand that never ends · (10)</li>\n<li><em>On the bottom of every card:</em> “Somebody's always on the road.” · Starlite Motor Court, Mile 31</li>\n</ul>\n</aside>"
       },
       "video": {
         "controls": true,
@@ -53,8 +53,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -90,8 +90,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -127,8 +127,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -164,8 +164,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -201,8 +201,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -238,8 +238,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -275,8 +275,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -312,8 +312,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -349,8 +349,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -391,8 +391,8 @@
   },
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

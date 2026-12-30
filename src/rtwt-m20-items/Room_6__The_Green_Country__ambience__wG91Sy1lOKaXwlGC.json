@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 6: The Green Country (Life)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 6: The Green Country (Life)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-6-the-green-country-ambience.mp3",
     "prompt": "A room overgrown with vines: thick rustling leaves, creaking stretching growth, the small snip of surgical scissors every few seconds, insects humming, damp and green. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A room overgrown with vines: thick rustling leaves, creaking stretching growth, the small snip of surgical scissors every few seconds, insects humming, damp and green. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "4hP7vXt94oyS2XeH"
   },
   "_key": "!items!wG91Sy1lOKaXwlGC"

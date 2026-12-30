@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>The Teague House</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>The Teague House</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-teague-house-ambience.mp3",
     "prompt": "Inside an abandoned three-story farmhouse at night: old boards creaking as the house settles, wind whistling through broken window panes, a shutter tapping, mice in the walls; very faintly, as if through fieldstone, a 1960s jukebox playing somewhere far below. Seamless loop, no voices.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"Inside an abandoned three-story farmhouse at night: old boards creaking as the house settles, wind whistling through broken window panes, a shutter tapping, mice in the walls; very faintly, as if through fieldstone, a 1960s jukebox playing somewhere far below. Seamless loop, no voices.\",30]",
     "scene": "jN34lK7rG9OBvpFW"
   },
   "_key": "!items!LCxvF17P0Mt6E0cR"

@@ -6,12 +6,20 @@
   "sorting": "m",
   "sort": 100,
   "color": "#c4302c",
-  "flags": {},
+  "flags": {
+    "mta20": {
+      "adventure": {
+        "status": "running",
+        "follows": null,
+        "startedAt": null
+      }
+    }
+  },
   "description": "",
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

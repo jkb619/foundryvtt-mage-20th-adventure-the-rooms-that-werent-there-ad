@@ -1,0 +1,132 @@
+{
+  "_id": "7iQcEL4m0YKJBsPB",
+  "name": "M20 System Notes (Storyteller)",
+  "folder": "5mnxq7T5pdYTJOJ2",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "pages": [
+    {
+      "_id": "GSrII6FZ9ijDglT5",
+      "name": "Using this adventure with mta20",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p>This version is set up for the Mage: The Ascension (mta20) system's tools. None of it is required to play.</p><ul><li><strong>Scenes</strong>: each has its era (Modern), a short Storyteller note the co-GM reads, and a synthesized ambience mix (mood panel, Ambience). The Starlite grounds and Mile 31 are Gauntlet 3 (a Node). Rooms 4 and 10 are set in Christmas Eve 1968, 11:58 pm (Configure Scene, Set in); entering a room is not time travel. Room pocket-world scenes open their own page of Chapter Two.</li><li><strong>Cues</strong>: the Starlite Cues folder holds one ambience per scene plus the jukebox, the fight, the Mending and two sound stings, each linked to its scene. They are descriptions only: open the Cues board (Storyteller tools, or type /cues) and choose Make to create them with AI, or drop in your own files.</li><li><strong>Handouts</strong>: the handout journals are marked as this adventure's handouts. Show them with Show to Players as before.</li><li><strong>The Starlite Cards macro</strong> turns the four dream cards, or the Faerie, over on everyone's screen with the system's tarot reveal. It uses this module's own card art; no compendium is needed.</li><li><strong>AI Storyteller</strong>: the Co-GM Story Bible (Storyteller Reference) is filled in with the premise, the scenes in order, each NPC's agenda and the secrets, and the journal folder is marked as the adventure in progress. If your world already has a story bible, the co-GM reads the first one it finds: delete or rename the extra one first.</li><li><strong>Casting at the Starlite</strong>: on the grounds, cast vulgar Effects as Vulgar, witnessed (the motel is the witness). In Room 0 or at the pool drain add -1 difficulty for the Node. The Teague house uses the ordinary rules.</li><li><strong>Range bands</strong>: the battle maps use a grid. If you prefer zone play, the system can build zones from the walls (Regions); nothing in the adventure depends on it.</li></ul>"
+      },
+      "_key": "!journal.pages!7iQcEL4m0YKJBsPB.GSrII6FZ9ijDglT5"
+    },
+    {
+      "_id": "J6aFNkSZ1JxRVycl",
+      "name": "Hazards",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p>When the world hurts someone, use the Hazard window (the fire button in the Token tools; the co-GM's apply_hazard) with the kind below rather than inventing damage.</p><table><tbody><tr><th>Hazard window kind</th><th>Where it comes up</th></tr><tr><td>Fall</td><td>A character shoved off the diving board, knocked into the dry pool, or slipping on spilled ice by the ice machine (Ch. 2 set pieces; Appendix One). Set the height by how deep in the pool they land.</td></tr><tr><td>Electrocution</td><td>The live television and wiring in Room 2, a shorted pool lamp, or the switchboard shocking a caster on a 1-5 point backlash (Ch. 4). Household current is mains; the taser is battery.</td></tr><tr><td>Poison, drug or disease</td><td>Not needed for the agents' gear: the pacification spray and sedative injector carry their own status on the item. Use it only for something the table adds.</td></tr></tbody></table><p>Not hazards: a room's botch (one die of bashing as the room shoves back) and small Paradox backlashes are ordinary damage; Register reactions are story effects.</p>"
+      },
+      "_key": "!journal.pages!7iQcEL4m0YKJBsPB.J6aFNkSZ1JxRVycl"
+    },
+    {
+      "_id": "lb0pugJ1WpEAeRnW",
+      "name": "Agents' gear in the system",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<ul><li><strong>Pacification spray</strong>: on a hit that gets through soak the target is Sedated (two dice off every roll). M20 has no resistance roll for it. The system clears Sedated when the fight ends; remove it sooner after one turn per success.</li><li><strong>Sedative injector</strong>: equipment that works by touch (three doses). Roll Ruiz's Dexterity + Medicine (difficulty 6) to get the needle in, then use the item on the target: they resist with Stamina (difficulty 7) or are Stunned and lose their next action.</li><li><strong>Taser</strong>: no extra damage for successes (M20 p. 453); the system adds a damage die per extra attack success (dice/combat.mjs), so take those off the damage roll. Every use adds a Register mark.</li><li><strong>Devices</strong>: Lena's transit and Ruiz's sampler are marked Silent (no visible effect while disguised); the sampler stores Quintessence and never counters magick. The containment Device is vulgar. None of the Devices has its own Enlightenment: the agents work them.</li><li><strong>Lethal rounds</strong> (Cho, AFET 4 only): each one fired on the grounds adds a Register mark, and +1 clock near the pool or Room 0.</li></ul>"
+      },
+      "_key": "!journal.pages!7iQcEL4m0YKJBsPB.lb0pugJ1WpEAeRnW"
+    }
+  ],
+  "_key": "!journal!7iQcEL4m0YKJBsPB"
+}

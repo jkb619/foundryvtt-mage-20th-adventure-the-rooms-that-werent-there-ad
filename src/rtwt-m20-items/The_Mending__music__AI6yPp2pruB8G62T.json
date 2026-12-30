@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "music",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-mending-music.mp3",
     "prompt": "A slow, hopeful build for a ritual at an old hotel cord switchboard: soft organ and warm strings over a ticking pulse, faint telephone-line clicks and hum woven in, rising to a gentle, luminous resolution. No vocals.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": false,
     "volume": 0.55,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"music\",\"A slow, hopeful build for a ritual at an old hotel cord switchboard: soft organ and warm strings over a ticking pulse, faint telephone-line clicks and hum woven in, rising to a gentle, luminous resolution. No vocals.\",120]",
     "scene": "Ke9gLSSfNBHXF1lX"
   },
   "_key": "!items!AI6yPp2pruB8G62T"

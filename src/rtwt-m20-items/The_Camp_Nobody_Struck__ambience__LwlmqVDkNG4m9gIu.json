@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>The Camp Nobody Struck</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>The Camp Nobody Struck</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-camp-nobody-struck-ambience.mp3",
     "prompt": "The end of a concrete breezeway at night: a blue tarp flapping softly in the wind, a dog's leash clip ticking against a pipe, distant crickets, an empty quiet. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"The end of a concrete breezeway at night: a blue tarp flapping softly in the wind, a dog's leash clip ticking against a pipe, distant crickets, an empty quiet. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "xkZmoZMiA2Bz8Wab"
   },
   "_key": "!items!LwlmqVDkNG4m9gIu"

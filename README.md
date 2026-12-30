@@ -13,16 +13,21 @@ Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mil
 - Roll tables and tracker macros
 - A one-click **Adventure** import
 
-## Supported systems
+## Supported system
 
-- **mta20**: [Mage: The Ascension 20th (M20)](https://github.com/jkb619/foundryvtt-mage-20th-system)
-- **worldofdarkness**: World of Darkness 20th edition
+- **mta20**: [Mage: The Ascension 20th (M20)](https://github.com/jkb619/foundryvtt-mage-20th-system), version 1.8.143 or later
 
-Each system has its own Adventure pack, character pack and item pack. Foundry shows only the packs that match your world's system.
+Requires Foundry VTT v13 or later (verified on v14).
 
-Requires Foundry VTT v13 or later (verified on v14). The mta20 version needs mta20 1.8.142 or later.
+## What's new in 2.0.0
 
-## What's new in 1.2.0 (mta20 version)
+- **The World of Darkness version is gone.** The module now supports only the mta20 system. The worldofdarkness Adventure, character and item packs were removed (they remain in the git history and in the 1.2.0 release). If you run the adventure on the worldofdarkness system, stay on 1.2.0.
+- The shared Journals, Scenes, Roll Tables and Macros packs now match the mta20 Adventure exactly: the 1.2.0 text and settings, the new art, the Co-GM Story Bible, the M20 System Notes and the card-reveal macro.
+- New art: painted battle maps for the Starlite (night and sleeper view) and the Teague house, a painted background for each of the nine rooms, and nine new postcards. The old art is in `assets/legacy/`.
+- All 23 sound cues are made and ready to play from the Cues board: every scene's ambience, the Register's slamming doors, the arriving vans, and music for the 1968 jukebox, the fight in the dark court and the Mending. To use your own, drop a file onto a cue there.
+- Walls, doors, lights and map notes on the three battle maps now line up with the pictures. They were offset by the scene padding in earlier versions.
+
+## What's new in 1.2.0
 
 - Scenes carry the system's era, Gauntlet and ambience settings, plus a Storyteller note the co-GM reads; the 1968 rooms keep their date.
 - 23 sound cues, ready for the Storyteller (or the AI) to make.
@@ -30,11 +35,9 @@ Requires Foundry VTT v13 or later (verified on v14). The mta20 version needs mta
 - A Co-GM Story Bible, so the AI Game Master can run the adventure; a macro that reveals the dream cards to the table.
 - Text restored where the original conversion scrambled it, a light prose pass, house rulings labelled, page citations corrected, and a one-page minimum-rules summary.
 
-The World of Darkness version is unchanged.
-
 ## Source
 
-`src/` holds the packs as editable JSON. Rebuild a pack with `npx @foundryvtt/foundryvtt-cli package pack -n <pack> --in src/<pack> --out packs`. `dev/build-scripts/` holds the original conversion scripts.
+`src/` holds the packs as editable JSON. Rebuild a pack with `npx @foundryvtt/foundryvtt-cli package pack -n <pack> --in src/<pack> --out packs`. `dev/build-scripts/` holds the original conversion scripts, kept as history: they built the old World of Darkness version and are not used for the mta20 packs.
 
 ## Installation
 

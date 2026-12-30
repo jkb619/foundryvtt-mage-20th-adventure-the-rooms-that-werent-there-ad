@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Room 9: Hitchhiker's Rest (Spirit)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Room 9: Hitchhiker's Rest (Spirit)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/room-9-hitchhiker-s-rest-ambience.mp3",
     "prompt": "An empty road shoulder under a sky full of stars at the edge of a deep blue void: gravel shifting, a deep airy wind rising from below, the swell and fade of headlights passing with no engine, and a 1960s jukebox song playing loud from somewhere behind. Seamless loop, no voices.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"An empty road shoulder under a sky full of stars at the edge of a deep blue void: gravel shifting, a deep airy wind rising from below, the swell and fade of headlights passing with no engine, and a 1960s jukebox song playing loud from somewhere behind. Seamless loop, no voices.\",30]",
     "scene": "B5xBPL9vImxysoNa"
   },
   "_key": "!items!le1LOFsvJCu7c85R"

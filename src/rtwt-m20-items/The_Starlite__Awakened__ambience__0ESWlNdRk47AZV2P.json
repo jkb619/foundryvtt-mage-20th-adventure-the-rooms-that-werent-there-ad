@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>The Starlite, as the Awakened See It</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>The Starlite, as the Awakened See It</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-starlite-awakened-ambience.mp3",
     "prompt": "A tidy 1960s motor court at night, alive and humming: a neon star sign buzzing at full strength, a VACANCY sign flickering, crickets, a jukebox playing faintly across the lot. Seamless loop, no voices.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A tidy 1960s motor court at night, alive and humming: a neon star sign buzzing at full strength, a VACANCY sign flickering, crickets, a jukebox playing faintly across the lot. Seamless loop, no voices.\",30]",
     "scene": "YtaMKgihnKJz0KGg"
   },
   "_key": "!items!0ESWlNdRk47AZV2P"

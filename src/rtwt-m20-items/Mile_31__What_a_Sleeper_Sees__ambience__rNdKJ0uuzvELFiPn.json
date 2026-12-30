@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>Mile 31: What a Sleeper Sees</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>Mile 31: What a Sleeper Sees</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/mile-31-what-a-sleeper-sees-ambience.mp3",
     "prompt": "An empty farm crossroads at night: wind over corn stubble, a bare sign pole creaking, crickets, nothing else. Seamless loop, no voices, no music unless stated.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"An empty farm crossroads at night: wind over corn stubble, a bare sign pole creaking, crickets, nothing else. Seamless loop, no voices, no music unless stated.\",30]",
     "scene": "2ugeRakk3HZjnZyZ"
   },
   "_key": "!items!rNdKJ0uuzvELFiPn"

@@ -1,0 +1,26 @@
+{
+  "_id": "X4zUudqVPcyNus84",
+  "name": "The Starlite Cards (reveal to the table)",
+  "type": "script",
+  "img": "systems/mta20/assets/icons/tarot.svg",
+  "scope": "global",
+  "command": "// The Starlite cards, turned over on everyone's screen with the mta20 system's tarot reveal.\n// Uses this module's own card art: the Mage compendium is not needed.\nif (game.system.id !== \"mta20\") return ui.notifications.warn(\"This macro needs the Mage: The Ascension (mta20) system.\");\nif (!game.user.isGM) return ui.notifications.warn(\"Only the Storyteller can reveal the cards.\");\nconst art = \"modules/rooms-that-werent-there/assets/art/\";\nconst choice = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"The Starlite Cards\" }, content: \"<p>Which cards do you turn over for the table?</p>\", rejectClose: false,\n  buttons: [{ action: \"dream\", label: \"The four dream cards\", default: true }, { action: \"faerie\", label: \"0 The Faerie\" }]\n});\nif (!choice) return;\nconst dream = [[\"tarot-ix-hermit.webp\", \"IX The Hermit\", \"The Light\"], [\"tarot-xviii-luna.webp\", \"XVIII Luna\", \"The Curtain\"],\n  [\"tarot-vii-chariot.webp\", \"VII The Chariot\", \"The Door\"], [\"tarot-xvi-tower.webp\", \"XVI The Tower\", \"The Slab\"]];\nconst cards = choice === \"faerie\"\n  ? [{ src: art + \"tarot-0-faerie.webp\", name: \"0 The Faerie\", label: \"Room 0\", reversed: false, x: 0.07, y: 0.1 }]\n  : dream.map(([f, name, label], i) => ({ src: art + f, name, label, reversed: false, x: i * 1.1 + 0.07, y: 0.1 }));\nif (typeof game.mta20?.tarot?.reveal !== \"function\") return ui.notifications.warn(\"This macro needs mta20 1.8.143 or later.\");\nawait game.mta20.tarot.reveal({ title: \"Starlite Motor Court\", back: art + \"card-back.webp\", cards, size: [choice === \"faerie\" ? 1.2 : 4.5, 1.2],\n  reading: choice === \"faerie\" ? null : { title: \"On the back of every card\", text: \"Mile 31. Tonight. Check-in 11:00.\" }, interval: 1500 });",
+  "folder": "i3g9WESwL2DFmoFY",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "author": null,
+  "_key": "!macros!X4zUudqVPcyNus84"
+}

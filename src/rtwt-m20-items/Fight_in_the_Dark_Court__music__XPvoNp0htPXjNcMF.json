@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Music for the scene <strong>The Starlite Motor Court (Night)</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "music",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/fight-in-the-dark-court-music.mp3",
     "prompt": "Tense, sparse suspense underscore for a stealthy fight in a dark motel courtyard: low pulsing bass, muted percussion, a buzzing electric drone like neon, sudden silences. Slow build, never bombastic. No vocals.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"music\",\"Tense, sparse suspense underscore for a stealthy fight in a dark motel courtyard: low pulsing bass, muted percussion, a buzzing electric drone like neon, sudden silences. Slow build, never bombastic. No vocals.\",90]",
     "scene": "Ke9gLSSfNBHXF1lX"
   },
   "_key": "!items!XPvoNp0htPXjNcMF"

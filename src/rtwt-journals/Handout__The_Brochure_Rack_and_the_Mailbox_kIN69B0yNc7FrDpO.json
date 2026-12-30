@@ -17,8 +17,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -54,8 +54,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -66,7 +66,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Brochure Rack and the Mailbox</h3>\n<ul>\n<li>The Starlite's own brochure (1966), printed in teal and red. STARLITE MOTOR COURT · Mile 31 on Scenic Route 9 · 10 Modern Units · COLOR TV! · Refrigerated Air Conditioning! · Heated Pool · Free Ice · Phones in Every Room · Weekly Rates · Your Hosts, Harlan &amp; Della Teague. A line drawing shows the court, the pool, the neon star, and the house on the hill, labeled Owner's Residence: Ring Anytime.</li>\n<li>SEE GRAVITY HILL! (1974). Where Your Car Rolls UPHILL! Two miles west of Vesper on Old 9. Free! A cartoon car climbs a hill by itself.</li>\n<li>The Blue Moon Diner (1972). We've MOVED! Now at Vesper Plaza, Interstate Exit 12. Same pie, new view. On the back, in pencil: Della, pie's on me if you ever come down off that hill. Bev.</li>\n<li>A Word to the Traveler (1977), a church tract from Vesper Free Will Baptist. Where will you spend the long night of eternity? One verse is underlined twice in ballpoint: “In my Father's house are many rooms.”</li>\n<li>Three matchbooks. One from the Starlite (Dial VE 3-1100). One from Mercer Printing (We Print Anything!), with proof run, 2 extra decks, H.T. penciled inside the cover. One from the Hi-Hat Lounge at Vesper Plaza, with a phone number written in lipstick.</li>\n<li>From the mailbox, unopened (August 1970). STATE HIGHWAY COMMISSION. NOTICE TO ROADSIDE BUSINESSES. Upon opening of the Interstate segment, State Route 9 between Mile 22 and Mile 40 will be redesignated a county road, and directional signage for private businesses will be removed. Addressed to Harlan Teague, Prop.</li>\n<li>Also in the mailbox. A Mercer Printing invoice dated December 20, 1968, for 2 decks, custom back, PAID, to be delivered, and a Christmas card addressed to Harlan &amp; Della that nobody ever opened.</li>\n</ul>\n</aside>"
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Brochure Rack and the Mailbox</h3>\n<ul>\n<li><strong>The Starlite's own brochure (1966),</strong> printed in teal and red. STARLITE MOTOR COURT · Mile 31 on Scenic Route 9 · 10 Modern Units · COLOR TV! · Refrigerated Air Conditioning! · Heated Pool · Free Ice · Phones in Every Room · Weekly Rates · Your Hosts, Harlan &amp; Della Teague. A line drawing shows the court, the pool, the neon star, and the house on the hill, labeled Owner's Residence: Ring Anytime.</li>\n<li><strong>SEE GRAVITY HILL! (1974).</strong> Where Your Car Rolls UPHILL! Two miles west of Vesper on Old 9. Free! A cartoon car climbs a hill by itself.</li>\n<li><strong>The Blue Moon Diner (1972).</strong> We've MOVED! Now at Vesper Plaza, Interstate Exit 12. Same pie, new view. On the back, in pencil: Della, pie's on me if you ever come down off that hill. Bev.</li>\n<li><strong>A Word to the Traveler (1977),</strong> a church tract from Vesper Free Will Baptist. Where will you spend the long night of eternity? One verse is underlined twice in ballpoint: “In my Father's house are many rooms.”</li>\n<li><strong>Three matchbooks.</strong> One from the Starlite (Dial VE 3-1100). One from Mercer Printing (We Print Anything!), with proof run, 2 extra decks, H.T. penciled inside the cover. One from the Hi-Hat Lounge at Vesper Plaza, with a phone number written in lipstick.</li>\n<li><strong>From the mailbox, unopened (August 1970).</strong> STATE HIGHWAY COMMISSION. NOTICE TO ROADSIDE BUSINESSES. Upon opening of the Interstate segment, State Route 9 between Mile 22 and Mile 40 will be redesignated a county road, and directional signage for private businesses will be removed. Addressed to Harlan Teague, Prop.</li>\n<li><strong>Also in the mailbox.</strong> A Mercer Printing invoice dated December 20, 1968, for 2 decks, custom back, PAID, to be delivered, and a Christmas card addressed to Harlan &amp; Della that nobody ever opened.</li>\n</ul>\n</aside>"
       },
       "video": {
         "controls": true,
@@ -95,8 +95,8 @@
   },
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

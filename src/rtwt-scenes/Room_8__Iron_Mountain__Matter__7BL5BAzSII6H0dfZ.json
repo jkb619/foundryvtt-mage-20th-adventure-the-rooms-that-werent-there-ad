@@ -6,12 +6,12 @@
   "navOrder": 1006,
   "navName": "",
   "background": {
-    "src": "modules/rooms-that-werent-there/assets/postcards/room-8-iron-mountain.webp"
+    "src": "modules/rooms-that-werent-there/assets/scenes/room-8-iron-mountain.webp"
   },
   "foreground": null,
   "thumb": null,
-  "width": 1500,
-  "height": 1000,
+  "width": 1920,
+  "height": 1080,
   "padding": 0,
   "initial": null,
   "backgroundColor": "#000000",
@@ -43,7 +43,7 @@
       },
       "background": {
         "color": "#000000",
-        "src": "modules/rooms-that-werent-there/assets/postcards/room-8-iron-mountain.webp",
+        "src": "modules/rooms-that-werent-there/assets/scenes/room-8-iron-mountain.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
@@ -104,7 +104,7 @@
   "playlist": null,
   "playlistSound": null,
   "journal": "dc2wTiCrWLPx0esN",
-  "journalEntryPage": null,
+  "journalEntryPage": "8onyemQHakvOpaqt",
   "weather": "",
   "folder": "ftGkV7IuUjnxfr8m",
   "sort": 1006,
@@ -128,8 +128,8 @@
   },
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

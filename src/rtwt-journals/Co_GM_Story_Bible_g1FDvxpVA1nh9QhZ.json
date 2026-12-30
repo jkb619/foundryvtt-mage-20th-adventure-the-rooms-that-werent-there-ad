@@ -1,0 +1,244 @@
+{
+  "_id": "g1FDvxpVA1nh9QhZ",
+  "name": "Co-GM Story Bible",
+  "folder": "5mnxq7T5pdYTJOJ2",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mta20": {
+      "storyBible": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "mta20",
+    "systemVersion": "1.8.142",
+    "createdTime": 1797379200000,
+    "modifiedTime": 1797379200000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "categories": [],
+  "pages": [
+    {
+      "_id": "Y43wQKXtTFX2FzDu",
+      "name": "Premise",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>The chronicle's core: who the characters are, what they want, the tone.</em></p><p>One-session introductory adventure for four newly Awakened mages (Arete 1-2, Spheres up to 2), set in the present day (2026). Tarot dreams and a tarot card left in a motel key envelope send strangers to Mile 31 of old State Route 9 for an 11:00 pm check-in. There stands the Starlite Motor Court: a collapsed ruin to Sleepers, a tidy 1968 motel to card-bearers. In 1968 its owner, Harlan Teague, an Orphan card-reader, tried a Great Work on the crossroads Node beneath it. It half worked: nine guest rooms became pocket worlds, each echoing one Sphere, holding twelve guests caught at 11:58 pm on Christmas Eve 1968, and Harlan has held the Node together at the switchboard in Room 0 ever since. The Node is failing. Halfway through the night a four-Convention Technocratic amalgam arrives disguised as a county asbestos-survey crew to contain it. The climax is a cooperative ritual, the Mending, in Room 0 against a six-segment containment clock.</p><p>Tone: melancholy roadside mystery; human-scale opponents who would rather file a report than hurt anyone; every scene offers a real choice. Full rules: journals 01-04 and the Storyteller Quick Reference (07). Trackers: the Register (0-10) and the Containment Clock (0-6) macros.</p>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.Y43wQKXtTFX2FzDu"
+    },
+    {
+      "_id": "bqzdCPO6dal97SZW",
+      "name": "Current situation",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>Where things stand right now: the scene, the immediate goal, the danger.</em></p><p>Before play. The cards have just arrived and the characters wake from their dreams (Chapter One). Next: let them investigate the card, then reach Mile 31. Scene: The Ruin at Mile 31 (Sleeper View) if they arrive early, The Starlite Motor Court (Night) once the motel opens at 11:00. Register 0, clock not started, agents not on site.</p>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.bqzdCPO6dal97SZW"
+    },
+    {
+      "_id": "IXNEXPT8gxibv014",
+      "name": "Threads and clues",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>Open mysteries, leads the players have found, and where each one goes.</em></p><p><strong>Order of play.</strong> A. The Call (Ch. 1). B. The Office (Ch. 2): ring the bell, sign the register, the eight clues, the roadside board, the ruin, the house on the hill. C. The Nine Doors (Ch. 2): Rooms 2-10; the jukebox is loudest at Room 9. D. The Amalgam (Ch. 3): the vans arrive after the second room is freed or at 12:30 am, whichever is first. E. The Working (Ch. 4): the Mending in Room 0; target 8/10/12/14/15 successes for 1/2/3/4/5+ mages, spread over four Needs (Light, Curtain, Door, Slab).</p><ul><li>The register: twelve guests checked in on 24 Dec 1968; nobody checked out.</li><li>The clipping (3 Jan 1969): Harlan missing, twelve cars with keys on the dashboards; a salesman slept in a Room 11 that does not exist.</li><li>The photograph: Harlan with the first deck from Mercer Printing, 'They work!' (the cards are keys).</li><li>The postcard rack: a map of what is behind each door.</li><li>The ledger (locked drawer): rooms by Sphere; only 0 The Faerie opens Room 0; Harlan gave the Faerie to Danny Rourke (Room 9).</li><li>The cashbox: a 78-slot tray; four slots hold the characters' names; slot 0 is empty.</li><li>The jukebox: plays 1968 songs and leads to Room 9.</li><li>The empty hook 0: a fresh scratch and a modern tactical boot print; a scout took the brass key three nights ago.</li><li>Texture only (nothing here acts tonight): the roadside board's seven posters (six people vanished since 1968, always at night on the 24th of a month), Ray Dunning's camp and paired boots at the blank wall, the ROOM 11 THIS WAY tag, Della Teague's waiting book and the lamp in her mother's window.</li></ul>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.IXNEXPT8gxibv014"
+    },
+    {
+      "_id": "q2T3XtWvlR8CQUZd",
+      "name": "NPCs and agendas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>Who's who, what each wants, how they'll act.</em></p><ul><li><strong>The Night Clerk</strong> (Harlan's echo, a spirit of the place): wants the motel kept by someone who will keep the light on and his guests checked out at last; fears it becoming a government building. Never lies, never leaves the grounds, cannot open Room 0. Three favors: the first free, each later one +1 clock. Believes his sister Della is alive and asleep up the hill.</li><li><strong>Danny Rourke</strong> (Room 9, 19, hitchhiker): holds 0 The Faerie and gives it to whoever sits with him for a turn. The road spirit keeps him company and lets go for a bargain, a point of Quintessence or a ride.</li><li><strong>The other guests</strong> (Walter, Agnes, E. Marsh, Lorraine, Ruth, the Doyles, Hollis, Brandt/Moretti/Fenner): each is stuck in one moment and wants out; freed, they sign out and fade.</li><li><strong>Lena Voss</strong> (Iteration X): clean, measurable data. Damps Room 0's door from the office. Off-ramp: a floor plan she can report. Withdraws after 3+ health levels or two evictions.</li><li><strong>Marcus Hale</strong> (NWO, Watchers): keep the condemnation story clean. Counter-story from the roadside sign over the van radio (+1 to the Weaver, no roll). Off-ramp: a better story to file. Raising the roadside board in a parley gives -1 difficulty.</li><li><strong>Dr. Elena Ruiz</strong> (Progenitors): a Quintessence sample. Sampler on the pool drain (+1 clock per success). Off-ramp: let her take one vial (the Node loses 1 point for good).</li><li><strong>Derek Cho</strong> (Syndicate): put a price on the Node. Probability Nudge at Room 0's window (+1 to one caster). Off-ramp: a deal; recruits the willing; will pay the Clerk $8 for a room.</li><li><strong>Director Calder Voss</strong> (NWO): only a voice on Hale's radio. Sets force limits; at clock 4 he raises it to AFET 3 and sends sweepers, who arrive at 6. Offers to forget their names if they walk away.</li><li><strong>Force limits</strong>: AFET 2 on arrival (holds, restraints, guns for show); AFET 3 once an agent is injured or at clock 4 (spray, stun rounds, taser); AFET 4 only if an agent dies or vulgar attack magick hits one; never lethal within 10 yards of Room 0 or the pool. Agents capture rather than kill: an Incapacitated character is zip-tied and carried to the vans (two turns).</li></ul>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.q2T3XtWvlR8CQUZd"
+    },
+    {
+      "_id": "s1XzxUgewHIc5vYO",
+      "name": "Secrets",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>What the players don't know yet. Never revealed by accident.</em></p><ul><li>Harlan's body is in the operator's chair in Room 0, holding the board. When the Mending succeeds he lets go, and he and the Clerk fade together.</li><li>The Clerk sent the cards with the Node's last strong pulse; each card face shows its dreamer's own Avatar.</li><li>The same pulse tripped a Watchers sensor that matched a 1969 missing-persons file; the scout's brass key opens nothing.</li><li>Lena is Director Voss's niece; this is her first field command under his eye.</li><li>Hale's file holds photographs of every poster on the roadside board; the Technocracy does not know where those people went either, and it frightens him.</li><li>Della Teague vanished on Christmas Eve 1987 from her mother's bedroom; the Clerk does not know.</li><li>Something in the motel's folds (Room 11) takes in people who need a room. The adventure never says what it is, and nothing from it acts tonight. Never resolve it.</li><li>The motel is the witness (ruling): every vulgar Effect on the grounds counts as witnessed and adds a Register mark; the agents' overt gear does too. The Teague house is outside the grounds.</li><li>Outcomes (Ch. 4): Secured, Secured with a flaw (a Need left at zero), Seized (the clock fills), Collapsed. Sleepers see a ruin whatever happens.</li></ul>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.s1XzxUgewHIc5vYO"
+    },
+    {
+      "_id": "Iy6PoZz5PKVUxHzt",
+      "name": "Session log",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.8.142",
+        "createdTime": 1797379200000,
+        "modifiedTime": 1797379200000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "text": {
+        "format": 1,
+        "content": "<p><em>What happened, newest last.</em></p>"
+      },
+      "_key": "!journal.pages!g1FDvxpVA1nh9QhZ.Iy6PoZz5PKVUxHzt"
+    }
+  ],
+  "_key": "!journal!g1FDvxpVA1nh9QhZ"
+}

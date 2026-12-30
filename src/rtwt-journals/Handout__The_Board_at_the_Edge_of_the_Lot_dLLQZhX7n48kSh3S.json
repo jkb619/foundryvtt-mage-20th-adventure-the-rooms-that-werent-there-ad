@@ -17,8 +17,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -54,8 +54,8 @@
       "flags": {},
       "_stats": {
         "coreVersion": "14.367",
-        "systemId": "worldofdarkness",
-        "systemVersion": "7.6.0",
+        "systemId": "mta20",
+        "systemVersion": "1.8.143",
         "createdTime": 1797379200000,
         "modifiedTime": 1797379200000,
         "lastModifiedBy": null,
@@ -66,7 +66,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Board at the Edge of the Lot (top layer first)</h3>\n<ul>\n<li>2026 · HAVE YOU SEEN OUR DAD? Raymond “Ray” Dunning, 52. Last seen March 24, 2026, sleeping rough near old Route 9. Gray beard, tan work jacket, travels with a brown dog named Biscuit. Dad, nobody's mad. Please call. Laminated, two fresh staples.</li>\n<li>2004 · MISSING Marisol Ortega, 27, of Champaign. Last seen October 24, 2004, photographing “the abandoned motel at Mile 31.” Dark hair, red rain jacket, carrying a video camera. Inkjet print, blurred by rain.</li>\n<li>1987 · PLEASE HELP US FIND DELLA Della Teague, 71, of the house on the hill above old Route 9. Last seen at home, December 24, 1987. She may be confused and may be looking for her brother. Contact the Ladies' Circle, Vesper Free Will Baptist. Mimeographed in purple ink.</li>\n<li>1983 · MISSING ON PROM NIGHT Tammy Sorensen, 17, and Rick Vail, 18, of Vesper High. Last seen May 24, 1983. Rick's blue Camaro was found at the crossroads, engine cold, keys on the dash. Two yearbook photos, the colors gone green.</li>\n<li>1976 · MISSING Delbert “Del” Mercer, 61, of Mercer Printing, Vesper. Last seen November 24, 1976. Told his wife he was “making a delivery out on 9.” His car has not been found. Typeset by someone who cared, on good card stock.</li>\n<li>1969 · HAVE YOU SEEN MY SON? Daniel “Danny” Rourke, 19, of Terre Haute. Last seen hitchhiking on Route 9 before Christmas, 1968. Army field jacket, bedroll, a harmonica in his pocket. Danny, come home, I'm not angry. Mrs. Maureen Rourke. Typewritten, mostly buried.</li>\n<li>HAVE YOU SEEN E. MARSH? The bottom layer, undated. The rest has gone to pulp, and a phone number begins KLondike 5–. Little is left but the tacks.</li>\n</ul>\n</aside>"
+        "content": "<aside class=\"rtwt-handout\"><h3>Handout: The Board at the Edge of the Lot (top layer first)</h3>\n<ul>\n<li><strong>2026 · HAVE YOU SEEN OUR DAD?</strong> Raymond “Ray” Dunning, 52. Last seen March 24, 2026, sleeping rough near old Route 9. Gray beard, tan work jacket, travels with a brown dog named Biscuit. Dad, nobody's mad. Please call. Laminated, two fresh staples.</li>\n<li><strong>2004 · MISSING</strong> Marisol Ortega, 27, of Champaign. Last seen October 24, 2004, photographing “the abandoned motel at Mile 31.” Dark hair, red rain jacket, carrying a video camera. Inkjet print, blurred by rain.</li>\n<li><strong>1987 · PLEASE HELP US FIND DELLA</strong> Della Teague, 71, of the house on the hill above old Route 9. Last seen at home, December 24, 1987. She may be confused and may be looking for her brother. Contact the Ladies' Circle, Vesper Free Will Baptist. Mimeographed in purple ink.</li>\n<li><strong>1983 · MISSING ON PROM NIGHT</strong> Tammy Sorensen, 17, and Rick Vail, 18, of Vesper High. Last seen May 24, 1983. Rick's blue Camaro was found at the crossroads, engine cold, keys on the dash. Two yearbook photos, the colors gone green.</li>\n<li><strong>1976 · MISSING</strong> Delbert “Del” Mercer, 61, of Mercer Printing, Vesper. Last seen November 24, 1976. Told his wife he was “making a delivery out on 9.” His car has not been found. Typeset by someone who cared, on good card stock.</li>\n<li><strong>1969 · HAVE YOU SEEN MY SON?</strong> Daniel “Danny” Rourke, 19, of Terre Haute. Last seen hitchhiking on Route 9 before Christmas, 1968. Army field jacket, bedroll, a harmonica in his pocket. Danny, come home, I'm not angry. Mrs. Maureen Rourke. Typewritten, mostly buried.</li>\n<li><strong>HAVE YOU SEEN E. MARSH?</strong> The bottom layer, undated. The rest has gone to pulp, and a phone number begins KLondike 5–. Little is left but the tacks.</li>\n</ul>\n</aside>"
       },
       "video": {
         "controls": true,
@@ -95,8 +95,8 @@
   },
   "_stats": {
     "coreVersion": "14.367",
-    "systemId": "worldofdarkness",
-    "systemVersion": "7.6.0",
+    "systemId": "mta20",
+    "systemVersion": "1.8.143",
     "createdTime": 1797379200000,
     "modifiedTime": 1797379200000,
     "lastModifiedBy": null,

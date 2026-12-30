@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>The Night Clerk</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>The Night Clerk</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-night-clerk-s-office-ambience.mp3",
     "prompt": "A small 1960s motel office late at night: wood paneling creaking, a coffee pot ticking on its burner, a jukebox glowing and playing softly in the corner, a deck of cards being shuffled slowly. Seamless loop, no voices.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": true,
     "volume": 0.5,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"A small 1960s motel office late at night: wood paneling creaking, a coffee pot ticking on its burner, a jukebox glowing and playing softly in the corner, a deck of cards being shuffled slowly. Seamless loop, no voices.\",30]",
     "scene": "fXyV8nDOqmaTeBkK"
   },
   "_key": "!items!uHex23TB3vj8VoB7"

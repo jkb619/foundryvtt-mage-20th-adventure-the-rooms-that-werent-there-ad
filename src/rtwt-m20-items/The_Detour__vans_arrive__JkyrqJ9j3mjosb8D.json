@@ -21,7 +21,7 @@
     "duplicateSource": null
   },
   "system": {
-    "description": "<p>Sound for the scene <strong>The Detour</strong>. Not made yet: open the Cues board (Storyteller tools, or /cues) and choose Make, or drop in a file of your own.</p>",
+    "description": "<p>Sound for the scene <strong>The Detour</strong>. Ready to play from the Cues board (Storyteller tools, or /cues). To use your own instead, drop in a file or choose Make there.</p>",
     "source": "",
     "detail": "",
     "sound": "",
@@ -29,7 +29,7 @@
     "syrinscapeName": "",
     "kind": "sound",
     "origin": "ai",
-    "src": "",
+    "src": "modules/rooms-that-werent-there/assets/audio/the-detour-vans-arrive.mp3",
     "prompt": "Two panel vans pulling off a rural highway onto broken asphalt at night: tires on gravel, engines idling, sliding doors, orange traffic cones set down, a staple gun, a short burst of two-way radio static. No words.",
     "text": "",
     "speaker": "",
@@ -37,7 +37,7 @@
     "loop": false,
     "volume": 0.7,
     "audience": "all",
-    "madeFrom": "",
+    "madeFrom": "[\"sound\",\"Two panel vans pulling off a rural highway onto broken asphalt at night: tires on gravel, engines idling, sliding doors, orange traffic cones set down, a staple gun, a short burst of two-way radio static. No words.\",15]",
     "scene": "k7DEPjQRyDOxDyx0"
   },
   "_key": "!items!JkyrqJ9j3mjosb8D"

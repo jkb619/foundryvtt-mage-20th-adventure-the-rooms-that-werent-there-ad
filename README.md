@@ -19,6 +19,10 @@ Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mil
 
 Requires Foundry VTT v13 or later (verified on v14).
 
+## What's new in 2.0.1
+
+- Links in the journals work straight from the compendium, before you import the adventure (the Minimum Rules link, the cast's links to their characters). Links within a journal work in both places.
+
 ## What's new in 2.0.0
 
 - **The World of Darkness version is gone.** The module now supports only the mta20 system. The worldofdarkness Adventure, character and item packs were removed (they remain in the git history and in the 1.2.0 release). If you run the adventure on the worldofdarkness system, stay on 1.2.0.

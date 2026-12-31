@@ -2839,7 +2839,11 @@
       "ownership": {
         "default": 0
       },
-      "flags": {},
+      "flags": {
+        "mta20": {
+          "pregen": true
+        }
+      },
       "type": "mage",
       "system": {
         "identity": {
@@ -3177,7 +3181,11 @@
       "ownership": {
         "default": 0
       },
-      "flags": {},
+      "flags": {
+        "mta20": {
+          "pregen": true
+        }
+      },
       "type": "mage",
       "system": {
         "identity": {
@@ -3515,7 +3523,11 @@
       "ownership": {
         "default": 0
       },
-      "flags": {},
+      "flags": {
+        "mta20": {
+          "pregen": true
+        }
+      },
       "type": "mage",
       "system": {
         "identity": {
@@ -3853,7 +3865,11 @@
       "ownership": {
         "default": 0
       },
-      "flags": {},
+      "flags": {
+        "mta20": {
+          "pregen": true
+        }
+      },
       "type": "mage",
       "system": {
         "identity": {

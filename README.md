@@ -19,6 +19,10 @@ Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mil
 
 Requires Foundry VTT v13 or later (verified on v14).
 
+## What's new in 2.0.2
+
+- The four pregenerated characters (Hermit, Luna, Chariot and Tower) are marked as pregens, so the system offers them as the adventure's player characters (first steps' Use pregens, and the AI Game Master's "Play them, or make your own?"). Needs mta20 1.8.147 or later for those features.
+
 ## What's new in 2.0.1
 
 - Links in the journals work straight from the compendium, before you import the adventure (the Minimum Rules link, the cast's links to their characters). Links within a journal work in both places.

@@ -19,7 +19,7 @@
       "concept": "Vintage-Car Mechanic",
       "nature": "Architect",
       "demeanor": "Maverick",
-      "essence": "",
+      "essence": "Dynamic",
       "affiliation": "Society of Ether",
       "sect": "Son of Ether-leaning, not yet a member",
       "chronicle": "",
@@ -219,7 +219,7 @@
       "aggravated": false,
       "bonus": 0
     },
-    "biography": "",
+    "biography": "<p>He runs a one-bay garage that works only on cars older than their owners, and his own 1966 Mustang is the proof of his trade. He is always tuning, rebuilding, trying a part the manual never mentions; a finished car bores him. The glovebox is stuffed with road maps he has annotated with shortcuts.</p><p>Since his Awakening, engines explain themselves to him through his wrenches, and some of those shortcuts take miles off a trip that no map can account for. A retired engineer who writes him long letters full of diagrams is sure he belongs with the Society of Ether.</p><p><strong>Essence: Dynamic.</strong> His Avatar wants motion and change: the next modification, the next road, the door nobody has opened yet.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.IkhK8nTlDEO9yhdr]{VII The Chariot}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
     "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>VII The Chariot</strong>. Their card points to <strong>The Door (Correspondence, Spirit)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Society of Ether: Matter. See Quick-Start Concepts in Appendix Three.</p>",
     "arete": 2,
     "spheres": {
@@ -302,6 +302,150 @@
         "duplicateSource": null
       },
       "_key": "!actors.items!OxxNSr6tLRx5AaMV.4kD3i3YtKx4cJFVZ"
+    },
+    {
+      "_id": "rtwtRoteChariot1",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "The Shortest Road",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>Spread a road map on the hood, run a thumb along it, and the Chariot knows the real distances and directions: which road actually joins which, where a place lies from here, how far anything in sight really is.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 1,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Society of Ether",
+        "practice": "Weird Science / mechanics",
+        "instruments": "Wrenches, road maps, a 1966 Mustang",
+        "successes": "One success gives direction and rough distance; two give a clear layout; three or more also reveal a space that doesn't fit, such as a room bigger inside than out.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!OxxNSr6tLRx5AaMV.rtwtRoteChariot1"
+    },
+    {
+      "_id": "rtwtRoteChariot2",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Listen to the Engine",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>A wrench on the block, an ear to the metal, and the machine explains itself: what it is made of, what is worn, what has been tampered with, and what is hidden inside the panels.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 1,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Society of Ether",
+        "practice": "Weird Science / mechanics",
+        "instruments": "Wrenches, road maps, a 1966 Mustang",
+        "successes": "One success gives the materials; two find faults and hidden compartments; three or more show exactly where and how it will fail.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!OxxNSr6tLRx5AaMV.rtwtRoteChariot2"
+    },
+    {
+      "_id": "rtwtRoteChariot3",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Objects in Mirror",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>The Chariot angles the Mustang's rearview mirror and, for a moment, it shows a place he knows instead of the road behind: the garage, a motel court, the next room over.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 2,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Society of Ether",
+        "practice": "Weird Science / mechanics",
+        "instruments": "Wrenches, road maps, a 1966 Mustang",
+        "successes": "One success gives a blurred glimpse; two a clear picture; three or more add sound and let him follow the view for a few minutes.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!OxxNSr6tLRx5AaMV.rtwtRoteChariot3"
     }
   ],
   "effects": [],

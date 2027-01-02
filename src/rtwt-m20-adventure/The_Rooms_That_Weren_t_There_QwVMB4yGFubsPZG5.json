@@ -2851,7 +2851,7 @@
           "concept": "Overnight Long-Haul Trucker",
           "nature": "Caregiver",
           "demeanor": "Loner",
-          "essence": "",
+          "essence": "Questing",
           "affiliation": "Hollow Ones",
           "sect": "Hollow One-leaning Orphan, not yet a member",
           "chronicle": "",
@@ -3051,7 +3051,7 @@
           "aggravated": false,
           "bonus": 0
         },
-        "biography": "",
+        "biography": "<p>Nights on the interstate, days asleep in the cab. The Hermit hauls freight coast to coast, talks to more drivers over the CB than to anyone face to face, and never passes a stranded car without pulling over. There is always a thermos of coffee for whoever needs it, and a road atlas full of pencil notes about places that aren't on the map.</p><p>Lately the road has started answering back: dashboard clocks that lose time near certain exits, a glow along the shoulder nobody else in the truck stop has seen. A few Hollow Ones who drink coffee at the same all-night diners have noticed, and left the door open. The Hermit hasn't walked through it yet.</p><p><strong>Essence: Questing.</strong> The Avatar is always a little further down the road, walking toward the next light in the dark, and it never feels finished.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.qdzd08331YyBzcyz]{IX The Hermit}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
         "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>IX The Hermit</strong>. Their card points to <strong>The Light (Prime, Time)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table.</p>",
         "arete": 2,
         "spheres": {
@@ -3134,6 +3134,150 @@
             "duplicateSource": null
           },
           "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.lRFt1ume8MRCrnO9.d1pcpzWjZYGHuE66"
+        },
+        {
+          "_id": "rtwtRoteHermit01",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Lights on the Shoulder",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>The Hermit lets the road go quiet and watches the dark beyond the headlights. Places and things charged with Quintessence show as a faint glow at the edge of sight: a Node under a rest stop, Tass in a glovebox, a working still humming in a motel room.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 1,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Hollow Ones",
+            "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+            "instruments": "Thermos, CB radio, a road atlas",
+            "successes": "One success shows that something is charged; two show where and how strongly; three or more tell its kind and whether it is being used.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.lRFt1ume8MRCrnO9.rtwtRoteHermit01"
+        },
+        {
+          "_id": "rtwtRoteHermit02",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Dead Reckoning",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>Without a clock, the Hermit knows the time to the minute and how long is left before the next stop. Where time runs slow or folds back on itself, the count goes wrong, and the Hermit feels it at once.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 1
+            },
+            "style": "coincidental",
+            "faction": "Hollow Ones",
+            "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+            "instruments": "Thermos, CB radio, a road atlas",
+            "successes": "One success gives the exact time; two notice that time runs oddly here; three or more tell whether it is faster, slower or looping.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.lRFt1ume8MRCrnO9.rtwtRoteHermit02"
+        },
+        {
+          "_id": "rtwtRoteHermit03",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Still Rolling",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>A pour from the thermos over the hood, a hand on the dash, and the Hermit feeds raw Quintessence into the rig or a tool so its Pattern holds together: the tyre stays up, the wiper keeps going, the door takes the blow.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 2,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Hollow Ones",
+            "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+            "instruments": "Thermos, CB radio, a road atlas",
+            "successes": "Each success lets the vehicle or object shrug off one more level of damage before it fails, for a scene.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.lRFt1ume8MRCrnO9.rtwtRoteHermit03"
         }
       ],
       "effects": [],
@@ -3193,7 +3337,7 @@
           "concept": "Ghost-Tour Guide",
           "nature": "Visionary",
           "demeanor": "Performer",
-          "essence": "",
+          "essence": "Primordial",
           "affiliation": "Cult of Ecstasy",
           "sect": "Cult of Ecstasy-leaning, not yet a member",
           "chronicle": "",
@@ -3393,7 +3537,7 @@
           "aggravated": false,
           "bonus": 0
         },
-        "biography": "",
+        "biography": "<p>Luna leads lantern-lit ghost walks through the old part of town, five nights a week in season. The patter is half local history and half theatre, and she knows exactly when to drop her voice. She carries a tarot deck she painted herself and lets the tourists cut it at the last stop. They come for the chills; she keeps doing it because, now and then, the story she is telling seems to tell itself back.</p><p>Since her Awakening the stories have grown sharper. She can feel what a crowd is afraid of before anyone says it, and the lantern flame leans toward things no one else sees. A circle of Ecstatics she met at an all-night show keeps inviting her back.</p><p><strong>Essence: Primordial.</strong> Her Avatar is old and lives at the edges of things: the hush before a reveal, the truth under the patter.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.8otJkZHUX1zXky2j]{XVIII Luna}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
         "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVIII Luna</strong>. Their card points to <strong>The Curtain (Mind, Forces)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table.</p>",
         "arete": 2,
         "spheres": {
@@ -3476,6 +3620,150 @@
             "duplicateSource": null
           },
           "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.iN2c56x1Un2stOPR.NuibDofS6zDeClZu"
+        },
+        {
+          "_id": "rtwtRoteLuna0001",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Reading the Crowd",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>Halfway through the patter, Luna feels the group as one body: who is scared, who is bored, who is lying about why they came. It tells her when to pause and whom to watch.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 1,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Cult of Ecstasy",
+            "practice": "Crazy wisdom / storytelling",
+            "instruments": "Lantern, patter, a deck of her own",
+            "successes": "One success gives the crowd's overall mood; two single out the strongest feelings; three or more pick out one person's hidden unease.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.iN2c56x1Un2stOPR.rtwtRoteLuna0001"
+        },
+        {
+          "_id": "rtwtRoteLuna0002",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "A Chill Down the Spine",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>Luna drops her voice and leans on a line of the story, and the listener feels it: a shiver of dread, a sudden trust, the urge to look behind them. The feeling lands as if the story caused it.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 2,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Cult of Ecstasy",
+            "practice": "Crazy wisdom / storytelling",
+            "instruments": "Lantern, patter, a deck of her own",
+            "successes": "Each success deepens the feeling; a target who wants to shake it off resists with Willpower.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.iN2c56x1Un2stOPR.rtwtRoteLuna0002"
+        },
+        {
+          "_id": "rtwtRoteLuna0003",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "The Lantern Leans",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>Luna watches the lantern flame. It bends toward cold spots, flickers at a hidden current, and brightens near heat no one else can feel, showing the forces at work in the room.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 1,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Cult of Ecstasy",
+            "practice": "Crazy wisdom / storytelling",
+            "instruments": "Lantern, patter, a deck of her own",
+            "successes": "One success marks a change in light, heat, sound or current nearby; two give its source; three or more its strength and direction.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.iN2c56x1Un2stOPR.rtwtRoteLuna0003"
         }
       ],
       "effects": [],
@@ -3535,7 +3823,7 @@
           "concept": "Vintage-Car Mechanic",
           "nature": "Architect",
           "demeanor": "Maverick",
-          "essence": "",
+          "essence": "Dynamic",
           "affiliation": "Society of Ether",
           "sect": "Son of Ether-leaning, not yet a member",
           "chronicle": "",
@@ -3735,7 +4023,7 @@
           "aggravated": false,
           "bonus": 0
         },
-        "biography": "",
+        "biography": "<p>He runs a one-bay garage that works only on cars older than their owners, and his own 1966 Mustang is the proof of his trade. He is always tuning, rebuilding, trying a part the manual never mentions; a finished car bores him. The glovebox is stuffed with road maps he has annotated with shortcuts.</p><p>Since his Awakening, engines explain themselves to him through his wrenches, and some of those shortcuts take miles off a trip that no map can account for. A retired engineer who writes him long letters full of diagrams is sure he belongs with the Society of Ether.</p><p><strong>Essence: Dynamic.</strong> His Avatar wants motion and change: the next modification, the next road, the door nobody has opened yet.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.IkhK8nTlDEO9yhdr]{VII The Chariot}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
         "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>VII The Chariot</strong>. Their card points to <strong>The Door (Correspondence, Spirit)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Society of Ether: Matter. See Quick-Start Concepts in Appendix Three.</p>",
         "arete": 2,
         "spheres": {
@@ -3818,6 +4106,150 @@
             "duplicateSource": null
           },
           "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.OxxNSr6tLRx5AaMV.4kD3i3YtKx4cJFVZ"
+        },
+        {
+          "_id": "rtwtRoteChariot1",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "The Shortest Road",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>Spread a road map on the hood, run a thumb along it, and the Chariot knows the real distances and directions: which road actually joins which, where a place lies from here, how far anything in sight really is.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 1,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Society of Ether",
+            "practice": "Weird Science / mechanics",
+            "instruments": "Wrenches, road maps, a 1966 Mustang",
+            "successes": "One success gives direction and rough distance; two give a clear layout; three or more also reveal a space that doesn't fit, such as a room bigger inside than out.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.OxxNSr6tLRx5AaMV.rtwtRoteChariot1"
+        },
+        {
+          "_id": "rtwtRoteChariot2",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Listen to the Engine",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>A wrench on the block, an ear to the metal, and the machine explains itself: what it is made of, what is worn, what has been tampered with, and what is hidden inside the panels.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 1,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Society of Ether",
+            "practice": "Weird Science / mechanics",
+            "instruments": "Wrenches, road maps, a 1966 Mustang",
+            "successes": "One success gives the materials; two find faults and hidden compartments; three or more show exactly where and how it will fail.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.OxxNSr6tLRx5AaMV.rtwtRoteChariot2"
+        },
+        {
+          "_id": "rtwtRoteChariot3",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Objects in Mirror",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>The Chariot angles the Mustang's rearview mirror and, for a moment, it shows a place he knows instead of the road behind: the garage, a motel court, the next room over.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 2,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 0,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Society of Ether",
+            "practice": "Weird Science / mechanics",
+            "instruments": "Wrenches, road maps, a 1966 Mustang",
+            "successes": "One success gives a blurred glimpse; two a clear picture; three or more add sound and let him follow the view for a few minutes.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.OxxNSr6tLRx5AaMV.rtwtRoteChariot3"
         }
       ],
       "effects": [],
@@ -3877,7 +4309,7 @@
           "concept": "Demolition-Crew Foreman",
           "nature": "Builder",
           "demeanor": "Director",
-          "essence": "",
+          "essence": "Pattern",
           "affiliation": "Verbenae",
           "sect": "Verbena-leaning, not yet a member",
           "chronicle": "",
@@ -4077,7 +4509,7 @@
           "aggravated": false,
           "bonus": 0
         },
-        "biography": "",
+        "biography": "<p>The Tower runs a demolition crew: knows which wall carries the load, where each charge goes, and how to bring a building down so the lot is clean for whatever comes next. The crew trusts the Tower's call over any blueprint. A plumb bob hangs from the Tower's belt, and there are always a few seeds in a pocket to scatter on cleared ground.</p><p>Since the Awakening, concrete tells the Tower where it will crack, and whatever gets planted on a finished site comes up fast and green. A herbalist who keeps a stall near one of the job sites says the Verbenae could use someone who understands endings that feed beginnings.</p><p><strong>Essence: Pattern.</strong> The Tower's Avatar seeks a sound structure: take down what is failing, lay a true foundation, and build again.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.CWWfXW6dXmPIPWYp]{XVI The Tower}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
         "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVI The Tower</strong>. Their card points to <strong>The Slab (Matter, Entropy, Life)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Verbenae: Life. See Quick-Start Concepts in Appendix Three.</p>",
         "arete": 2,
         "spheres": {
@@ -4160,6 +4592,150 @@
             "duplicateSource": null
           },
           "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.Ozo25OErjuUwY5nj.KIFVbm6VbnhC7k3n"
+        },
+        {
+          "_id": "rtwtRoteTower001",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Plumb and True",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>The Tower lets the plumb bob hang and reads the building from its swing: which walls carry the load, where the concrete is tired, what is buried behind the plaster, and where it will crack first.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 1,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Verbenae",
+            "practice": "Witchcraft / building lore",
+            "instruments": "Hard hat, plumb bob, seeds in a pocket",
+            "successes": "One success finds the load-bearing structure; two the weak points; three or more anything hidden inside the walls or floor.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.Ozo25OErjuUwY5nj.rtwtRoteTower001"
+        },
+        {
+          "_id": "rtwtRoteTower002",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "Soft Spot",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>With a hand flat on a wall or slab, the Tower turns one patch of concrete or brick into packed chalk that keeps its shape until someone leans on it. The right kick brings it down.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 0,
+              "matter": 2,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Verbenae",
+            "practice": "Witchcraft / building lore",
+            "instruments": "Hard hat, plumb bob, seeds in a pocket",
+            "successes": "One success softens a hand-sized patch; two a doorway's width; three or more a section of wall.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.Ozo25OErjuUwY5nj.rtwtRoteTower002"
+        },
+        {
+          "_id": "rtwtRoteTower003",
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "name": "What Still Grows",
+          "type": "rote",
+          "img": "icons/svg/aura.svg",
+          "system": {
+            "description": "<p>The Tower scatters a few seeds and feels for life: who is breathing under the rubble, how badly someone is hurt, what is sick in the ground and what is still growing.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+            "source": "",
+            "spheres": {
+              "correspondence": 0,
+              "entropy": 0,
+              "forces": 0,
+              "life": 1,
+              "matter": 0,
+              "mind": 0,
+              "prime": 0,
+              "spirit": 0,
+              "time": 0
+            },
+            "style": "coincidental",
+            "faction": "Verbenae",
+            "practice": "Witchcraft / building lore",
+            "instruments": "Hard hat, plumb bob, seeds in a pocket",
+            "successes": "One success tells living from dead nearby; two give health and injuries; three or more find anyone hidden or trapped.",
+            "roll": {
+              "attribute": "",
+              "ability": ""
+            }
+          },
+          "effects": [],
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta20",
+            "systemVersion": "1.0.0",
+            "createdTime": 1830000000000,
+            "modifiedTime": 1830000000000,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null
+          },
+          "_key": "!adventures.actors.items!QwVMB4yGFubsPZG5.Ozo25OErjuUwY5nj.rtwtRoteTower003"
         }
       ],
       "effects": [],

@@ -19,7 +19,7 @@
       "concept": "Demolition-Crew Foreman",
       "nature": "Builder",
       "demeanor": "Director",
-      "essence": "",
+      "essence": "Pattern",
       "affiliation": "Verbenae",
       "sect": "Verbena-leaning, not yet a member",
       "chronicle": "",
@@ -219,7 +219,7 @@
       "aggravated": false,
       "bonus": 0
     },
-    "biography": "",
+    "biography": "<p>The Tower runs a demolition crew: knows which wall carries the load, where each charge goes, and how to bring a building down so the lot is clean for whatever comes next. The crew trusts the Tower's call over any blueprint. A plumb bob hangs from the Tower's belt, and there are always a few seeds in a pocket to scatter on cleared ground.</p><p>Since the Awakening, concrete tells the Tower where it will crack, and whatever gets planted on a finished site comes up fast and green. A herbalist who keeps a stall near one of the job sites says the Verbenae could use someone who understands endings that feed beginnings.</p><p><strong>Essence: Pattern.</strong> The Tower's Avatar seeks a sound structure: take down what is failing, lay a true foundation, and build again.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.CWWfXW6dXmPIPWYp]{XVI The Tower}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
     "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVI The Tower</strong>. Their card points to <strong>The Slab (Matter, Entropy, Life)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table. <em>Affinity:</em> Verbenae: Life. See Quick-Start Concepts in Appendix Three.</p>",
     "arete": 2,
     "spheres": {
@@ -302,6 +302,150 @@
         "duplicateSource": null
       },
       "_key": "!actors.items!Ozo25OErjuUwY5nj.KIFVbm6VbnhC7k3n"
+    },
+    {
+      "_id": "rtwtRoteTower001",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Plumb and True",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>The Tower lets the plumb bob hang and reads the building from its swing: which walls carry the load, where the concrete is tired, what is buried behind the plaster, and where it will crack first.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 1,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Verbenae",
+        "practice": "Witchcraft / building lore",
+        "instruments": "Hard hat, plumb bob, seeds in a pocket",
+        "successes": "One success finds the load-bearing structure; two the weak points; three or more anything hidden inside the walls or floor.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Ozo25OErjuUwY5nj.rtwtRoteTower001"
+    },
+    {
+      "_id": "rtwtRoteTower002",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Soft Spot",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>With a hand flat on a wall or slab, the Tower turns one patch of concrete or brick into packed chalk that keeps its shape until someone leans on it. The right kick brings it down.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 2,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Verbenae",
+        "practice": "Witchcraft / building lore",
+        "instruments": "Hard hat, plumb bob, seeds in a pocket",
+        "successes": "One success softens a hand-sized patch; two a doorway's width; three or more a section of wall.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Ozo25OErjuUwY5nj.rtwtRoteTower002"
+    },
+    {
+      "_id": "rtwtRoteTower003",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "What Still Grows",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>The Tower scatters a few seeds and feels for life: who is breathing under the rubble, how badly someone is hurt, what is sick in the ground and what is still growing.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 1,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Verbenae",
+        "practice": "Witchcraft / building lore",
+        "instruments": "Hard hat, plumb bob, seeds in a pocket",
+        "successes": "One success tells living from dead nearby; two give health and injuries; three or more find anyone hidden or trapped.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!Ozo25OErjuUwY5nj.rtwtRoteTower003"
     }
   ],
   "effects": [],

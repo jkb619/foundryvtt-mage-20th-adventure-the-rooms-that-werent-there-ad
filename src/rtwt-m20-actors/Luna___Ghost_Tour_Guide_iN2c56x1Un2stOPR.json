@@ -19,7 +19,7 @@
       "concept": "Ghost-Tour Guide",
       "nature": "Visionary",
       "demeanor": "Performer",
-      "essence": "",
+      "essence": "Primordial",
       "affiliation": "Cult of Ecstasy",
       "sect": "Cult of Ecstasy-leaning, not yet a member",
       "chronicle": "",
@@ -219,7 +219,7 @@
       "aggravated": false,
       "bonus": 0
     },
-    "biography": "",
+    "biography": "<p>Luna leads lantern-lit ghost walks through the old part of town, five nights a week in season. The patter is half local history and half theatre, and she knows exactly when to drop her voice. She carries a tarot deck she painted herself and lets the tourists cut it at the last stop. They come for the chills; she keeps doing it because, now and then, the story she is telling seems to tell itself back.</p><p>Since her Awakening the stories have grown sharper. She can feel what a crowd is afraid of before anyone says it, and the lantern flame leans toward things no one else sees. A circle of Ecstatics she met at an all-night show keeps inviting her back.</p><p><strong>Essence: Primordial.</strong> Her Avatar is old and lives at the edges of things: the hush before a reveal, the truth under the patter.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.8otJkZHUX1zXky2j]{XVIII Luna}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
     "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>XVIII Luna</strong>. Their card points to <strong>The Curtain (Mind, Forces)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table.</p>",
     "arete": 2,
     "spheres": {
@@ -302,6 +302,150 @@
         "duplicateSource": null
       },
       "_key": "!actors.items!iN2c56x1Un2stOPR.NuibDofS6zDeClZu"
+    },
+    {
+      "_id": "rtwtRoteLuna0001",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Reading the Crowd",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>Halfway through the patter, Luna feels the group as one body: who is scared, who is bored, who is lying about why they came. It tells her when to pause and whom to watch.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 1,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Cult of Ecstasy",
+        "practice": "Crazy wisdom / storytelling",
+        "instruments": "Lantern, patter, a deck of her own",
+        "successes": "One success gives the crowd's overall mood; two single out the strongest feelings; three or more pick out one person's hidden unease.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!iN2c56x1Un2stOPR.rtwtRoteLuna0001"
+    },
+    {
+      "_id": "rtwtRoteLuna0002",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "A Chill Down the Spine",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>Luna drops her voice and leans on a line of the story, and the listener feels it: a shiver of dread, a sudden trust, the urge to look behind them. The feeling lands as if the story caused it.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 2,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Cult of Ecstasy",
+        "practice": "Crazy wisdom / storytelling",
+        "instruments": "Lantern, patter, a deck of her own",
+        "successes": "Each success deepens the feeling; a target who wants to shake it off resists with Willpower.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!iN2c56x1Un2stOPR.rtwtRoteLuna0002"
+    },
+    {
+      "_id": "rtwtRoteLuna0003",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "The Lantern Leans",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>Luna watches the lantern flame. It bends toward cold spots, flickers at a hidden current, and brightens near heat no one else can feel, showing the forces at work in the room.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 1,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Cult of Ecstasy",
+        "practice": "Crazy wisdom / storytelling",
+        "instruments": "Lantern, patter, a deck of her own",
+        "successes": "One success marks a change in light, heat, sound or current nearby; two give its source; three or more its strength and direction.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!iN2c56x1Un2stOPR.rtwtRoteLuna0003"
     }
   ],
   "effects": [],

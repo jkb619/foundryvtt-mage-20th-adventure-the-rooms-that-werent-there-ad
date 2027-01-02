@@ -19,7 +19,7 @@
       "concept": "Overnight Long-Haul Trucker",
       "nature": "Caregiver",
       "demeanor": "Loner",
-      "essence": "",
+      "essence": "Questing",
       "affiliation": "Hollow Ones",
       "sect": "Hollow One-leaning Orphan, not yet a member",
       "chronicle": "",
@@ -219,7 +219,7 @@
       "aggravated": false,
       "bonus": 0
     },
-    "biography": "",
+    "biography": "<p>Nights on the interstate, days asleep in the cab. The Hermit hauls freight coast to coast, talks to more drivers over the CB than to anyone face to face, and never passes a stranded car without pulling over. There is always a thermos of coffee for whoever needs it, and a road atlas full of pencil notes about places that aren't on the map.</p><p>Lately the road has started answering back: dashboard clocks that lose time near certain exits, a glow along the shoulder nobody else in the truck stop has seen. A few Hollow Ones who drink coffee at the same all-night diners have noticed, and left the door open. The Hermit hasn't walked through it yet.</p><p><strong>Essence: Questing.</strong> The Avatar is always a little further down the road, walking toward the next light in the dark, and it never feels finished.</p><p><strong>Dream card:</strong> @UUID[Compendium.rooms-that-werent-there.rtwt-journals.JournalEntry.qdzd08331YyBzcyz]{IX The Hermit}. Rank stays blank: not yet a member of any Tradition or Craft.</p>",
     "notes": "<p><strong>Quick-start concept</strong> from Appendix Three: Arete 2, one Sphere at Rank 2 and one at Rank 1, fits <strong>IX The Hermit</strong>. Their card points to <strong>The Light (Prime, Time)</strong>: working that Need in the Mending gains −1 difficulty (Appropriate Resonance).</p><p><em>Module note:</em> the adventure lists only card, concept, affiliation, Spheres and focus. This module filled in Attributes (7/5/3), Abilities and Willpower following M20 character creation and the Mage Made Easy caps. Adjust freely, and add Backgrounds (7 dots), Avatar and merits at the table.</p>",
     "arete": 2,
     "spheres": {
@@ -302,6 +302,150 @@
         "duplicateSource": null
       },
       "_key": "!actors.items!lRFt1ume8MRCrnO9.d1pcpzWjZYGHuE66"
+    },
+    {
+      "_id": "rtwtRoteHermit01",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Lights on the Shoulder",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>The Hermit lets the road go quiet and watches the dark beyond the headlights. Places and things charged with Quintessence show as a faint glow at the edge of sight: a Node under a rest stop, Tass in a glovebox, a working still humming in a motel room.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 1,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Hollow Ones",
+        "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+        "instruments": "Thermos, CB radio, a road atlas",
+        "successes": "One success shows that something is charged; two show where and how strongly; three or more tell its kind and whether it is being used.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!lRFt1ume8MRCrnO9.rtwtRoteHermit01"
+    },
+    {
+      "_id": "rtwtRoteHermit02",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Dead Reckoning",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>Without a clock, the Hermit knows the time to the minute and how long is left before the next stop. Where time runs slow or folds back on itself, the count goes wrong, and the Hermit feels it at once.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 0,
+          "spirit": 0,
+          "time": 1
+        },
+        "style": "coincidental",
+        "faction": "Hollow Ones",
+        "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+        "instruments": "Thermos, CB radio, a road atlas",
+        "successes": "One success gives the exact time; two notice that time runs oddly here; three or more tell whether it is faster, slower or looping.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!lRFt1ume8MRCrnO9.rtwtRoteHermit02"
+    },
+    {
+      "_id": "rtwtRoteHermit03",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "name": "Still Rolling",
+      "type": "rote",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": "<p>A pour from the thermos over the hood, a hand on the dash, and the Hermit feeds raw Quintessence into the rig or a tool so its Pattern holds together: the tyre stays up, the wiper keeps going, the door takes the blow.</p><p class=\"mta-ref\"><em>A signature rote of this pregenerated character, written for this module.</em></p>",
+        "source": "",
+        "spheres": {
+          "correspondence": 0,
+          "entropy": 0,
+          "forces": 0,
+          "life": 0,
+          "matter": 0,
+          "mind": 0,
+          "prime": 2,
+          "spirit": 0,
+          "time": 0
+        },
+        "style": "coincidental",
+        "faction": "Hollow Ones",
+        "practice": "Hypertech-free road lore (Hollow One eclecticism)",
+        "instruments": "Thermos, CB radio, a road atlas",
+        "successes": "Each success lets the vehicle or object shrug off one more level of damage before it fails, for a scene.",
+        "roll": {
+          "attribute": "",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "mta20",
+        "systemVersion": "1.0.0",
+        "createdTime": 1830000000000,
+        "modifiedTime": 1830000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!lRFt1ume8MRCrnO9.rtwtRoteHermit03"
     }
   ],
   "effects": [],

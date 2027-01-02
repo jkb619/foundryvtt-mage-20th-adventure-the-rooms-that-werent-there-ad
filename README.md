@@ -19,6 +19,13 @@ Four newly Awakened mages follow tarot dreams to the Starlite Motor Court at Mil
 
 Requires Foundry VTT v13 or later (verified on v14).
 
+## What's new in 2.0.3
+
+- The four pregenerated characters have an Essence (the Hermit Questing, Luna Primordial, the Chariot Dynamic, the Tower Pattern) and a short biography that links their dream card. Rank stays blank: none of them has joined a Tradition or Craft yet.
+- Each pregenerated character has three signature rotes that fit their concept and tools, all castable with their own Spheres (the Hermit's Lights on the Shoulder, Dead Reckoning and Still Rolling; Luna's Reading the Crowd, A Chill Down the Spine and The Lantern Leans; the Chariot's The Shortest Road, Listen to the Engine and Objects in Mirror; the Tower's Plumb and True, Soft Spot and What Still Grows).
+- Re-import the adventure, or the characters from the compendium, to get these changes.
+- With mta20 1.8.151 or later, giving a player one of these characters fills in Player with their name and Chronicle with the adventure's name.
+
 ## What's new in 2.0.2
 
 - The four pregenerated characters (Hermit, Luna, Chariot and Tower) are marked as pregens, so the system offers them as the adventure's player characters (first steps' Use pregens, and the AI Game Master's "Play them, or make your own?"). Needs mta20 1.8.147 or later for those features.
